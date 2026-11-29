@@ -38,6 +38,12 @@ export default function portfolioPage() {
           title: "همیار آموزگار میخک",
           href: "https://yaserrahnama666-cpu.github.io/Hamyar-Amoozegar-Mikhak/",
         },
+        {
+          id: 6,
+          img: "/assets/portfolioPic/IMG_2500.webp",
+          title: "Energ",
+          href: "https://hoseinashrafirad.github.io/energy_store/",
+        },
       ]
     },
   ];

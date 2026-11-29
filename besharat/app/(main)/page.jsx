@@ -18,6 +18,7 @@ import StudyAbroadCard from "./components/Internationalcard/page";
 import BookPromo from "./components/bookPromo/page";
 import TTCBanner from "./components/TTCCourse/page";
 import PriceListLink from "./components/prices/page";
+import BesharatRankCard from "./components/BesharatRankCard/page";
 
 
 export default function Home() {
@@ -33,6 +34,7 @@ export default function Home() {
           <MainBanner />
           <Speciality />
           <StudyAbroadCard/>
+          <BesharatRankCard />
           <BookPromo />
           <PriceListLink />
           <TTCBanner />

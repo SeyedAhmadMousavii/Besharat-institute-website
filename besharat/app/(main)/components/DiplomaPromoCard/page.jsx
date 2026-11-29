@@ -30,7 +30,7 @@ export default function DiplomaPromoCard() {
             مشاهده کامل پروپوزال دیپلم ←
           </Link>
         </div>
-        <div className="md:flex w-96 items-center justify-center rounded-l-2xl">
+        <div className="md:flex w-72 items-center justify-center rounded-l-2xl -mr-2">
           <Image 
             src="/assets/sanaz-farahani.webp" 
             alt="ساناز فراهانی - موسس و مدیر آموزشگاه بین‌المللی بشارت" 
