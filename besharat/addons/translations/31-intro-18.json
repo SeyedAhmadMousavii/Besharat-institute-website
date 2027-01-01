@@ -1,0 +1,186 @@
+{
+  "دوره طراحی وب مقدماتی": [
+    "Introductory Web Design Course",
+    "دورة تصميم الويب التمهيدية"
+  ],
+  "۲۴ ساعت": [
+    "24 hours",
+    "۲۴ ساعة"
+  ],
+  "۱۲ جلسه": [
+    "12 sessions",
+    "۱۲ جلسة"
+  ],
+  "+۱۰۰۰ دانشجو": [
+    "1000+ students",
+    "+۱۰۰۰ طالب"
+  ],
+  "حضور آنلاین کسب‌وکارها، امروز به یکی از ضروری‌ترین ارکان رشد و رقابت در بازار تبدیل شده است. طراحی وب‌سایت، نخستین گام رسمی هر کسب‌وکار برای ورود به فضای دیجیتال و ایجاد هویت آنلاین محسوب می‌شود. دوره طراحی وب مقدماتی در آموزشگاه بین‌المللی بشارت، برای افرادی طراحی شده که می‌خواهند از پایه، مهارت طراحی و پیاده‌سازی صفحات وب را به‌صورت اصولی و کاربردی فرا بگیرند و وارد بازار کار پرتقاضای طراحی وب شوند. این دوره بدون نیاز به پیش‌زمینه برنامه‌نویسی، تمام مفاهیم ضروری HTML، CSS و Bootstrap را از مقدماتی تا سطح ساخت پروژه واقعی پوشش می‌دهد.": [
+    "An online presence is now one of the essentials of business growth and competition, and a website is every business's first formal step into the digital world. The Introductory Web Design course at Besharat International Academy is for those who want to learn, from the ground up, to design and build web pages properly and enter the high-demand web design market. With no programming background required, it covers all essential HTML, CSS and Bootstrap concepts, from basics to building a real project.",
+    "أصبح الحضور الإلكتروني اليوم من أهم أركان النمو والمنافسة، ويعد تصميم الموقع أول خطوة رسمية لأي عمل نحو الفضاء الرقمي. صُممت دورة تصميم الويب التمهيدية في معهد بشارت الدولي لمن يريد تعلم تصميم صفحات الويب وتنفيذها من الأساس ودخول سوق العمل المطلوب. ودون الحاجة إلى خلفية برمجية، تغطي جميع المفاهيم الضرورية في HTML وCSS وBootstrap من الأساسيات حتى بناء مشروع حقيقي."
+  ],
+  "چرا طراحی وب را یاد بگیریم؟": [
+    "Why learn web design?",
+    "لماذا نتعلم تصميم الويب؟"
+  ],
+  "هر کسب‌وکار، سازمان یا پروژه‌ای که امروز به‌دنبال حضور مؤثر در فضای آنلاین است، به یک وب‌سایت حرفه‌ای نیاز دارد. طراحان وب با تسلط بر HTML، CSS و فریمورک‌های مدرن مانند Bootstrap، توانایی ساخت صفحات واکنش‌گرا، سریع و سازگار با موبایل را دارند. این مهارت، دروازه ورود به فرصت‌های شغلی متنوعی از جمله همکاری با آژانس‌های دیجیتال، شرکت‌های نرم‌افزاری، تیم‌های فریلنسری و پروژه‌های شخصی است.": [
+    "Every business, organisation or project that wants an effective online presence needs a professional website. Web designers who master HTML, CSS and modern frameworks such as Bootstrap can build fast, responsive, mobile-friendly pages. The skill opens opportunities with digital agencies, software companies, freelance teams and personal projects.",
+    "كل عمل أو مؤسسة أو مشروع يريد حضورًا فعالًا على الإنترنت يحتاج إلى موقع احترافي. ومصممو الويب المتقنون لـHTML وCSS والأطر الحديثة مثل Bootstrap قادرون على بناء صفحات متجاوبة وسريعة ومتوافقة مع الهاتف. وتفتح هذه المهارة فرصًا متنوعة مع الوكالات الرقمية وشركات البرمجيات وفرق العمل الحر والمشاريع الشخصية."
+  ],
+  "دوره طراحی وب مقدماتی، نه‌تنها مهارت فنی ساخت صفحات وب را آموزش می‌دهد، بلکه هنرجو را با اصول تفکر طراحی، ساختاردهی محتوا و تجربه کاربری نیز آشنا می‌کند. این ترکیب، هنرجو را برای ورود به سطوح پیشرفته‌تر مانند JavaScript و فریمورک‌های مدرن آماده می‌سازد.": [
+    "The course teaches not only the technical skill of building pages but also design thinking, content structure and user experience, preparing learners for advanced levels such as JavaScript and modern frameworks.",
+    "لا تعلم الدورة المهارة الفنية لبناء الصفحات فقط، بل تعرّف المتدرب أيضًا على أصول التفكير التصميمي وهيكلة المحتوى وتجربة المستخدم، وتهيئه لمستويات أعلى مثل JavaScript والأطر الحديثة."
+  ],
+  "سرفصل‌های دوره طراحی وب مقدماتی": [
+    "Introductory web design syllabus",
+    "محاور دورة تصميم الويب التمهيدية"
+  ],
+  "۱. مقدمات و مفاهیم پایه وب": [
+    "1. Web basics",
+    "۱. مقدمات الويب ومفاهيمه الأساسية"
+  ],
+  "آشنایی با ساختار وب، نحوه کار مرورگرها، مفهوم سرور و کلاینت، دامنه و هاست، و آشنایی با ابزارهای موردنیاز یک طراح وب. در این بخش، هنرجو با محیط کار و ابزارهای توسعه مانند Visual Studio Code و مرورگرهای مدرن آشنا می‌شود.": [
+    "How the web and browsers work, server and client, domains and hosting, and a web designer's tools. Learners meet the working environment and development tools such as Visual Studio Code and modern browsers.",
+    "التعرف على بنية الويب وعمل المتصفحات ومفهوم الخادم والعميل والنطاق والاستضافة وأدوات مصمم الويب. ويتعرف المتدرب على بيئة العمل وأدوات التطوير مثل Visual Studio Code والمتصفحات الحديثة."
+  ],
+  "۲. HTML؛ زبان ساختار صفحات وب": [
+    "2. HTML: the structural language of web pages",
+    "۲. HTML؛ لغة بنية صفحات الويب"
+  ],
+  "آشنایی با تگ‌های پایه HTML، ساختار یک سند HTML، عناوین، پاراگراف‌ها، لیست‌ها، لینک‌ها و تصاویر. تمرکز این بخش بر درک ساختار صحیح صفحه و رعایت استانداردهای وب است.": [
+    "Basic HTML tags, document structure, headings, paragraphs, lists, links and images, focusing on correct page structure and web standards.",
+    "التعرف على وسوم HTML الأساسية وبنية المستند والعناوين والفقرات والقوائم والروابط والصور، مع التركيز على فهم البنية الصحيحة والالتزام بمعايير الويب."
+  ],
+  "۳. HTML پیشرفته؛ فرم‌ها، جداول و عناصر معنایی": [
+    "3. Advanced HTML: forms, tables and semantic elements",
+    "۳. HTML المتقدم؛ النماذج والجداول والعناصر الدلالية"
+  ],
+  "طراحی فرم‌های تعاملی، ساخت جداول داده، استفاده از تگ‌های معنایی (Semantic) مانند header، nav، section و footer برای بهبود دسترس‌پذیری و سئو.": [
+    "Designing interactive forms and data tables, and using semantic tags such as header, nav, section and footer to improve accessibility and SEO.",
+    "تصميم النماذج التفاعلية وجداول البيانات، واستخدام الوسوم الدلالية (Semantic) مثل header وnav وsection وfooter لتحسين إمكانية الوصول وSEO."
+  ],
+  "۴. CSS؛ زبان استایل‌دهی صفحات وب": [
+    "4. CSS: the styling language of web pages",
+    "۴. CSS؛ لغة تنسيق صفحات الويب"
+  ],
+  "آشنایی با ساختار CSS، انواع انتخابگرها، مدل جعبه‌ای (Box Model)، تنظیم رنگ، فونت، پس‌زمینه، حاشیه و فاصله‌گذاری. هنرجو در این بخش، صفحات HTML را به ظاهری حرفه‌ای و منظم تبدیل می‌کند.": [
+    "CSS structure, selectors, the box model, colour, fonts, backgrounds, borders and spacing. Learners turn HTML pages into tidy, professional designs.",
+    "التعرف على بنية CSS وأنواع المحددات ونموذج الصندوق (Box Model) والألوان والخطوط والخلفيات والحدود والمسافات، ليحول المتدرب صفحات HTML إلى مظهر احترافي منظم."
+  ],
+  "۵. چیدمان و طرح‌بندی با CSS": [
+    "5. Layout with CSS",
+    "۵. التخطيط باستخدام CSS"
+  ],
+  "آشنایی با روش‌های چیدمان مدرن مانند Flexbox و Grid برای طراحی ساختارهای پیچیده و واکنش‌گرا. این بخش، مهارت اصلی یک طراح وب حرفه‌ای محسوب می‌شود.": [
+    "Modern layout methods such as Flexbox and Grid for complex, responsive structures: a core skill of a professional web designer.",
+    "التعرف على أساليب التخطيط الحديثة مثل Flexbox وGrid لتصميم بنى معقدة ومتجاوبة، وهي المهارة الأساسية لمصمم الويب المحترف."
+  ],
+  "۶. طراحی واکنش‌گرا (Responsive Design)": [
+    "6. Responsive design",
+    "۶. التصميم المتجاوب (Responsive Design)"
+  ],
+  "آشنایی با Media Query‌ها و اصول طراحی واکنش‌گرا برای نمایش صحیح صفحات در دستگاه‌های مختلف (موبایل، تبلت و دسکتاپ).": [
+    "Media queries and responsive design principles so pages display correctly on mobiles, tablets and desktops.",
+    "التعرف على Media Query وأصول التصميم المتجاوب لعرض الصفحات بشكل صحيح على الهاتف والجهاز اللوحي والحاسوب."
+  ],
+  "۷. Bootstrap؛ فریمورک طراحی سریع و مدرن": [
+    "7. Bootstrap: a fast, modern design framework",
+    "۷. Bootstrap؛ إطار التصميم السريع والحديث"
+  ],
+  "آشنایی با فریمورک Bootstrap، سیستم شبکه‌ای (Grid System) آن، کامپوننت‌های آماده مانند دکمه‌ها، فرم‌ها، کارت‌ها و نوار ناوبری. هنرجو در این بخش، وب‌سایت‌های واکنش‌گرا و حرفه‌ای را با سرعت و استاندارد بالا پیاده‌سازی می‌کند.": [
+    "The Bootstrap framework, its grid system and ready components such as buttons, forms, cards and navigation bars, to build responsive, professional sites quickly and to a high standard.",
+    "التعرف على إطار Bootstrap ونظامه الشبكي ومكوناته الجاهزة كالأزرار والنماذج والبطاقات وشريط التنقل، لتنفيذ مواقع متجاوبة واحترافية بسرعة وجودة عالية."
+  ],
+  "۸. اصول سئو و بهینه‌سازی صفحات": [
+    "8. SEO and page optimisation",
+    "۸. أصول SEO وتحسين الصفحات"
+  ],
+  "آشنایی با اصول اولیه سئو (SEO) در طراحی وب، ساختار صحیح HTML برای موتورهای جستجو، بهینه‌سازی سرعت بارگذاری و رعایت اصول دسترس‌پذیری.": [
+    "Basic SEO in web design, correct HTML structure for search engines, faster loading and accessibility.",
+    "التعرف على أساسيات SEO في تصميم الويب، وبنية HTML الصحيحة لمحركات البحث، وتحسين سرعة التحميل، ومراعاة إمكانية الوصول."
+  ],
+  "۹. پروژه پایانی؛ ساخت یک وب‌سایت کامل": [
+    "9. Final project: a complete website",
+    "۹. المشروع النهائي؛ بناء موقع كامل"
+  ],
+  "طراحی و پیاده‌سازی یک وب‌سایت چندصفحه‌ای واکنش‌گرا با استفاده از HTML، CSS و Bootstrap، به‌عنوان نمونه‌کار حرفه‌ای هنرجو در بازار کار. این پروژه تمام مهارت‌های آموخته‌شده را در یک نمونه واقعی به کار می‌گیرد.": [
+    "Designing and building a responsive multi-page website with HTML, CSS and Bootstrap as a professional portfolio piece, applying every skill learned to a real example.",
+    "تصميم وتنفيذ موقع متجاوب متعدد الصفحات باستخدام HTML وCSS وBootstrap ليكون نموذج عمل احترافيًا للمتدرب، يوظف فيه جميع المهارات المكتسبة."
+  ],
+  "پیش‌نیازهای دوره": [
+    "Course prerequisites",
+    "متطلبات الدورة"
+  ],
+  "این دوره هیچ پیش‌نیاز تخصصی در برنامه‌نویسی ندارد و برای همه علاقه‌مندان قابل شرکت است. آشنایی مقدماتی با کامپیوتر و مهارت‌های پایه ICDL برای بهره‌مندی کامل از دوره کافی است.": [
+    "No specialist programming knowledge is needed and anyone interested can join. Basic computer and ICDL skills are enough to benefit fully.",
+    "لا تتطلب الدورة أي معرفة برمجية متخصصة ويمكن لجميع المهتمين المشاركة. وتكفي المعرفة الأولية بالحاسوب ومهارات ICDL الأساسية."
+  ],
+  "مخاطبان دوره": [
+    "Who it is for",
+    "الفئة المستهدفة"
+  ],
+  "افراد علاقه‌مند به ورود به حوزه طراحی و توسعه وب": [
+    "People interested in web design and development",
+    "المهتمون بدخول مجال تصميم الويب وتطويره"
+  ],
+  "دانشجویان و فارغ‌التحصیلان رشته‌های کامپیوتر و فناوری اطلاعات": [
+    "Students and graduates of computing and IT",
+    "طلاب وخريجو الحاسوب وتقنية المعلومات"
+  ],
+  "صاحبان کسب‌وکار که می‌خواهند سایت خود را مدیریت کنند": [
+    "Business owners who want to manage their own site",
+    "أصحاب الأعمال الراغبون في إدارة مواقعهم"
+  ],
+  "طراحان گرافیک که به‌دنبال توسعه مهارت‌های وب هستند": [
+    "Graphic designers looking to develop web skills",
+    "مصممو الجرافيك الراغبون في تطوير مهارات الويب"
+  ],
+  "علاقه‌مندان به فریلنسری و کسب درآمد از طراحی وب": [
+    "Those interested in freelancing and earning from web design",
+    "المهتمون بالعمل الحر وكسب الدخل من تصميم الويب"
+  ],
+  "دستاوردهای دوره": [
+    "Course outcomes",
+    "مكتسبات الدورة"
+  ],
+  "تسلط بر HTML و ساختاردهی صفحات وب مطابق استاندارد": [
+    "Mastery of HTML and standards-compliant page structure",
+    "إتقان HTML وهيكلة صفحات الويب وفق المعايير"
+  ],
+  "توانایی استایل‌دهی حرفه‌ای صفحات با CSS": [
+    "Professional page styling with CSS",
+    "القدرة على تنسيق الصفحات باحتراف باستخدام CSS"
+  ],
+  "طراحی چیدمان‌های مدرن با Flexbox و Grid": [
+    "Modern layouts with Flexbox and Grid",
+    "تصميم تخطيطات حديثة باستخدام Flexbox وGrid"
+  ],
+  "ساخت وب‌سایت‌های واکنش‌گرا با Bootstrap": [
+    "Responsive websites with Bootstrap",
+    "بناء مواقع متجاوبة باستخدام Bootstrap"
+  ],
+  "آشنایی با اصول سئو و بهینه‌سازی صفحات وب": [
+    "Knowledge of SEO and web page optimisation",
+    "التعرف على أصول SEO وتحسين صفحات الويب"
+  ],
+  "توانایی ارائه نمونه‌کار حرفه‌ای و ورود به بازار کار طراحی وب": [
+    "A professional portfolio and entry to the web design job market",
+    "القدرة على تقديم نماذج أعمال احترافية ودخول سوق تصميم الويب"
+  ],
+  "ساختار و مدت برگزاری دوره": [
+    "Course structure and length",
+    "بنية الدورة ومدتها"
+  ],
+  "این دوره در قالب ۱۲ جلسه و مجموعاً ۲۴ ساعت آموزشی برگزار می‌شود. هر جلسه شامل بخش تئوری و بخش عملی است تا هنرجو مفاهیم را به‌صورت هم‌زمان در محیط کدنویسی تمرین کند. پس از پایان دوره، هنرجویان موفق گواهی پایان دوره معتبر از آموزشگاه بین‌المللی بشارت دریافت می‌کنند.": [
+    "The course has 12 sessions, 24 teaching hours in total. Each session has theory and practice, so learners apply concepts in code straight away. Successful learners receive a recognised certificate from Besharat International Academy.",
+    "تقام الدورة في ۱۲ جلسة بمجموع ۲۴ ساعة تعليمية. وتشمل كل جلسة قسمًا نظريًا وآخر عمليًا ليتدرب المتعلم على المفاهيم في بيئة البرمجة مباشرة. ويحصل الناجحون على شهادة معتمدة من معهد بشارت الدولي."
+  ],
+  "آموزشگاه بین‌المللی بشارت با بیش از ۲۶ سال سابقه فعالیت آموزشی و بهره‌مندی از مجوزهای رسمی سازمان فنی و حرفه‌ای، وزارت آموزش‌وپرورش و وزارت تعاون، کار و رفاه اجتماعی، دوره‌های تخصصی طراحی وب را با تمرکز بر مهارت‌های کاربردی و نیاز واقعی بازار کار برگزار می‌کند. اساتید دوره از متخصصان فعال در پروژه‌های صنعتی هستند و محتوای آموزشی مطابق آخرین استانداردهای جهانی به‌روزرسانی می‌شود.": [
+    "With over 26 years of teaching and official licences from the Technical and Vocational Training Organization, the Ministry of Education and the Ministry of Cooperatives, Labour and Social Welfare, Besharat International Academy runs specialist web design courses focused on practical skills and market needs. Instructors are specialists active in industry projects, and content is updated to the latest world standards.",
+    "بخبرة تزيد على ۲۶ عامًا وتراخيص رسمية من منظمة التعليم الفني والمهني ووزارة التربية والتعليم ووزارة التعاون والعمل والرفاه الاجتماعي، يقيم معهد بشارت الدولي دورات تخصصية في تصميم الويب تركز على المهارات التطبيقية وحاجة سوق العمل. ويدرّسها متخصصون ناشطون في مشاريع صناعية، ويُحدَّث المحتوى وفق أحدث المعايير العالمية."
+  ],
+  "برای مشاوره و ثبت‌نام در دوره طراحی وب مقدماتی، با کارشناسان آموزشگاه بین‌المللی بشارت در تماس باشید.": [
+    "For advice and registration for the Introductory Web Design course, contact the experts at Besharat International Academy.",
+    "للاستشارة والتسجيل في دورة تصميم الويب التمهيدية تواصلوا مع خبراء معهد بشارت الدولي."
+  ]
+}

@@ -15,7 +15,7 @@ export default function MainBanner() {
           </h1>
 
           <div className="space-y-3 mb-4">
-            <p className="text-[#1A1A2E] text-base md:text-xl text-center md:text-start font-semibold border-r-4 border-[#D4AF37] pr-3">
+            <p className="text-[#1A1A2E] text-base md:text-xl text-center md:text-start font-semibold pr-3">
               مرجع تخصصی آموزش مهارت‌های فنی و حرفه‌ای از سال ۱۳۷۹ تاکنون
             </p>
             <p className="text-[#1A1A2E] text-sm md:text-lg text-center md:text-start leading-relaxed">

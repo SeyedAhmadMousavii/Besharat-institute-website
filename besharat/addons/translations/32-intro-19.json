@@ -1,0 +1,182 @@
+{
+  "دوره طراحی وب تکمیلی (JavaScript)": [
+    "Advanced Web Design Course (JavaScript)",
+    "دورة تصميم الويب التكميلية (JavaScript)"
+  ],
+  "پس از تسلط بر HTML و CSS، گام بعدی در مسیر حرفه‌ای طراحی وب، یادگیری زبان برنامه‌نویسی JavaScript است؛ زبانی که صفحات ایستا را به وب‌سایت‌های پویا و تعاملی تبدیل می‌کند. دوره طراحی وب تکمیلی در آموزشگاه بین‌المللی بشارت، برای افرادی طراحی شده که پیش‌زمینه‌ای در مبانی طراحی وب دارند و می‌خواهند توانایی‌های خود را در ساخت وب‌سایت‌های حرفه‌ای، تعاملی و مبتنی بر داده گسترش دهند. در این دوره، JavaScript از مبانی تا مفاهیم پیشرفته مانند کار با API، برنامه‌نویسی غیرهمزمان (Asynchronous) و بهینه‌سازی عملکرد وب‌سایت آموزش داده می‌شود.": [
+    "After mastering HTML and CSS, the next step in professional web design is JavaScript, the programming language that turns static pages into dynamic, interactive sites. The Advanced Web Design course at Besharat International Academy is for those with web design basics who want to build professional, interactive, data-driven websites. JavaScript is taught from fundamentals to advanced topics such as APIs, asynchronous programming and performance optimisation.",
+    "بعد إتقان HTML وCSS تأتي الخطوة التالية في تصميم الويب الاحترافي، وهي تعلم JavaScript، اللغة التي تحول الصفحات الثابتة إلى مواقع ديناميكية وتفاعلية. صُممت دورة تصميم الويب التكميلية في معهد بشارت الدولي لمن لديه أساسيات تصميم الويب ويريد بناء مواقع احترافية وتفاعلية قائمة على البيانات. وتُعلَّم فيها JavaScript من الأساسيات حتى المفاهيم المتقدمة كالعمل مع API والبرمجة غير المتزامنة (Asynchronous) وتحسين أداء الموقع."
+  ],
+  "چرا یادگیری JavaScript ضروری است؟": [
+    "Why is learning JavaScript essential?",
+    "لماذا يعد تعلم JavaScript ضروريًا؟"
+  ],
+  "JavaScript امروز پرکاربردترین زبان برنامه‌نویسی وب در جهان است و در تمام مرورگرهای مدرن به‌صورت بومی پشتیبانی می‌شود. این زبان، تنها ابزار ساخت صفحات پویا در سمت کلاینت است و ستون فقرات تمام فریمورک‌های مدرن مانند React، Vue و Angular محسوب می‌شود. تسلط بر JavaScript، دروازه ورود به فرصت‌های شغلی گسترده‌ای در حوزه طراحی وب، توسعه فرانت‌اند و برنامه‌نویسی فول‌استک است.": [
+    "JavaScript is now the world's most widely used web programming language and is natively supported by all modern browsers. It is the only tool for dynamic client-side pages and the backbone of modern frameworks such as React, Vue and Angular. Mastering it opens many jobs in web design, front-end development and full-stack programming.",
+    "تعد JavaScript اليوم أكثر لغات برمجة الويب استخدامًا في العالم، وتدعمها جميع المتصفحات الحديثة أصلًا. وهي الأداة الوحيدة لبناء صفحات ديناميكية من جهة العميل، والعمود الفقري للأطر الحديثة مثل React وVue وAngular. وإتقانها يفتح فرص عمل واسعة في تصميم الويب وتطوير الواجهات الأمامية والبرمجة الشاملة (Full Stack)."
+  ],
+  "در بازار کار امروز، کارفرمایان به‌دنبال طراحان وبی هستند که تنها صفحات ایستا نسازند، بلکه بتوانند تجربه کاربری پویا، واکنش‌گرا و تعاملی ایجاد کنند. این دوره با تمرکز بر پیاده‌سازی عملی و پروژه‌محور، هنرجو را برای پاسخ به همین نیاز بازار آماده می‌کند.": [
+    "Today employers want web designers who build not just static pages but dynamic, responsive, interactive user experiences. This practical, project-based course prepares learners for exactly that need.",
+    "يبحث أصحاب العمل اليوم عن مصممي ويب لا يكتفون بالصفحات الثابتة، بل يصنعون تجربة مستخدم ديناميكية ومتجاوبة وتفاعلية. وتهيئ هذه الدورة المتدرب لهذه الحاجة بالتركيز على التطبيق العملي والمشاريع."
+  ],
+  "سرفصل‌های دوره طراحی وب تکمیلی": [
+    "Advanced web design syllabus",
+    "محاور دورة تصميم الويب التكميلية"
+  ],
+  "۱. مقدمات و ساختار زبان JavaScript": [
+    "1. JavaScript basics and structure",
+    "۱. مقدمات لغة JavaScript وبنيتها"
+  ],
+  "آشنایی با محیط اجرای JavaScript، نحوه اتصال آن به HTML، ساختار دستورات، کامنت‌گذاری و ابزارهای اشکال‌زدایی (Debugging) در مرورگر.": [
+    "The JavaScript runtime, linking it to HTML, statement structure, comments and browser debugging tools.",
+    "التعرف على بيئة تشغيل JavaScript وطريقة ربطها بـHTML وبنية الأوامر وكتابة التعليقات وأدوات تصحيح الأخطاء (Debugging) في المتصفح."
+  ],
+  "۲. متغیرها، انواع داده و عملگرها": [
+    "2. Variables, data types and operators",
+    "۲. المتغيرات وأنواع البيانات والعوامل"
+  ],
+  "آشنایی با متغیرها (let، const، var)، انواع داده اولیه، تبدیل نوع، عملگرهای ریاضی، منطقی و مقایسه‌ای، و درک مفهوم Scope در JavaScript.": [
+    "Variables (let, const, var), primitive types, type conversion, arithmetic, logical and comparison operators, and scope.",
+    "التعرف على المتغيرات (let وconst وvar) وأنواع البيانات الأولية وتحويل الأنواع والعوامل الحسابية والمنطقية وعوامل المقارنة ومفهوم النطاق (Scope)."
+  ],
+  "۳. ساختارهای کنترلی و حلقه‌ها": [
+    "3. Control structures and loops",
+    "۳. بنى التحكم والحلقات"
+  ],
+  "پیاده‌سازی شرط‌ها (if/else، switch) و حلقه‌ها (for، while، do-while) همراه با تمرین‌های کاربردی برای تسلط بر منطق برنامه‌نویسی.": [
+    "Conditions (if/else, switch) and loops (for, while, do-while) with practical exercises to master programming logic.",
+    "تطبيق الشروط (if/else وswitch) والحلقات (for وwhile وdo-while) مع تمارين تطبيقية لإتقان منطق البرمجة."
+  ],
+  "۴. توابع و برنامه‌نویسی تابعی": [
+    "4. Functions and functional programming",
+    "۴. الدوال والبرمجة الوظيفية"
+  ],
+  "تعریف توابع، پارامترها، مقدار بازگشتی، توابع بی‌نام (Anonymous)، توابع پیکانی (Arrow Functions) و مفهوم Callback.": [
+    "Defining functions, parameters, return values, anonymous functions, arrow functions and callbacks.",
+    "تعريف الدوال والمعاملات والقيمة المرجعة والدوال المجهولة (Anonymous) والدوال السهمية (Arrow Functions) ومفهوم Callback."
+  ],
+  "۵. آرایه‌ها و اشیاء": [
+    "5. Arrays and objects",
+    "۵. المصفوفات والكائنات"
+  ],
+  "کار با آرایه‌ها (Arrays) و اشیاء (Objects)، متدهای پرکاربرد آرایه مانند map، filter و reduce، و درک ساختار داده‌های پیچیده.": [
+    "Working with arrays and objects, common array methods such as map, filter and reduce, and complex data structures.",
+    "العمل بالمصفوفات (Arrays) والكائنات (Objects) ودوال المصفوفات الشائعة مثل map وfilter وreduce وفهم بنى البيانات المعقدة."
+  ],
+  "۶. دستکاری DOM و تعامل با صفحه": [
+    "6. DOM manipulation and page interaction",
+    "۶. التعامل مع DOM والتفاعل مع الصفحة"
+  ],
+  "آشنایی با Document Object Model، انتخاب عناصر HTML، تغییر محتوا، استایل و ویژگی‌ها، و ساخت عناصر جدید به‌صورت پویا با JavaScript.": [
+    "The Document Object Model, selecting HTML elements, changing content, styles and attributes, and creating elements dynamically with JavaScript.",
+    "التعرف على Document Object Model واختيار عناصر HTML وتغيير المحتوى والتنسيق والخصائص وإنشاء عناصر جديدة ديناميكيًا باستخدام JavaScript."
+  ],
+  "۷. مدیریت رویدادها (Events)": [
+    "7. Event handling",
+    "۷. إدارة الأحداث (Events)"
+  ],
+  "آشنایی با انواع رویدادها (click، input، submit و ...)، نحوه اتصال رویدادها، Event Object و مفهوم Event Delegation برای مدیریت بهینه تعامل کاربر.": [
+    "Event types (click, input, submit and so on), attaching events, the event object and event delegation for efficient interaction.",
+    "التعرف على أنواع الأحداث (click وinput وsubmit وغيرها) وطريقة ربطها وEvent Object ومفهوم Event Delegation لإدارة تفاعل المستخدم بكفاءة."
+  ],
+  "۸. برنامه‌نویسی غیرهمزمان و کار با APIها": [
+    "8. Asynchronous programming and APIs",
+    "۸. البرمجة غير المتزامنة والعمل مع APIs"
+  ],
+  "آشنایی با مفهوم Asynchronous، Promises، Async/Await و Fetch API برای دریافت داده از سرورها و اتصال وب‌سایت به سرویس‌های خارجی و REST API.": [
+    "Asynchronous concepts, Promises, async/await and the Fetch API to get data from servers and connect the site to external services and REST APIs.",
+    "التعرف على مفهوم Asynchronous وPromises وAsync/Await وFetch API لجلب البيانات من الخوادم وربط الموقع بالخدمات الخارجية وREST API."
+  ],
+  "۹. ذخیره‌سازی داده در سمت کلاینت": [
+    "9. Client-side data storage",
+    "۹. تخزين البيانات من جهة العميل"
+  ],
+  "آشنایی با LocalStorage و SessionStorage برای ذخیره‌سازی داده‌ها در مرورگر و ساخت قابلیت‌هایی مانند سبد خرید، فرم‌های ماندگار و تنظیمات کاربر.": [
+    "LocalStorage and SessionStorage to store data in the browser and build features such as a shopping cart, persistent forms and user settings.",
+    "التعرف على LocalStorage وSessionStorage لتخزين البيانات في المتصفح وبناء ميزات مثل سلة التسوق والنماذج الدائمة وإعدادات المستخدم."
+  ],
+  "۱۰. انیمیشن و افکت‌های تعاملی": [
+    "10. Animation and interactive effects",
+    "۱۰. الرسوم المتحركة والتأثيرات التفاعلية"
+  ],
+  "پیاده‌سازی انیمیشن‌های ساده با JavaScript، کار با CSS Transition و ساخت افکت‌های تعاملی برای بهبود تجربه کاربری.": [
+    "Simple JavaScript animations, CSS transitions and interactive effects to improve user experience.",
+    "تنفيذ رسوم متحركة بسيطة باستخدام JavaScript والعمل مع CSS Transition وصنع تأثيرات تفاعلية لتحسين تجربة المستخدم."
+  ],
+  "۱۱. اصول بهینه‌سازی و پاک‌نویسی کد": [
+    "11. Optimisation and clean code",
+    "۱۱. أصول التحسين وكتابة الشيفرة النظيفة"
+  ],
+  "رعایت اصول Clean Code، ماژولارنویسی، کاهش تکرار، مدیریت خطا (Error Handling) و بهینه‌سازی عملکرد صفحات وب.": [
+    "Clean code principles, modularity, less repetition, error handling and page performance optimisation.",
+    "الالتزام بأصول Clean Code والبرمجة المعيارية وتقليل التكرار وإدارة الأخطاء (Error Handling) وتحسين أداء صفحات الويب."
+  ],
+  "۱۲. پروژه پایانی؛ ساخت وب‌سایت پویا و تعاملی": [
+    "12. Final project: a dynamic, interactive website",
+    "۱۲. المشروع النهائي؛ بناء موقع ديناميكي تفاعلي"
+  ],
+  "طراحی و پیاده‌سازی یک وب‌سایت کامل پویا با اتصال به API خارجی، مدیریت رویدادها و ذخیره‌سازی داده‌ها؛ به‌عنوان نمونه‌کار حرفه‌ای هنرجو در بازار کار.": [
+    "Designing and building a complete dynamic site with an external API, event handling and data storage, as a professional portfolio piece.",
+    "تصميم وتنفيذ موقع ديناميكي كامل متصل بـAPI خارجي مع إدارة الأحداث وتخزين البيانات، ليكون نموذج عمل احترافيًا للمتدرب في سوق العمل."
+  ],
+  "این دوره برای افرادی طراحی شده که دوره طراحی وب مقدماتی را گذرانده‌اند یا با HTML و CSS آشنایی کافی دارند. آشنایی مقدماتی با کامپیوتر و مهارت‌های پایه ICDL نیز برای بهره‌مندی کامل از دوره توصیه می‌شود.": [
+    "The course is for those who have completed the introductory web design course or know HTML and CSS well enough. Basic computer and ICDL skills are also recommended.",
+    "صُممت الدورة لمن اجتاز دورة تصميم الويب التمهيدية أو لديه معرفة كافية بـHTML وCSS. كما يُنصح بالمعرفة الأولية بالحاسوب ومهارات ICDL الأساسية."
+  ],
+  "فارغ‌التحصیلان دوره طراحی وب مقدماتی": [
+    "Graduates of the introductory web design course",
+    "خريجو دورة تصميم الويب التمهيدية"
+  ],
+  "طراحان وب که می‌خواهند صفحات پویا و تعاملی بسازند": [
+    "Web designers who want to build dynamic, interactive pages",
+    "مصممو الويب الراغبون في بناء صفحات ديناميكية وتفاعلية"
+  ],
+  "دانشجویان رشته‌های کامپیوتر و فناوری اطلاعات": [
+    "Computing and IT students",
+    "طلاب الحاسوب وتقنية المعلومات"
+  ],
+  "افرادی که به‌دنبال ورود به حوزه توسعه فرانت‌اند هستند": [
+    "People looking to enter front-end development",
+    "الراغبون في دخول مجال تطوير الواجهات الأمامية"
+  ],
+  "علاقه‌مندان به فریلنسری و پروژه‌های واقعی وب": [
+    "Those interested in freelancing and real web projects",
+    "المهتمون بالعمل الحر ومشاريع الويب الحقيقية"
+  ],
+  "تسلط بر مبانی و مفاهیم پیشرفته زبان JavaScript": [
+    "Mastery of JavaScript basics and advanced concepts",
+    "إتقان أساسيات JavaScript ومفاهيمها المتقدمة"
+  ],
+  "توانایی ساخت صفحات وب پویا و تعاملی": [
+    "The ability to build dynamic, interactive web pages",
+    "القدرة على بناء صفحات ويب ديناميكية وتفاعلية"
+  ],
+  "کار با DOM و مدیریت رویدادها به‌صورت حرفه‌ای": [
+    "Professional work with the DOM and events",
+    "العمل مع DOM وإدارة الأحداث باحتراف"
+  ],
+  "اتصال وب‌سایت به APIها و سرویس‌های خارجی": [
+    "Connecting websites to APIs and external services",
+    "ربط الموقع بـAPIs والخدمات الخارجية"
+  ],
+  "پیاده‌سازی برنامه‌نویسی غیرهمزمان با Promises و Async/Await": [
+    "Asynchronous programming with Promises and async/await",
+    "تطبيق البرمجة غير المتزامنة باستخدام Promises وAsync/Await"
+  ],
+  "آمادگی برای ورود به یادگیری فریمورک‌های مدرن مانند React": [
+    "Readiness to learn modern frameworks such as React",
+    "الاستعداد لتعلم الأطر الحديثة مثل React"
+  ],
+  "این دوره در قالب ۱۲ جلسه و مجموعاً ۲۴ ساعت آموزشی برگزار می‌شود. هر جلسه شامل بخش تئوری و بخش عملی کدنویسی است تا هنرجو مفاهیم را به‌صورت هم‌زمان در محیط کدنویسی تمرین کند. پس از پایان دوره، هنرجویان موفق گواهی پایان دوره معتبر از آموزشگاه بین‌المللی بشارت دریافت می‌کنند.": [
+    "The course has 12 sessions, 24 teaching hours in total. Each session has theory and hands-on coding, so learners apply concepts straight away. Successful learners receive a recognised certificate from Besharat International Academy.",
+    "تقام الدورة في ۱۲ جلسة بمجموع ۲۴ ساعة تعليمية. وتشمل كل جلسة قسمًا نظريًا وقسمًا عمليًا في البرمجة ليتدرب المتعلم على المفاهيم مباشرة. ويحصل الناجحون على شهادة معتمدة من معهد بشارت الدولي."
+  ],
+  "آموزشگاه بین‌المللی بشارت با بیش از ۲۶ سال سابقه فعالیت آموزشی و بهره‌مندی از مجوزهای رسمی سازمان فنی و حرفه‌ای، وزارت آموزش‌وپرورش و وزارت تعاون، کار و رفاه اجتماعی، دوره‌های تخصصی برنامه‌نویسی و طراحی وب را با تمرکز بر مهارت‌های کاربردی و نیاز واقعی بازار کار برگزار می‌کند. اساتید دوره از متخصصان فعال در پروژه‌های صنعتی هستند و محتوای آموزشی مطابق آخرین استانداردهای جهانی به‌روزرسانی می‌شود.": [
+    "With over 26 years of teaching and official licences from the Technical and Vocational Training Organization, the Ministry of Education and the Ministry of Cooperatives, Labour and Social Welfare, Besharat International Academy runs specialist programming and web design courses focused on practical skills and market needs. Instructors are specialists active in industry projects, and content is updated to the latest world standards.",
+    "بخبرة تزيد على ۲۶ عامًا وتراخيص رسمية من منظمة التعليم الفني والمهني ووزارة التربية والتعليم ووزارة التعاون والعمل والرفاه الاجتماعي، يقيم معهد بشارت الدولي دورات تخصصية في البرمجة وتصميم الويب تركز على المهارات التطبيقية وحاجة سوق العمل. ويدرّسها متخصصون ناشطون في مشاريع صناعية، ويُحدَّث المحتوى وفق أحدث المعايير العالمية."
+  ],
+  "برای مشاوره و ثبت‌نام در دوره طراحی وب تکمیلی، با کارشناسان آموزشگاه بین‌المللی بشارت در تماس باشید.": [
+    "For advice and registration for the Advanced Web Design course, contact the experts at Besharat International Academy.",
+    "للاستشارة والتسجيل في دورة تصميم الويب التكميلية تواصلوا مع خبراء معهد بشارت الدولي."
+  ]
+}

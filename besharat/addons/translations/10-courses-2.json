@@ -1,0 +1,322 @@
+{
+  "حسابداری شرکت‌ها": [
+    "Corporate accounting",
+    "محاسبة الشركات"
+  ],
+  "حسابداری مالی و صنعتی": [
+    "Financial and industrial accounting",
+    "المحاسبة المالية والصناعية"
+  ],
+  "حسابداری مالی": [
+    "Financial accounting",
+    "المحاسبة المالية"
+  ],
+  "حسابداری صنعتی": [
+    "Industrial accounting",
+    "المحاسبة الصناعية"
+  ],
+  "تجزیه و تحلیل صورت‌های مالی": [
+    "Financial statement analysis",
+    "تحليل القوائم المالية"
+  ],
+  "مدیریت هزینه‌ها": [
+    "Cost management",
+    "إدارة التكاليف"
+  ],
+  "بودجه‌بندی و کنترل مالی": [
+    "Budgeting and financial control",
+    "إعداد الموازنة والرقابة المالية"
+  ],
+  "حسابداری مالیاتی": [
+    "Tax accounting",
+    "المحاسبة الضريبية"
+  ],
+  "مبانی قوانین مالیاتی": [
+    "Tax law fundamentals",
+    "أساسيات قوانين الضرائب"
+  ],
+  "مالیات‌های مستقیم": [
+    "Direct taxes",
+    "الضرائب المباشرة"
+  ],
+  "مالیات بر ارزش افزوده": [
+    "Value added tax",
+    "ضريبة القيمة المضافة"
+  ],
+  "تنظیم اظهارنامه مالیاتی": [
+    "Preparing tax returns",
+    "إعداد الإقرار الضريبي"
+  ],
+  "سامانه مؤدیان": [
+    "Taxpayers system",
+    "منظومة المكلفين"
+  ],
+  "صورتحساب الکترونیکی": [
+    "Electronic invoices",
+    "الفاتورة الإلكترونية"
+  ],
+  "آشنایی با فرآیندهای مالیاتی شرکت‌ها": [
+    "Company tax processes",
+    "التعرف على الإجراءات الضريبية للشركات"
+  ],
+  "حقوق و دستمزد و امور بیمه": [
+    "Payroll and insurance",
+    "الرواتب والأجور وشؤون التأمين"
+  ],
+  "محاسبه حقوق و دستمزد": [
+    "Payroll calculation",
+    "حساب الرواتب والأجور"
+  ],
+  "قوانین کار": [
+    "Labour law",
+    "قوانين العمل"
+  ],
+  "محاسبه مزایا و کسورات": [
+    "Calculating benefits and deductions",
+    "حساب المزايا والاستقطاعات"
+  ],
+  "بیمه تأمین اجتماعی": [
+    "Social security insurance",
+    "التأمينات الاجتماعية"
+  ],
+  "تهیه لیست بیمه": [
+    "Preparing insurance lists",
+    "إعداد قوائم التأمين"
+  ],
+  "محاسبات سنوات و عیدی": [
+    "Service pay and New Year bonus calculations",
+    "حساب مكافأة نهاية الخدمة والعيدية"
+  ],
+  "نرم‌افزارهای حسابداری": [
+    "Accounting software",
+    "برامج المحاسبة"
+  ],
+  "نرم‌افزارهای حسابداری کاربردی": [
+    "Applied accounting software",
+    "برامج المحاسبة التطبيقية"
+  ],
+  "ثبت و مدیریت اسناد مالی": [
+    "Recording and managing financial documents",
+    "تسجيل المستندات المالية وإدارتها"
+  ],
+  "تهیه گزارش‌های مالی": [
+    "Preparing financial reports",
+    "إعداد التقارير المالية"
+  ],
+  "مدیریت حساب‌های دریافتنی و پرداختنی": [
+    "Managing receivables and payables",
+    "إدارة الذمم المدينة والدائنة"
+  ],
+  "انبارداری و حسابداری انبار": [
+    "Warehousing and inventory accounting",
+    "إدارة المستودعات ومحاسبة المخازن"
+  ],
+  "Excel ویژه حسابداران": [
+    "Excel for accountants",
+    "Excel للمحاسبين"
+  ],
+  "حسابداری و مدیریت مالی کسب‌وکار": [
+    "Business accounting and financial management",
+    "المحاسبة والإدارة المالية للأعمال"
+  ],
+  "مدیریت جریان نقدی": [
+    "Cash flow management",
+    "إدارة التدفق النقدي"
+  ],
+  "برنامه‌ریزی مالی": [
+    "Financial planning",
+    "التخطيط المالي"
+  ],
+  "تحلیل عملکرد مالی": [
+    "Financial performance analysis",
+    "تحليل الأداء المالي"
+  ],
+  "مدیریت سرمایه در گردش": [
+    "Working capital management",
+    "إدارة رأس المال العامل"
+  ],
+  "کنترل هزینه‌ها": [
+    "Cost control",
+    "ضبط التكاليف"
+  ],
+  "تصمیم‌گیری مالی": [
+    "Financial decision-making",
+    "اتخاذ القرارات المالية"
+  ],
+  "حسابدار، کمک‌حسابدار، کارشناس امور مالی، کارشناس حقوق و دستمزد، کارشناس مالیاتی، مسئول حسابداری شرکت‌ها و کارشناس تحلیل مالی": [
+    "Accountant, assistant accountant, finance officer, payroll specialist, tax specialist, company accounting supervisor and financial analyst",
+    "محاسب، مساعد محاسب، أخصائي مالي، أخصائي رواتب، أخصائي ضرائب، مسؤول محاسبة الشركات ومحلل مالي"
+  ],
+  "حسابداری را حرفه‌ای بیاموزید و به یکی از نیروهای کلیدی هر کسب‌وکار تبدیل شوید.": [
+    "Learn accounting professionally and become a key member of any business.",
+    "تعلّم المحاسبة باحتراف وكن من الكوادر الأساسية في أي عمل."
+  ],
+  "چرا دپارتمان مدیریت ارشد کسب‌وکار (MBA) و توسعه فردی؟": [
+    "Why the Senior Business Management (MBA) and Personal Development department?",
+    "لماذا قسم الإدارة العليا للأعمال (MBA) وتطوير الذات؟"
+  ],
+  "در دنیای رقابتی امروز، موفقیت تنها به ایده، سرمایه یا تحصیلات دانشگاهی محدود نمی‌شود. اداره یک کسب‌وکار به دانش مدیریت، برنامه‌ریزی استراتژیک، بازاریابی و تحلیل مالی نیاز دارد. در کنار آن، خودشناسی، ارتباط مؤثر، مدیریت احساسات و تصمیم‌گیری صحیح، پایه پیشرفت در زندگی و کار هستند. این دو حوزه مکمل یکدیگرند: کسی که خود را بهتر می‌شناسد و مدیریت می‌کند، در هدایت تیم، سازمان و کسب‌وکار نیز تواناتر است. دپارتمان مدیریت ارشد کسب‌وکار (MBA) و توسعه فردی آموزشگاه بین‌المللی بشارت با همین نگاه، آموزش مهارت‌های فردی و ارتباطی را در کنار دانش تخصصی مدیریت، کارآفرینی و تجارت ارائه می‌کند. هدف ما تربیت مدیران، کارآفرینان و کارشناسانی است که با شناخت ظرفیت‌های خود، آگاهانه در مسیر رشد فردی و حرفه‌ای حرکت کنند.": [
+    "In today's competitive world, success takes more than an idea, capital or a university degree. Running a business needs knowledge of management, strategic planning, marketing and financial analysis, while self-knowledge, communication, emotional management and sound decisions underpin progress in life and work. The two complement each other: someone who knows and manages themselves better can also lead a team, organisation and business better. Besharat International Academy's MBA and Personal Development department teaches personal and communication skills alongside management, entrepreneurship and commerce, to develop managers, entrepreneurs and specialists who grow personally and professionally with an awareness of their abilities.",
+    "في عالم اليوم التنافسي لا يقتصر النجاح على الفكرة أو رأس المال أو الشهادة الجامعية. فإدارة الأعمال تحتاج إلى معرفة بالإدارة والتخطيط الاستراتيجي والتسويق والتحليل المالي، كما أن معرفة الذات والتواصل الفعال وإدارة المشاعر والقرار السليم أساس التقدم في الحياة والعمل. والمجالان متكاملان: فمن يعرف نفسه ويديرها بشكل أفضل يكون أقدر على قيادة الفريق والمؤسسة والعمل. يقدم قسم الإدارة العليا للأعمال (MBA) وتطوير الذات في معهد بشارت الدولي المهارات الشخصية والتواصلية إلى جانب معارف الإدارة وريادة الأعمال والتجارة، بهدف إعداد مديرين ورواد أعمال ومتخصصين يسيرون بوعي في طريق النمو الشخصي والمهني."
+  ],
+  "خودشناسی و توسعه فردی": [
+    "Self-knowledge and personal development",
+    "معرفة الذات وتطويرها"
+  ],
+  "خودشناسی و کشف توانمندی‌ها": [
+    "Self-knowledge and discovering strengths",
+    "معرفة الذات واكتشاف القدرات"
+  ],
+  "افزایش عزت‌نفس و اعتمادبه‌نفس": [
+    "Building self-esteem and confidence",
+    "تعزيز تقدير الذات والثقة بالنفس"
+  ],
+  "هدف‌گذاری فردی و برنامه‌ریزی برای موفقیت": [
+    "Personal goal setting and planning for success",
+    "تحديد الأهداف الشخصية والتخطيط للنجاح"
+  ],
+  "مدیریت باورها و نگرش‌ها": [
+    "Managing beliefs and attitudes",
+    "إدارة المعتقدات والمواقف"
+  ],
+  "هوش هیجانی و مدیریت احساسات": [
+    "Emotional intelligence and managing emotions",
+    "الذكاء العاطفي وإدارة المشاعر"
+  ],
+  "مبانی هوش هیجانی و خودآگاهی هیجانی": [
+    "Emotional intelligence and self-awareness",
+    "أساسيات الذكاء العاطفي والوعي العاطفي بالذات"
+  ],
+  "مدیریت احساسات و خشم": [
+    "Managing emotions and anger",
+    "إدارة المشاعر والغضب"
+  ],
+  "کنترل استرس": [
+    "Stress control",
+    "التحكم بالتوتر"
+  ],
+  "همدلی و درک دیگران": [
+    "Empathy and understanding others",
+    "التعاطف وفهم الآخرين"
+  ],
+  "مهارت‌های ارتباطی": [
+    "Communication skills",
+    "مهارات التواصل"
+  ],
+  "اصول ارتباط مؤثر و ارتباطات بین‌فردی": [
+    "Principles of effective and interpersonal communication",
+    "أصول التواصل الفعال والعلاقات بين الأشخاص"
+  ],
+  "فن بیان و سخنوری": [
+    "Public speaking",
+    "فن الإلقاء والخطابة"
+  ],
+  "زبان بدن و شنیدن فعال": [
+    "Body language and active listening",
+    "لغة الجسد والإصغاء الفعال"
+  ],
+  "مذاکره و متقاعدسازی": [
+    "Negotiation and persuasion",
+    "التفاوض والإقناع"
+  ],
+  "مدیریت زمان و بهره‌وری فردی": [
+    "Time management and personal productivity",
+    "إدارة الوقت والإنتاجية الشخصية"
+  ],
+  "مدیریت زمان و اولویت‌بندی فعالیت‌ها": [
+    "Time management and prioritising",
+    "إدارة الوقت وترتيب الأولويات"
+  ],
+  "برنامه‌ریزی روزانه و هفتگی": [
+    "Daily and weekly planning",
+    "التخطيط اليومي والأسبوعي"
+  ],
+  "افزایش تمرکز و مدیریت اهمال‌کاری": [
+    "Improving focus and managing procrastination",
+    "زيادة التركيز وإدارة التسويف"
+  ],
+  "ایجاد عادت‌های سازنده": [
+    "Building good habits",
+    "بناء العادات الإيجابية"
+  ],
+  "مهارت‌های زندگی": [
+    "Life skills",
+    "المهارات الحياتية"
+  ],
+  "حل مسئله و تصمیم‌گیری آگاهانه": [
+    "Problem solving and informed decisions",
+    "حل المشكلات واتخاذ القرار الواعي"
+  ],
+  "تفکر انتقادی": [
+    "Critical thinking",
+    "التفكير الناقد"
+  ],
+  "مدیریت تعارض": [
+    "Conflict management",
+    "إدارة الخلافات"
+  ],
+  "تاب‌آوری و سازگاری با تغییرات": [
+    "Resilience and adapting to change",
+    "المرونة والتكيف مع التغيير"
+  ],
+  "کوچینگ، مسیر شغلی و مهارت‌های حرفه‌ای": [
+    "Coaching, career path and professional skills",
+    "الكوتشينغ والمسار المهني والمهارات الاحترافية"
+  ],
+  "آشنایی با اصول کوچینگ": [
+    "Introduction to coaching principles",
+    "التعرف على أصول الكوتشينغ"
+  ],
+  "کشف استعدادها و طراحی مسیر شغلی": [
+    "Discovering talents and designing a career path",
+    "اكتشاف المواهب ورسم المسار المهني"
+  ],
+  "برنامه‌ریزی پیشرفت حرفه‌ای": [
+    "Professional development planning",
+    "التخطيط للتقدم المهني"
+  ],
+  "مهارت‌های مصاحبه شغلی و توسعه برند شخصی": [
+    "Job interview skills and personal branding",
+    "مهارات مقابلة العمل وبناء العلامة الشخصية"
+  ],
+  "کار تیمی، مسئولیت‌پذیری و رهبری فردی": [
+    "Teamwork, responsibility and self-leadership",
+    "العمل الجماعي وتحمل المسؤولية والقيادة الذاتية"
+  ],
+  "خلاقیت، نوآوری و رفتار حرفه‌ای در محیط کار": [
+    "Creativity, innovation and professional conduct at work",
+    "الإبداع والابتكار والسلوك المهني في العمل"
+  ],
+  "مدیریت، رهبری و استراتژی سازمانی": [
+    "Management, leadership and organisational strategy",
+    "الإدارة والقيادة والاستراتيجية المؤسسية"
+  ],
+  "اصول و مبانی مدیریت سازمان": [
+    "Fundamentals of organisational management",
+    "أصول وأساسيات إدارة المؤسسات"
+  ],
+  "رهبری و تصمیم‌گیری سازمانی": [
+    "Leadership and organisational decision-making",
+    "القيادة واتخاذ القرار المؤسسي"
+  ],
+  "برنامه‌ریزی و تدوین استراتژی": [
+    "Planning and strategy formulation",
+    "التخطيط وصياغة الاستراتيجية"
+  ],
+  "تحلیل محیط کسب‌وکار و رقبا": [
+    "Business environment and competitor analysis",
+    "تحليل بيئة الأعمال والمنافسين"
+  ],
+  "مدیریت عملکرد، تغییر و نوآوری": [
+    "Managing performance, change and innovation",
+    "إدارة الأداء والتغيير والابتكار"
+  ],
+  "توسعه بازار و طراحی برنامه رشد سازمان": [
+    "Market development and organisational growth planning",
+    "تطوير السوق ووضع برنامج نمو المؤسسة"
+  ],
+  "مدیریت منابع انسانی": [
+    "Human resource management",
+    "إدارة الموارد البشرية"
+  ]
+}

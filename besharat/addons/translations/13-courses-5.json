@@ -1,0 +1,274 @@
+{
+  "ترکیب‌بندی و تناسبات": [
+    "Composition and proportion",
+    "التكوين والتناسب"
+  ],
+  "مبانی رنگ و نور": [
+    "Fundamentals of colour and light",
+    "أساسيات اللون والضوء"
+  ],
+  "اسکیس و طراحی دستی": [
+    "Sketching and hand drawing",
+    "الإسكتش والرسم اليدوي"
+  ],
+  "نقشه‌کشی و ترسیم فنی": [
+    "Drafting and technical drawing",
+    "الرسم الهندسي والتقني"
+  ],
+  "نقشه‌کشی ساختمان": [
+    "Building drafting",
+    "رسم المباني"
+  ],
+  "اصول ترسیم فنی": [
+    "Technical drawing principles",
+    "أصول الرسم التقني"
+  ],
+  "پلان، نما و مقطع": [
+    "Plan, elevation and section",
+    "المسقط والواجهة والمقطع"
+  ],
+  "جزئیات اجرایی ساختمان": [
+    "Construction details",
+    "التفاصيل التنفيذية للمباني"
+  ],
+  "نقشه‌خوانی": [
+    "Reading drawings",
+    "قراءة المخططات"
+  ],
+  "آشنایی با نقشه‌های معماری و ساختمانی": [
+    "Architectural and construction drawings",
+    "التعرف على المخططات المعمارية والإنشائية"
+  ],
+  "نرم‌افزارهای تخصصی معماری": [
+    "Specialist architecture software",
+    "برامج العمارة المتخصصة"
+  ],
+  "نرم‌افزارهای رندرینگ و ارائه معماری": [
+    "Rendering and presentation software",
+    "برامج الإظهار والعرض المعماري"
+  ],
+  "طراحی داخلی و دکوراسیون": [
+    "Interior design and decoration",
+    "التصميم الداخلي والديكور"
+  ],
+  "اصول طراحی داخلی": [
+    "Interior design principles",
+    "أصول التصميم الداخلي"
+  ],
+  "طراحی فضاهای مسکونی": [
+    "Residential space design",
+    "تصميم الفضاءات السكنية"
+  ],
+  "طراحی فضاهای اداری و تجاری": [
+    "Office and commercial space design",
+    "تصميم الفضاءات الإدارية والتجارية"
+  ],
+  "طراحی مبلمان": [
+    "Furniture design",
+    "تصميم الأثاث"
+  ],
+  "نورپردازی داخلی": [
+    "Interior lighting",
+    "الإضاءة الداخلية"
+  ],
+  "انتخاب متریال و مصالح": [
+    "Choosing materials",
+    "اختيار المواد والخامات"
+  ],
+  "رنگ‌شناسی در طراحی داخلی": [
+    "Colour in interior design",
+    "علم الألوان في التصميم الداخلي"
+  ],
+  "مدل‌سازی سه‌بعدی و رندرینگ": [
+    "3D modelling and rendering",
+    "النمذجة ثلاثية الأبعاد والإظهار"
+  ],
+  "مدل‌سازی سه‌بعدی": [
+    "3D modelling",
+    "النمذجة ثلاثية الأبعاد"
+  ],
+  "طراحی حجم": [
+    "Massing design",
+    "تصميم الكتل"
+  ],
+  "نورپردازی سه‌بعدی": [
+    "3D lighting",
+    "الإضاءة ثلاثية الأبعاد"
+  ],
+  "متریال‌سازی": [
+    "Material creation",
+    "إعداد الخامات"
+  ],
+  "رندرینگ حرفه‌ای": [
+    "Professional rendering",
+    "الإظهار الاحترافي"
+  ],
+  "ارائه و پرزنت پروژه‌های معماری": [
+    "Presenting architecture projects",
+    "عرض المشاريع المعمارية"
+  ],
+  "طراحی و مستندسازی پروژه‌های ساختمانی": [
+    "Building project design and documentation",
+    "تصميم وتوثيق مشاريع البناء"
+  ],
+  "آشنایی با فرآیند طراحی ساختمان": [
+    "The building design process",
+    "التعرف على عملية تصميم المباني"
+  ],
+  "نقشه‌های فاز یک و فاز دو": [
+    "Phase one and phase two drawings",
+    "مخططات المرحلتين الأولى والثانية"
+  ],
+  "جزئیات اجرایی": [
+    "Construction detailing",
+    "التفاصيل التنفيذية"
+  ],
+  "آشنایی با مصالح ساختمانی": [
+    "Building materials",
+    "التعرف على مواد البناء"
+  ],
+  "اصول مستندسازی پروژه": [
+    "Project documentation principles",
+    "أصول توثيق المشروع"
+  ],
+  "مبانی متره و برآورد": [
+    "Quantity surveying and estimating basics",
+    "أساسيات حصر الكميات والتقدير"
+  ],
+  "طراحی دیجیتال و فناوری‌های نوین معماری": [
+    "Digital design and new architecture technologies",
+    "التصميم الرقمي والتقنيات المعمارية الحديثة"
+  ],
+  "طراحی پارامتریک": [
+    "Parametric design",
+    "التصميم البارامتري"
+  ],
+  "مدل‌سازی اطلاعات ساختمان (BIM)": [
+    "Building Information Modelling (BIM)",
+    "نمذجة معلومات البناء (BIM)"
+  ],
+  "کاربرد هوش مصنوعی در معماری": [
+    "AI in architecture",
+    "استخدام الذكاء الاصطناعي في العمارة"
+  ],
+  "طراحی مفهومی با ابزارهای دیجیتال": [
+    "Concept design with digital tools",
+    "التصميم المفاهيمي بالأدوات الرقمية"
+  ],
+  "ارائه هوشمند پروژه‌های معماری": [
+    "Smart presentation of architecture projects",
+    "العرض الذكي للمشاريع المعمارية"
+  ],
+  "طراحی معماری، نقشه‌کشی، طراحی داخلی، مدل‌سازی سه‌بعدی، رندرینگ، ترسیم فنی و همکاری با دفاتر معماری و شرکت‌های ساختمانی": [
+    "Architectural design, drafting, interior design, 3D modelling, rendering, technical drawing and work with architecture firms and construction companies",
+    "التصميم المعماري، الرسم الهندسي، التصميم الداخلي، النمذجة ثلاثية الأبعاد، الإظهار، الرسم التقني، والتعاون مع المكاتب المعمارية وشركات البناء"
+  ],
+  "ایده‌های خود را به طرح تبدیل کنید و با دانش و خلاقیت، فضاهای آینده را بسازید.": [
+    "Turn your ideas into designs and build tomorrow's spaces with knowledge and creativity.",
+    "حوّل أفكارك إلى تصاميم، وابنِ فضاءات المستقبل بالمعرفة والإبداع."
+  ],
+  "دپارتمان تخصصی بشارت": [
+    "Besharat specialist department",
+    "قسم بشارت المتخصص"
+  ],
+  "گروه‌های آموزشی": [
+    "Study groups",
+    "المجموعات التعليمية"
+  ],
+  "زمینه‌های تخصصی و مهارت‌هایی که در این دپارتمان ارائه می‌شوند.": [
+    "Specialist areas and skills offered in this department.",
+    "المجالات المتخصصة والمهارات التي يقدمها هذا القسم."
+  ],
+  "فرصت‌های شغلی و دستاوردهای آموزشی": [
+    "Career opportunities and learning outcomes",
+    "فرص العمل ومخرجات التعلم"
+  ],
+  "فراگیران این دپارتمان می‌توانند در مسیرهای زیر فعالیت کنند:": [
+    "Learners in this department can work in the following paths:",
+    "يمكن لمتدربي هذا القسم العمل في المسارات التالية:"
+  ],
+  "دوره‌های آموزشی | آموزشگاه بشارت": [
+    "Courses | Besharat Academy",
+    "الدورات | معهد بشارت"
+  ],
+  "مشاهده دوره‌های تخصصی فناوری اطلاعات، حسابداری، معماری، مدیریت ارشد کسب‌وکار و توسعه فردی، تحلیلگری بازارهای مالی بین‌المللی و هوش مصنوعی در آموزشگاه بشارت.": [
+    "See specialist courses in IT, accounting, architecture, MBA and personal development, international financial market analysis and AI at Besharat Academy.",
+    "اطلع على الدورات المتخصصة في تقنية المعلومات والمحاسبة والعمارة والإدارة العليا للأعمال وتطوير الذات وتحليل الأسواق المالية الدولية والذكاء الاصطناعي في معهد بشارت."
+  ],
+  "دوره آموزشی, فناوری اطلاعات, حسابداری, معماری, مدیریت ارشد کسب و کار, توسعه فردی, تحلیلگری بازارهای مالی, فارکس, ارز دیجیتال, هوش مصنوعی, بشارت": [
+    "course, IT, accounting, architecture, MBA, personal development, financial market analysis, forex, cryptocurrency, AI, Besharat",
+    "دورة, تقنية المعلومات, المحاسبة, العمارة, MBA, تطوير الذات, تحليل الأسواق المالية, فوركس, العملات الرقمية, الذكاء الاصطناعي, بشارت"
+  ],
+  "مسیر یادگیری موردنظرتان را انتخاب کنید و با دپارتمان‌های تخصصی و دوره‌های آموزشی هر حوزه آشنا شوید.": [
+    "Choose your learning path and explore the specialist departments and courses in each field.",
+    "اختر مسار التعلم الذي تريده وتعرّف على الأقسام المتخصصة ودورات كل مجال."
+  ],
+  "دسته‌بندی دوره‌ها": [
+    "Course categories",
+    "تصنيف الدورات"
+  ],
+  "دوره‌های": [
+    "Courses:",
+    "دورات"
+  ],
+  "دوره برای انتخاب شما": [
+    "courses to choose from",
+    "دورة للاختيار"
+  ],
+  "آموزش تخصصی و مهارتی": [
+    "Specialist and skills training",
+    "تعليم تخصصي ومهاري"
+  ],
+  "آموزشگاه بین‌المللی بشارت مسیر یادگیری، مهارت و پیشرفت": [
+    "Besharat International Academy: a path of learning, skill and progress",
+    "معهد بشارت الدولي: طريق التعلم والمهارة والتقدم"
+  ],
+  "در آموزشگاه بین‌المللی بشارت، آموزش را ابزاری برای توانمندسازی افراد و ایجاد فرصت‌های جدید می‌دانیم. دپارتمان‌های تخصصی بشارت با هدف توسعه دانش، ارتقای مهارت‌های کاربردی و آماده‌سازی علاقه‌مندان برای حضور مؤثر در بازار کار و فضای کسب‌وکار طراحی شده‌اند. ما تلاش می‌کنیم با ارائه آموزش‌های متنوع و متناسب با تحولات روز، بستری برای رشد فردی، توسعه حرفه‌ای و پیشرفت اقتصادی فراهم کنیم.": [
+    "At Besharat International Academy we see education as a way to empower people and create new opportunities. Our specialist departments are designed to develop knowledge, raise practical skills and prepare learners to be effective in the job market and business. Through varied training that keeps pace with change, we strive to support personal growth, professional development and economic progress.",
+    "في معهد بشارت الدولي نرى التعليم وسيلة لتمكين الأفراد وخلق فرص جديدة. وقد صُممت أقسامنا المتخصصة لتطوير المعرفة ورفع المهارات التطبيقية وتأهيل المهتمين للحضور الفاعل في سوق العمل والأعمال. ونسعى من خلال تعليم متنوع يواكب المستجدات إلى توفير أرضية للنمو الشخصي والتطور المهني والتقدم الاقتصادي."
+  ],
+  "بشارت دانش امروز، مهارت فردا، فرصت‌های جهانی.": [
+    "Besharat: today's knowledge, tomorrow's skill, global opportunities.",
+    "بشارت: معرفة اليوم، مهارة الغد، فرص عالمية."
+  ],
+  "بستن پنجره": [
+    "Close window",
+    "إغلاق النافذة"
+  ],
+  "ثبت‌نام غیرفعال": [
+    "Registration unavailable",
+    "التسجيل غير متاح"
+  ],
+  "دوره": [
+    "Course",
+    "دورة"
+  ],
+  "در حال حاضر امکان ثبت‌نام به‌صورت آنلاین وجود ندارد.": [
+    "Online registration is not currently available.",
+    "التسجيل الإلكتروني غير متاح حاليًا."
+  ],
+  "برای ثبت‌نام با شماره زیر تماس بگیرید:": [
+    "To register, call this number:",
+    "للتسجيل اتصلوا بالرقم التالي:"
+  ],
+  "۰۹۳۰۲۷۵۸۸۸۱": [
+    "09302758881",
+    "۰۹۳۰۲۷۵۸۸۸۱"
+  ],
+  "متوجه شدم": [
+    "Got it",
+    "فهمت"
+  ],
+  "مدرس :": [
+    "Instructor:",
+    "المدرس:"
+  ],
+  "مشاهده دوره": [
+    "View course",
+    "مشاهدة الدورة"
+  ],
+  "ثبت نام": [
+    "Register",
+    "التسجيل"
+  ]
+}

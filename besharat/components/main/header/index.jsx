@@ -1,23 +1,30 @@
+
 "use client";
+
 import React, { useEffect, useState } from "react";
+
 import {
   BookOpenIcon,
   LinkIcon,
   QuestionMarkCircleIcon,
-  ArrowDownOnSquareIcon,
   XMarkIcon,
   Bars3Icon,
   ArrowRightOnRectangleIcon,
   ShoppingCartIcon,
-  RocketLaunchIcon,
   AcademicCapIcon,
   CurrencyDollarIcon,
   UserGroupIcon,
-  ClipboardDocumentListIcon
+  ClipboardDocumentListIcon,
 } from "@heroicons/react/24/outline";
-import { KeyIcon, UserIcon } from "@heroicons/react/24/solid";
+
+import {
+  KeyIcon,
+  UserIcon,
+} from "@heroicons/react/24/solid";
+
 import Link from "next/link";
-import Image from "next/image"; 
+import Image from "next/image";
+
 import {
   Button,
   IconButton,
@@ -26,252 +33,409 @@ import {
   MenuItem,
   MenuList,
 } from "@material-tailwind/react";
+
+import {
+  T,
+  useLanguage,
+} from "@/components/i18n";
 import useAuth from "@/hooks/useAuth";
 import { usePathname } from "next/navigation";
 
 const links = [
   {
-    name: "دوره های آموزشی",
+    name: "دپارتمان‌ها",
     href: "/courses",
-    logo: <BookOpenIcon className="w-6 h-6 text-[#D4AF37]" />, 
+    logo: BookOpenIcon,
   },
   {
-    name: "درباره ما",
-    href: "/aboutUs",
-    logo: <QuestionMarkCircleIcon className="w-6 h-6 text-[#D4AF37]" />, 
-  },
-  {
-    name: "ارتباط با ما",
-    href: "/contact",
-    logo: <LinkIcon className="w-6 h-6 text-[#D4AF37]" />, 
+    name: "امور بین الملل",
+    href: "/internationalPart",
+    logo: CurrencyDollarIcon,
   },
   {
     name: "دیپلم",
     href: "/DiplomaPage",
-    logo: <AcademicCapIcon className="w-6 h-6 text-[#D4AF37]" />, 
-  },
-  {
-    name: "تاجر شو",
-    href: "/TajershooPage",
-    logo: <CurrencyDollarIcon className="w-6 h-6 text-[#D4AF37]" />, 
+    logo: AcademicCapIcon,
   },
   {
     name: "رزومه اساتید",
     href: "/resume",
-    logo: <UserGroupIcon className="w-6 h-6 text-[#D4AF37]" />, 
+    logo: UserGroupIcon,
   },
   {
-    name: "نمونه کار کارآموزان",
-    href: "/portfolio",
-    logo: <ClipboardDocumentListIcon className="w-6 h-6 text-[#D4AF37]" />, 
+    name: "بورس و سرمایه گذاری",
+    href: "/cryptoCurrency",
+    logo: ClipboardDocumentListIcon,
+  },
+  {
+    name: "درباره ما",
+    href: "/aboutUs",
+    logo: QuestionMarkCircleIcon,
+  },
+  {
+    name: "ارتباط با ما",
+    href: "/contact",
+    logo: LinkIcon,
   },
 ];
 
-const MobileNav = ({ links, closeMenu }) => {
+const isActiveLink = (pathname, href) => {
   return (
-    <div className="w-full py-4 lg:hidden" onClick={closeMenu}>
-      <div className="flex flex-col items-center gap-4">
-        {links
-          ? links.map((link, i) => (
-              <Link
-                key={i}
-                href={link.href}
-                className="ml-5 rounded-xl p-1 hover:text-[#000080] cursor-pointer inline-flex hover:underline text-[#D4AF37] transition-colors w-full justify-center"
-              >
-                {link.logo}
-                <span className="mr-1 text-[#000080]">{link.name}</span>
-              </Link>
-            ))
-          : null}
-      </div>
-    </div>
+    pathname === href ||
+    pathname.startsWith(`${href}/`)
   );
 };
 
-const DesktopNav = ({ links }) => {
+const DesktopNav = ({ links, pathname }) => {
   return (
-    <nav className="hidden lg:block">
-      <div className="flex justify-around">
-        {links?.map((link, i) => (
-          <Link key={i} href={link.href}>
-            <Button
-              variant="text"
-              className="text-[#000080] font-fa btn-flex text-base transition-colors" 
-            >
-              {link.logo}
-              <span className="mr-1">{link.name}</span>
-            </Button>
+    <nav className="hidden lg:flex items-center justify-center gap-1">
+      {links.map((link) => {
+        const Icon = link.logo;
+        const active = isActiveLink(
+          pathname,
+          link.href
+        );
+
+        return (
+          <Link
+            key={link.href}
+            href={link.href}
+            className={`
+              relative flex items-center gap-1.5
+              rounded-lg px-3 py-2.5
+              text-sm font-bold
+              transition-all duration-200
+              ${
+                active
+                  ? "bg-[#000080] text-[#D4AF37] shadow-md"
+                  : "text-[#000080] hover:bg-[#000080] hover:text-[#D4AF37]"
+              }
+            `}
+          >
+            <Icon className="h-5 w-5 text-[#D4AF37]" />
+
+            <span>
+              <T>{link.name}</T>
+            </span>
           </Link>
-        ))}
-      </div>
+        );
+      })}
     </nav>
+  );
+};
+
+const MobileNav = ({
+  links,
+  closeMenu,
+  pathname,
+}) => {
+  return (
+    <div
+      className="
+        lg:hidden border-t border-[#D4AF37]/50
+        bg-[#000080] px-4 py-4 shadow-xl
+      "
+    >
+      <nav className="mx-auto grid max-w-3xl grid-cols-1 gap-2 sm:grid-cols-2">
+        {links.map((link) => {
+          const Icon = link.logo;
+
+          const active = isActiveLink(
+            pathname,
+            link.href
+          );
+
+          return (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={closeMenu}
+              className={`
+                flex items-center gap-3
+                rounded-xl px-4 py-3
+                transition-all
+                ${
+                  active
+                    ? "bg-[#D4AF37] text-[#000080]"
+                    : "text-white hover:bg-white/10"
+                }
+              `}
+            >
+              <Icon className="h-5 w-5 text-[#D4AF37]" />
+
+              <span className="text-sm font-bold">
+                <T>{link.name}</T>
+              </span>
+            </Link>
+          );
+        })}
+      </nav>
+    </div>
   );
 };
 
 export default function Header() {
   const auth = useAuth();
   const pathname = usePathname();
+
+  const { t, dir } = useLanguage();
+
   const [isOpen, setIsOpen] = useState(false);
-  const handleMenuClick = () => {
-    setIsOpen(!isOpen);
-  };
+  const [buttonIdsLength, setButtonIdsLength] =
+    useState(0);
+
   const closeMenu = () => {
     setIsOpen(false);
   };
-  const [buttonIdsLength, setButtonIdsLength] = useState(0);
 
   useEffect(() => {
-    const storedArray = localStorage.getItem("buttonIds");
-    if (storedArray) {
+    const updateCartCount = () => {
+      const storedArray =
+        localStorage.getItem("buttonIds");
+
+      if (!storedArray) {
+        setButtonIdsLength(0);
+        return;
+      }
+
       try {
         const parsedArray = JSON.parse(storedArray);
-        if (Array.isArray(parsedArray)) {
-          setButtonIdsLength(parsedArray.length);
-        } else {
-          setButtonIdsLength(0);
-        }
-      } catch (error) {
-        console.error("Error parsing local storage item:", error);
+
+        setButtonIdsLength(
+          Array.isArray(parsedArray)
+            ? parsedArray.length
+            : 0
+        );
+      } catch {
         setButtonIdsLength(0);
       }
-    } else {
-      setButtonIdsLength(0);
-    }
-  }, []);
-
-  useEffect(() => {
-    const handleStorageChange = (event) => {
-      if (event.key === "buttonIds") {
-        const storedArray = event.newValue;
-        if (storedArray) {
-          try {
-            const parsedArray = JSON.parse(storedArray);
-            if (Array.isArray(parsedArray)) {
-              setButtonIdsLength(parsedArray.length);
-            } else {
-              setButtonIdsLength(0);
-            }
-          } catch (error) {
-            console.error("Error parsing local storage item:", error);
-            setButtonIdsLength(0);
-          }
-        } else {
-          setButtonIdsLength(0);
-        }
-      }
     };
 
-    window.addEventListener("storage", handleStorageChange);
+    updateCartCount();
+
+    window.addEventListener(
+      "storage",
+      updateCartCount
+    );
+
+    window.addEventListener(
+      "cartUpdated",
+      updateCartCount
+    );
+
     return () => {
-      window.removeEventListener("storage", handleStorageChange);
+      window.removeEventListener(
+        "storage",
+        updateCartCount
+      );
+
+      window.removeEventListener(
+        "cartUpdated",
+        updateCartCount
+      );
     };
   }, []);
 
-  // بستن منو هنگام تغییر مسیر
   useEffect(() => {
     closeMenu();
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 start-0 end-0 px-2 bg-white shadow-md z-50 py-4 border-b border-[#E8E8F0]">
-      <div className="flex justify-between items-center align-center max-w-full mx-auto">
-        <div className="flex justify-around gap-2">
-          <div className="relative"> 
-            <IconButton
-              variant="outlined"
-              size="lg"
-              className="btn-flex border-[#D4AF37] hover:border-[#B8960F] bg-[#000080] hover:bg-[#B8960F] transition-all duration-300 group"
+    <header
+      dir={dir}
+      className="
+        sticky top-0 inset-x-0 z-50 w-full
+        border-b-[3px] border-[#D4AF37]
+        bg-white
+        shadow-[0_3px_15px_rgba(0,0,128,0.12)]
+      "
+    >
+      <div className="mx-auto max-w-[1600px] px-3 sm:px-5 lg:px-7">
+        <div
+          className="
+            flex min-h-[68px] items-center
+            justify-between gap-2
+            lg:min-h-[76px] lg:gap-3
+          "
+        >
+          {/* Logo and Mobile Menu */}
+
+          <div className="flex shrink-0 items-center">
+            <Link
+              href="/"
+              aria-label={t("صفحه اصلی بشارت")}
             >
-              <ShoppingCartIcon className="w-7 h-7 text-[#D4AF37] group-hover:text-[#000080] transition-all duration-300" /> 
-            </IconButton>
-            <span className="absolute -top-1 -right-1 flex h-5 w-5 z-50">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-300 opacity-75"></span>
-              <span className="rounded-full w-5 h-5 text-center bg-red-500 text-white text-sm font-bold">
-                {buttonIdsLength}
-              </span>
-            </span>
-          </div>
-
-          {auth.loggedIn ? (
-            <Menu>
-              <MenuHandler>
-                <Button variant="gradient" className="btn-flex bg-gradient-to-r from-[#000080] to-[#1A1A99] text-white hover:shadow-lg transition-all">
-                  <UserIcon className="w-6 h-6" />
-                </Button>
-              </MenuHandler>
-              <MenuList dir="ltr" className="font-fa text-base bg-white border-[#E8E8F0]">
-                <MenuItem className="font-bold text-center text-[#1A1A2E]">
-                  {auth.profile.username}
-                </MenuItem>
-                <MenuItem className="flex justify-end items-center gap-1 text-[#1A1A2E] hover:text-[#000080] transition-colors">
-                  <div>حساب کاربری</div>
-                  <UserIcon className="w-6 h-6" />
-                </MenuItem>
-                <MenuItem className="flex justify-end items-center gap-1 text-red-400 hover:!text-red-500 transition-colors">
-                  <div>خروج</div>
-                  <KeyIcon className="w-6 h-6" />
-                </MenuItem>
-              </MenuList>
-            </Menu>
-          ) : (
-            <Link href="/auth/login/">
-              <Button
-                className="font-fa btn-flex text-base rounded-full bg-[#000080] hover:bg-[#B8960F] transition-all duration-300 shadow-md hover:shadow-lg group"
-              >
-                <ArrowRightOnRectangleIcon className="w-6 h-6 text-[#D4AF37] group-hover:text-[#000080] transition-colors duration-300" /> 
-                <span className="text-[#D4AF37] group-hover:text-[#000080] transition-colors duration-300">ورود</span> 
-              </Button>
-            </Link>
-          )}
-        </div>
-
-        <div className="hidden md:flex justify-around w-auto">
-          <DesktopNav links={links} />
-        </div>
-
-        <div className="cursor-pointer flex items-center">
-          <Link href="/">
-            <div className="hidden lg:block">
               <Image
                 src="/assets/brand_logo.webp"
-                alt="logo"
-                width={120}
-                height={40}
+                alt={t("آموزشگاه بشارت")}
+                width={170}
+                height={60}
                 priority
-                className="w-[150px] h-auto -mt-8"
-                quality={85}
+                quality={90}
+                className="hidden w-[100px] -my-4 lg:block xl:w-[120px]"
               />
-            </div>
-            <div className="lg:hidden">
+
               <Image
                 src="/assets/brand_purelogo.webp"
-                alt="logo2"
+                alt={t("لوگوی بشارت")}
                 width={50}
                 height={50}
                 priority
-                className="w-[50px] h-auto"
-                quality={85}
                 unoptimized
+                className="h-11 w-11 object-contain lg:hidden"
               />
+            </Link>
+
+            <div className="lg:hidden -mr-2">
+              <IconButton
+                variant="text"
+                size="lg"
+                onClick={() =>
+                  setIsOpen((previous) => !previous)
+                }
+                className="
+                  rounded-lg text-[#000080]
+                  hover:bg-[#D4AF37]/20
+                "
+                aria-label={t("منو")}
+              >
+                {isOpen ? (
+                  <XMarkIcon className="h-7 w-7" />
+                ) : (
+                  <Bars3Icon className="h-7 w-7" />
+                )}
+              </IconButton>
             </div>
-          </Link>
-          <div className="lg:hidden ps-4 pt-1">
-            <IconButton
-              size="lg"
-              variant="text"
-              className="text-[#000080] hover:text-[#1A1A99] transition-colors"
-              onClick={handleMenuClick}
-            >
-              {isOpen ? (
-                <XMarkIcon className="w-10 h-10" />
-              ) : (
-                <Bars3Icon className="w-10 h-10" />
-              )}
-            </IconButton>
+          </div>
+
+          {/* Desktop Navigation */}
+
+          <div className="flex min-w-0 flex-1 justify-center">
+            <DesktopNav
+              links={links}
+              pathname={pathname}
+            />
+          </div>
+
+          {/* Header Actions */}
+
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            {/* Search and Language */}
+
+            {/* User Account */}
+
+            {auth.loggedIn ? (
+              <Menu placement="bottom-end">
+                <MenuHandler>
+                  <Button
+                    className="
+                      flex h-10 min-w-10 items-center
+                      justify-center rounded-lg
+                      border border-[#D4AF37]
+                      bg-[#000080] p-2 shadow-md
+                      hover:bg-[#B8960F]
+                    "
+                  >
+                    <UserIcon className="h-6 w-6 text-[#D4AF37]" />
+                  </Button>
+                </MenuHandler>
+
+                <MenuList
+                  dir={dir}
+                  className="
+                    min-w-[180px] rounded-xl
+                    border border-[#D4AF37]/40
+                    font-fa
+                  "
+                >
+                  <MenuItem className="text-center font-bold text-[#000080]">
+                    {auth.profile?.username}
+                  </MenuItem>
+
+                  <MenuItem className="flex items-center justify-end gap-2">
+                    <T>حساب کاربری</T>
+                    <UserIcon className="h-5 w-5 text-[#000080]" />
+                  </MenuItem>
+
+                  <MenuItem className="flex items-center justify-end gap-2 text-red-500">
+                    <T>خروج</T>
+                    <KeyIcon className="h-5 w-5" />
+                  </MenuItem>
+                </MenuList>
+              </Menu>
+            ) : (
+              <Link href="/auth/login/">
+                <Button
+                  className="
+                    flex h-10 items-center gap-2
+                    whitespace-nowrap rounded-lg
+                    border border-[#D4AF37]
+                    bg-[#000080] px-2.5 sm:px-4
+                    text-[#D4AF37] shadow-md
+                    transition-all duration-300
+                    hover:bg-[#D4AF37]
+                    hover:text-[#000080]
+                    normal-case
+                    md:mr-0 -mr-5
+                  "
+                >
+                  <ArrowRightOnRectangleIcon className="h-5 w-5" />
+
+                  <span className="text-[11px] font-bold sm:text-sm">
+                    <T>ورود / ثبت‌نام</T>
+                  </span>
+                </Button>
+              </Link>
+            )}
+
+            {/* Shopping Cart */}
+
+            <div className="relative shrink-0">
+              <IconButton
+                variant="filled"
+                size=""
+                aria-label={t("سبد خرید")}
+                className="
+                  group rounded-lg border
+                  border-[#D4AF37] bg-[#000080]
+                  shadow-md transition-all
+                  hover:bg-[#B8960F]
+                "
+              >
+                <ShoppingCartIcon
+                  className="
+                    h-6 w-6 text-[#D4AF37]
+                    group-hover:text-[#000080]
+                  "
+                />
+              </IconButton>
+
+              <span
+                className="
+                  absolute -left-1.5 -top-1.5
+                  flex h-5 min-w-5 items-center
+                  justify-center rounded-full
+                  border-2 border-white
+                  bg-red-600 px-1
+                  text-[11px] font-bold text-white
+                "
+              >
+                {buttonIdsLength}
+              </span>
+            </div>
           </div>
         </div>
       </div>
-      {isOpen ? <MobileNav links={links} closeMenu={closeMenu} /> : null}
+
+      {/* Mobile Navigation */}
+
+      {isOpen && (
+        <MobileNav
+          links={links}
+          closeMenu={closeMenu}
+          pathname={pathname}
+        />
+      )}
     </header>
   );
 }

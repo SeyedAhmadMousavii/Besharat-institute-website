@@ -1,0 +1,134 @@
+{
+  "بلاکچین یک فناوری نوین است که برای نخستین بار با معرفی ارز دیجیتال بیت کوین در سال ۲۰۰۸ به جهان معرفی شد. این فناوری به سرعت مورد توجه صنایع و نهادهای مختلف قرار گرفت و توانست مفاهیم جدیدی در زمینه امنیت، شفافیت و استقلال داده‌ها ارائه دهد. بلاکچین به عنوان یک پایگاه داده غیرمتمرکز عمل می‌کند که اطلاعات را در بلوک‌هایی ذخیره می‌کند و این بلوک‌ها به صورت زنجیروار به یکدیگر متصل هستند.": [
+    "Blockchain is a new technology first introduced to the world with Bitcoin in 2008. It quickly drew the attention of industries and institutions, offering new ideas about security, transparency and data independence. It is a decentralised database storing information in blocks linked together in a chain.",
+    "البلوك تشين تقنية حديثة عرفها العالم أول مرة مع ظهور البيتكوين عام ۲۰۰۸. وسرعان ما لفتت انتباه الصناعات والمؤسسات وقدمت مفاهيم جديدة في الأمان والشفافية واستقلال البيانات. وهي قاعدة بيانات لامركزية تحفظ المعلومات في كتل متصلة على شكل سلسلة."
+  ],
+  "مفاهیم اولیه بلاکچین": [
+    "Basic blockchain concepts",
+    "المفاهيم الأولية للبلوك تشين"
+  ],
+  "بلاکچین به زبان ساده، یک پایگاه داده غیرمتمرکز است که اطلاعات را در بلوک‌هایی ذخیره می‌کند. این بلوک‌ها به گونه‌ای طراحی شده‌اند که تغییر یا حذف اطلاعات قبلی بسیار دشوار است. هدف اصلی بلاکچین ایجاد امنیت و شفافیت بیشتر در انتقال اطلاعات است. این فناوری به دلیل غیرقابل تغییر بودن و شفافیت بالا، به یکی از موضوعات مهم در دنیای امروز تبدیل شده است.": [
+    "Simply put, blockchain is a decentralised database that stores information in blocks designed so that changing or deleting earlier data is very hard. Its main aim is greater security and transparency in transferring information. Being immutable and highly transparent, it has become an important topic today.",
+    "البلوك تشين ببساطة قاعدة بيانات لامركزية تحفظ المعلومات في كتل صُممت بحيث يصعب جدًا تغيير المعلومات السابقة أو حذفها. وهدفها الأساسي زيادة الأمان والشفافية في نقل المعلومات. ولكونها غير قابلة للتغيير وعالية الشفافية أصبحت من الموضوعات المهمة اليوم."
+  ],
+  "اهمیت بلاکچین در دنیای امروز": [
+    "Why blockchain matters today",
+    "أهمية البلوك تشين في عالم اليوم"
+  ],
+  "شبکه‌های بلاکچین به صورت غیرمتمرکز طراحی شده‌اند، به این معنا که نیازی به اعتماد به یک مرکز یا فرد خاص نیست. تمامی کاربران در این شبکه‌ها به یکدیگر اعتماد کرده و اطلاعات به صورت مشترک نگهداری می‌شود. این ویژگی باعث شده بلاکچین به عنوان یکی از راهکارهای مؤثر در مقابله با فساد و دستکاری اطلاعات مطرح شود. بلاکچین به عنوان یک فناوری امن و غیرقابل‌دستکاری شناخته می‌شود که شفافیت در انتقال و نگهداری اطلاعات را افزایش می‌دهد.": [
+    "Blockchain networks are decentralised: there is no need to trust one centre or person. Users trust each other and information is held jointly. This makes blockchain an effective tool against corruption and data tampering. It is known as a secure, tamper-proof technology that increases transparency.",
+    "صُممت شبكات البلوك تشين بشكل لامركزي، أي لا حاجة للثقة بمركز أو شخص معين، إذ يثق المستخدمون ببعضهم وتُحفظ المعلومات بشكل مشترك. وهذا ما جعلها من الحلول الفعالة لمواجهة الفساد والتلاعب بالمعلومات. وتُعرف بأنها تقنية آمنة غير قابلة للتلاعب تزيد الشفافية في نقل المعلومات وحفظها."
+  ],
+  "تاریخچه بلاکچین": [
+    "The history of blockchain",
+    "تاريخ البلوك تشين"
+  ],
+  "اولین بلاکچین در سال ۲۰۰۸ توسط ساتوشی ناکاموتو همراه با بیت کوین معرفی شد. ایده اصلی این فناوری ایجاد بستری امن برای تبادل ارزش بین کاربران بدون نیاز به واسطه‌ها بود. از آن زمان، بلاکچین به سرعت رشد کرده و کاربردهای جدیدی فراتر از ارزهای دیجیتال پیدا کرده است.": [
+    "The first blockchain was introduced in 2008 by Satoshi Nakamoto along with Bitcoin, to provide a secure platform for exchanging value without intermediaries. It has since grown rapidly and found uses well beyond cryptocurrencies.",
+    "قدم ساتوشي ناكاموتو أول بلوك تشين عام ۲۰۰۸ مع البيتكوين، وكانت الفكرة توفير بيئة آمنة لتبادل القيمة بين المستخدمين دون وسطاء. ومنذ ذلك الحين نمت بسرعة ووجدت استخدامات تتجاوز العملات الرقمية."
+  ],
+  "چگونه بلاکچین صنعت‌های مختلف را متحول می‌کند؟": [
+    "How is blockchain transforming industries?",
+    "كيف تحدث البلوك تشين تحولًا في الصناعات؟"
+  ],
+  "امروزه بلاکچین در صنایع مختلفی مورد استفاده قرار می‌گیرد. یکی از مهم‌ترین کاربردهای این فناوری در صنعت مالی و بانکداری است، جایی که می‌توان تراکنش‌های مالی را سریع‌تر، ارزان‌تر و امن‌تر انجام داد. همچنین در صنعت بهداشت، بلاکچین به عنوان ابزاری برای مدیریت داده‌های پزشکی و در حمل و نقل برای ردگیری زنجیره تأمین کاربرد دارد. این فناوری با کاهش هزینه‌ها و افزایش شفافیت، فرآیندهای مختلف را بهبود می‌بخشد.": [
+    "Blockchain is now used in many industries. A key use is finance and banking, where transactions become faster, cheaper and safer. In health it helps manage medical data, and in transport it tracks supply chains, cutting costs and raising transparency.",
+    "تُستخدم البلوك تشين اليوم في صناعات متنوعة. ومن أهم تطبيقاتها المالية والمصارف حيث تصبح المعاملات أسرع وأرخص وأكثر أمانًا. كما تُستخدم في الصحة لإدارة البيانات الطبية وفي النقل لتتبع سلسلة التوريد، فتحسن العمليات بتقليل التكاليف وزيادة الشفافية."
+  ],
+  "انواع بلاکچین": [
+    "Types of blockchain",
+    "أنواع البلوك تشين"
+  ],
+  "بلاکچین به سه دسته کلی تقسیم می‌شود:": [
+    "Blockchain falls into three broad categories:",
+    "تنقسم البلوك تشين إلى ثلاث فئات عامة:"
+  ],
+  "بلاکچین عمومی: مانند شبکه بیت کوین که برای همه کاربران قابل دسترسی است و شفافیت بالایی دارد.": [
+    "Public blockchain: like the Bitcoin network, open to all users and highly transparent.",
+    "البلوك تشين العامة: مثل شبكة البيتكوين، متاحة لجميع المستخدمين وعالية الشفافية."
+  ],
+  "بلاکچین خصوصی: که تنها برای گروه خاصی از کاربران قابل دسترسی است و معمولا توسط سازمان‌ها برای مقاصد خاص استفاده می‌شود.": [
+    "Private blockchain: open only to a particular group, usually used by organisations for specific purposes.",
+    "البلوك تشين الخاصة: متاحة لفئة معينة فقط، وتستخدمها المؤسسات عادةً لأغراض محددة."
+  ],
+  "بلاکچین هیبریدی: که ترکیبی از دو نوع قبلی بوده و ویژگی‌های هر دو را داراست.": [
+    "Hybrid blockchain: a mix of the two, with features of both.",
+    "البلوك تشين الهجينة: مزيج من النوعين السابقين وتجمع ميزاتهما."
+  ],
+  "امنیت اطلاعات و شبکه‌های بلاکچین": [
+    "Information security and blockchain networks",
+    "أمن المعلومات وشبكات البلوك تشين"
+  ],
+  "یکی از سوالات مهم درباره بلاکچین، نحوه ذخیره و حفاظت از اطلاعات است. هر بلوک در بلاکچین دارای یک کد هش مخصوص است که به بلوک قبلی متصل می‌شود. این ساختار موجب می‌شود تا دستکاری اطلاعات بسیار دشوار و تقریباً غیرممکن باشد. به همین دلیل، شبکه‌های بلاکچین در برابر هکرها مقاوم بوده و به عنوان یک فناوری امن شناخته می‌شوند.": [
+    "An important question is how information is stored and protected. Each block has its own hash linked to the previous block, making tampering very hard and almost impossible. So blockchain networks resist hackers and are considered secure.",
+    "من الأسئلة المهمة كيفية حفظ المعلومات وحمايتها. لكل كتلة رمز تجزئة (Hash) خاص يرتبط بالكتلة السابقة، مما يجعل التلاعب صعبًا جدًا ويكاد يكون مستحيلًا. لذلك تقاوم هذه الشبكات المخترقين وتُعد تقنية آمنة."
+  ],
+  "بلاکچین و ارزهای دیجیتال": [
+    "Blockchain and cryptocurrencies",
+    "البلوك تشين والعملات الرقمية"
+  ],
+  "بلاکچین به عنوان فناوری اصلی ارزهای دیجیتال شناخته می‌شود و به ویژه در مورد ارزهایی مانند بیت کوین و اتریوم، نقش حیاتی دارد. تمامی تراکنش‌های ارزهای دیجیتال بر روی شبکه‌های بلاکچین انجام می‌شود و این فناوری امکان انجام تراکنش‌های امن و غیرمتمرکز را فراهم می‌آورد. بنابراین، درک اصول بلاکچین برای افرادی که به دنبال ورود به دنیای ارزهای دیجیتال هستند، اهمیت زیادی دارد.": [
+    "Blockchain is the core technology of cryptocurrencies, vital for coins such as Bitcoin and Ethereum. All crypto transactions happen on blockchain networks, which allow secure, decentralised transfers. Anyone entering crypto should understand its principles.",
+    "تُعرف البلوك تشين بأنها التقنية الأساسية للعملات الرقمية ولها دور حيوي خصوصًا في البيتكوين والإيثيريوم. فجميع المعاملات تتم على شبكاتها التي تتيح تعاملات آمنة ولامركزية. لذا من المهم فهم أصولها لمن يريد دخول عالم العملات الرقمية."
+  ],
+  "آینده بلاکچین؛ فناوری در حال تحول": [
+    "The future of blockchain: an evolving technology",
+    "مستقبل البلوك تشين؛ تقنية في تحول"
+  ],
+  "بلاکچین همچنان در حال توسعه و پیشرفت است و انتظار می‌رود که در آینده نزدیک تأثیرات بزرگی بر صنایع مختلف بگذارد. از کاربردهای آن در زمینه‌های مالی و پزشکی گرفته تا حوزه‌هایی نظیر آموزش و امنیت سایبری، این فناوری پتانسیل بالایی برای ایجاد تغییرات گسترده در جوامع دارد. آینده شبکه‌های بلاکچین به نحوه استفاده توسعه‌دهندگان، نوآوران و کارآفرینان از این فناوری بستگی دارد.": [
+    "Blockchain is still developing and is expected to affect many industries greatly, from finance and medicine to education and cyber security. Its future depends on how developers, innovators and entrepreneurs use it.",
+    "لا تزال البلوك تشين في طور التطور، ويُتوقع أن تؤثر قريبًا تأثيرًا كبيرًا على صناعات مختلفة، من المالية والطب إلى التعليم والأمن السيبراني. ويعتمد مستقبلها على كيفية استفادة المطورين والمبتكرين ورواد الأعمال منها."
+  ],
+  "برنامه‌نویسی بلاکچین چیست؟": [
+    "What is blockchain programming?",
+    "ما هي برمجة البلوك تشين؟"
+  ],
+  "برنامه‌نویسی بلاکچین شامل توسعه و پیاده‌سازی پروتکل‌ها و قراردادهای هوشمند است که می‌تواند در شبکه‌های عمومی یا خصوصی اجرا شود. این فناوری انعطاف‌پذیر است و می‌توان از آن برای موارد مختلف استفاده کرد. در شبکه‌های بلاکچین، هر بلوک اطلاعاتی شامل جزئیات اولیه تراکنش‌ها مانند خریدار، فروشنده، تاریخ و زمان را ثبت می‌کند. با توجه به نیازهای مختلف، انواع بلاکچین می‌توانند کارکردهای متنوعی داشته باشند و هر کدام رویکرد متفاوتی در مدیریت اطلاعات اتخاذ می‌کنند.": [
+    "Blockchain programming means developing protocols and smart contracts that can run on public or private networks. It is flexible and widely applicable. Each block records basic transaction details such as buyer, seller, date and time. Different types serve different needs and manage information in different ways.",
+    "تشمل برمجة البلوك تشين تطوير وتنفيذ البروتوكولات والعقود الذكية التي تعمل على شبكات عامة أو خاصة. وهي تقنية مرنة تصلح لأغراض متعددة. وتسجل كل كتلة تفاصيل المعاملات الأساسية كالمشتري والبائع والتاريخ والوقت. وتختلف وظائف الأنواع حسب الحاجة، ولكل منها نهج في إدارة المعلومات."
+  ],
+  "در این مقاله تلاش کردیم تا مفهوم بلاکچین و کاربرد آن را در صنایع مختلف بررسی کنیم. بلاکچین با ویژگی‌های منحصر به فرد خود توجه بسیاری از کارشناسان و علاقه‌مندان به دنیای فناوری را جلب کرده است. این فناوری در صنعت ارزهای دیجیتال نیز نقش کلیدی دارد و درک اصول اولیه آن می‌تواند به فهم بهتر مفاهیمی مانند بیت کوین و اتریوم کمک کند. برای آشنایی عمیق‌تر با ارزهای دیجیتال و کشف کاربردهای جذاب آن‌ها، پیشنهاد می‌کنیم مقاله بعدی ما تحت عنوان بیت کوین چیست را مطالعه کنید.": [
+    "This article looked at what blockchain is and how industries use it. Its unique features have attracted experts and technology enthusiasts. It plays a key role in crypto, and understanding it helps with concepts such as Bitcoin and Ethereum. To learn more, we suggest reading our next article, “What is Bitcoin?”.",
+    "حاولنا في هذا المقال دراسة مفهوم البلوك تشين واستخدامها في الصناعات. وقد جذبت بميزاتها الفريدة اهتمام الخبراء والمهتمين بالتقنية. ولها دور أساسي في العملات الرقمية، وفهم أصولها يساعد على استيعاب مفاهيم مثل البيتكوين والإيثيريوم. ولمزيد من التعمق ننصح بقراءة مقالنا التالي «ما هو البيتكوين»."
+  ],
+  "سوالات متداول": [
+    "Frequently asked questions",
+    "الأسئلة الشائعة"
+  ],
+  "شبکه‌های بلاکچین چه تفاوتی با پایگاه‌داده‌های سنتی دارند؟": [
+    "How do blockchain networks differ from traditional databases?",
+    "ما الفرق بين شبكات البلوك تشين وقواعد البيانات التقليدية؟"
+  ],
+  "شبکه‌های بلاکچین غیرمتمرکز و تغییرناپذیرند، در حالی که پایگاه‌داده‌های سنتی به یک سرور مرکزی وابسته‌اند.": [
+    "Blockchain networks are decentralised and immutable, while traditional databases depend on a central server.",
+    "شبكات البلوك تشين لامركزية وغير قابلة للتغيير، بينما تعتمد قواعد البيانات التقليدية على خادم مركزي."
+  ],
+  "بلاکچین چیست و کاربرد آن در ارزهای دیجیتال چیست؟": [
+    "What is blockchain and how is it used in cryptocurrencies?",
+    "ما هي البلوك تشين وما استخدامها في العملات الرقمية؟"
+  ],
+  "بلاکچین پایه اصلی ارزهای دیجیتال مانند بیت‌کوین است و به آنها امکان تراکنش امن و غیرمتمرکز را می‌دهد.": [
+    "Blockchain is the foundation of cryptocurrencies such as Bitcoin, enabling secure, decentralised transactions.",
+    "البلوك تشين هي الأساس للعملات الرقمية مثل البيتكوين، وتتيح لها معاملات آمنة ولامركزية."
+  ],
+  "آیا شبکه‌های بلاکچین فقط برای ارزهای دیجیتال هستند؟": [
+    "Are blockchain networks only for cryptocurrencies?",
+    "هل شبكات البلوك تشين للعملات الرقمية فقط؟"
+  ],
+  "خیر، شبکه‌های بلاکچین در صنایع مختلف مانند پزشکی، زنجیره تأمین و رأی‌گیری نیز استفاده می‌شوند.": [
+    "No, they are also used in industries such as medicine, supply chains and voting.",
+    "لا، فهي تُستخدم أيضًا في مجالات مثل الطب وسلسلة التوريد والتصويت."
+  ],
+  "چرا بلاکچین به عنوان یک فناوری ایمن شناخته می‌شود؟": [
+    "Why is blockchain considered a secure technology?",
+    "لماذا تُعد البلوك تشين تقنية آمنة؟"
+  ],
+  "چون تغییر یا دستکاری داده‌ها در بلاکچین دشوار است و تمامی کاربران نسخه‌ای از اطلاعات را دارند.": [
+    "Because data is hard to change or tamper with and all users hold a copy.",
+    "لأن تغيير البيانات أو التلاعب بها صعب، ولدى جميع المستخدمين نسخة من المعلومات."
+  ],
+  "با مطالعه این مطالب، شما می‌توانید دید بهتری نسبت به بلاکچین و کاربردهای آن پیدا کنید و آماده ورود به دنیای ارزهای دیجیتال شوید.": [
+    "Reading this will give you a better view of blockchain and its uses and prepare you to enter the world of cryptocurrencies.",
+    "بقراءة هذه المواد تكوّنون رؤية أفضل عن البلوك تشين واستخداماتها وتستعدون لدخول عالم العملات الرقمية."
+  ]
+}

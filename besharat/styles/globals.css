@@ -74,3 +74,9 @@ body, html {
 #bg-orange-class{
     background: linear-gradient(to left bottom, rgb(255, 116, 2), rgb(96, 47, 1));
 }
+#bg-pink-class{
+    background: linear-gradient(to left bottom,rgb(242, 10, 192), rgb(112, 5, 71));
+}
+#bg-yellow-class{
+    background: linear-gradient(to left bottom,yellow, rgb(91, 91, 3));
+}

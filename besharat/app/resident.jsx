@@ -1,9 +1,9 @@
+
 "use client";
 
-
-import Providers from '@/providers';
-import { ToastContainer } from 'react-toastify';
-import { useEffect } from 'react';
+import Providers from "@/providers";
+import { ToastContainer } from "react-toastify";
+import { useEffect } from "react";
 
 const Resident = ({ children }) => {
   useEffect(() => {

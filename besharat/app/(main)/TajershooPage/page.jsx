@@ -10,7 +10,7 @@ export default function TajershooPage() {
     <div className="min-h-screen max-w-7xl p-4 mx-auto rounded-2xl text-[#1A1A2E]" dir="rtl">
     
       <h1 className="text-3xl font-extrabold flex justify-center my-6 text-[#D4AF37] text-center leading-tight">
-        تاجر شو | دوره تخصصی تجارت بین‌الملل در آموزشگاه بین‌المللی بشارت
+       تاجر شو | از آموزش تا تجارت جهانی، در آموزشگاه بین‌المللی بشارت
       </h1>
       <div className="w-36 h-1 bg-[#D4AF37] mx-auto mb-8 rounded-full"></div>
 

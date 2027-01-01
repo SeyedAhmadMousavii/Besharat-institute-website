@@ -1,0 +1,258 @@
+{
+  "شرایط اصلی دریافت کارت بازرگانی": [
+    "Main conditions for a commercial card",
+    "الشروط الأساسية للحصول على البطاقة التجارية"
+  ],
+  "سن": [
+    "Age",
+    "العمر"
+  ],
+  "حداقل ۲۰ سال": [
+    "At least 20 years",
+    "۲۰ سنة على الأقل"
+  ],
+  "تحصیلات": [
+    "Education",
+    "المؤهل الدراسي"
+  ],
+  "حداقل مدرک دیپلم": [
+    "At least a high school diploma",
+    "شهادة الثانوية على الأقل"
+  ],
+  "در اختیار داشتن محل فعالیت معتبر": [
+    "A valid place of business",
+    "امتلاك مقر عمل معتمد"
+  ],
+  "دفاتر قانونی": [
+    "Statutory books",
+    "الدفاتر القانونية"
+  ],
+  "داشتن دفاتر قانونی و اظهارنامهٔ ثبتی": [
+    "Statutory books and a registration declaration",
+    "امتلاك الدفاتر القانونية وإقرار التسجيل"
+  ],
+  "حساب بانکی": [
+    "Bank account",
+    "الحساب المصرفي"
+  ],
+  "داشتن حساب جاری مورد تأیید بانک مرکزی": [
+    "A current account approved by the Central Bank",
+    "امتلاك حساب جارٍ معتمد من البنك المركزي"
+  ],
+  "سوابق قضایی و تجاری": [
+    "Judicial and commercial record",
+    "السجل القضائي والتجاري"
+  ],
+  "نداشتن سوءپیشینهٔ مؤثر و ورشکستگی به تقصیر یا تقلب": [
+    "No disqualifying criminal record and no culpable or fraudulent bankruptcy",
+    "عدم وجود سوابق مؤثرة أو إفلاس بالتقصير أو بالتدليس"
+  ],
+  "وضعیت مالیاتی": [
+    "Tax status",
+    "الوضع الضريبي"
+  ],
+  "پرداخت یا تعیین تکلیف بدهی مالیاتی": [
+    "Tax debts paid or settled",
+    "سداد الديون الضريبية أو تسويتها"
+  ],
+  "آزمون": [
+    "Exam",
+    "الاختبار"
+  ],
+  "ارائهٔ گواهی موفقیت در آزمون توجیهی بازرگانی": [
+    "A certificate of passing the commercial orientation exam",
+    "تقديم شهادة اجتياز الاختبار التعريفي التجاري"
+  ],
+  "وضعیت گمرکی": [
+    "Customs status",
+    "الوضع الجمركي"
+  ],
+  "نداشتن بدهی قطعی گمرکی": [
+    "No final customs debt",
+    "عدم وجود ديون جمركية قطعية"
+  ],
+  "کد اقتصادی": [
+    "Economic code",
+    "الرقم الاقتصادي"
+  ],
+  "داشتن کد اقتصادی": [
+    "Holding an economic code",
+    "امتلاك رقم اقتصادي"
+  ],
+  "مدارک لازم": [
+    "Required documents",
+    "الوثائق اللازمة"
+  ],
+  "دسته": [
+    "Category",
+    "الفئة"
+  ],
+  "ثبتی": [
+    "Registration",
+    "التسجيل"
+  ],
+  "آگهی ثبت شرکت و آخرین تغییرات روزنامهٔ رسمی": [
+    "Company registration notice and latest changes in the Official Gazette",
+    "إعلان تسجيل الشركة وآخر التغييرات في الجريدة الرسمية"
+  ],
+  "اساسنامهٔ شرکت": [
+    "Company articles of association",
+    "النظام الأساسي للشركة"
+  ],
+  "آموزشی": [
+    "Training",
+    "التدريب"
+  ],
+  "گواهینامهٔ دورهٔ آموزش کارت بازرگانی": [
+    "Commercial card training course certificate",
+    "شهادة دورة البطاقة التجارية"
+  ],
+  "صنفی": [
+    "Guild",
+    "النقابة"
+  ],
+  "تأییدیهٔ اتاق بازرگانی یا اتاق تعاون": [
+    "Approval of the Chamber of Commerce or Cooperative Chamber",
+    "موافقة غرفة التجارة أو غرفة التعاون"
+  ],
+  "مالیاتی": [
+    "Tax",
+    "الضرائب"
+  ],
+  "مفاصاحساب مالیاتی مادهٔ ۱۸۶": [
+    "Article 186 tax clearance",
+    "براءة ذمة ضريبية وفق المادة ۱۸۶"
+  ],
+  "تحصیلی": [
+    "Academic",
+    "الدراسة"
+  ],
+  "بانکی": [
+    "Banking",
+    "المصرف"
+  ],
+  "معرفی حساب جاری و گواهی عدم چک برگشتی": [
+    "Current account introduction and a certificate of no bounced cheques",
+    "تعريف بالحساب الجاري وشهادة عدم وجود شيكات مرتجعة"
+  ],
+  "قضایی": [
+    "Judicial",
+    "القضاء"
+  ],
+  "گواهی عدم سوءپیشینهٔ مؤثر": [
+    "Certificate of no disqualifying criminal record",
+    "شهادة عدم وجود سوابق مؤثرة"
+  ],
+  "گمرکی": [
+    "Customs",
+    "الجمارك"
+  ],
+  "گواهی عدم بدهی گمرکی": [
+    "Certificate of no customs debt",
+    "شهادة براءة ذمة جمركية"
+  ],
+  "دفاتر تجاری": [
+    "Commercial books",
+    "الدفاتر التجارية"
+  ],
+  "اظهارنامه و گواهی پلمپ دفاتر تجاری": [
+    "Declaration and certificate of sealed commercial books",
+    "الإقرار وشهادة ختم الدفاتر التجارية"
+  ],
+  "سند مالکیت یا اجاره‌نامهٔ دارای کد رهگیری": [
+    "Title deed or lease with a tracking code",
+    "سند ملكية أو عقد إيجار برمز تتبع"
+  ],
+  "استعلام‌های بین‌دستگاهی": [
+    "Inter-agency clearances",
+    "الاستعلامات بين الجهات"
+  ],
+  "استعلام‌های زیر از دستگاه‌های دولتی و با محوریت درگاه ملی مجوزهای کشور صورت می‌گیرد. بیشتر این استعلام‌ها به‌صورت برخط انجام می‌شوند.": [
+    "The following checks are made with government bodies, mainly through the national licensing portal. Most are done online.",
+    "تتم الاستعلامات التالية لدى الجهات الحكومية، وبشكل أساسي عبر البوابة الوطنية للتراخيص، ومعظمها إلكترونيًا."
+  ],
+  "هویت و نشانی": [
+    "Identity and address",
+    "الهوية والعنوان"
+  ],
+  "احراز هویت ایرانی یا اتباع خارجی، شاهکار، و نشانی و کد پستی": [
+    "Identity verification for Iranians or foreign nationals, Shahkar, address and postcode",
+    "التحقق من هوية الإيرانيين أو الأجانب ونظام شاهكار والعنوان والرمز البريدي"
+  ],
+  "وضعیت شغلی و تحصیلی": [
+    "Employment and education status",
+    "الوضع الوظيفي والدراسي"
+  ],
+  "وضعیت کارمندی و اصالت مدرک تحصیلی": [
+    "Civil-service status and authenticity of academic certificates",
+    "التحقق من الوضع الوظيفي الحكومي وصحة الشهادة الدراسية"
+  ],
+  "وضعیت مالی و بانکی": [
+    "Financial and banking status",
+    "الوضع المالي والمصرفي"
+  ],
+  "بدهی مالیاتی مادهٔ ۱۸۶، چک برگشتی و بدهی غیرجاری، و اصالت حساب بانکی": [
+    "Article 186 tax debt, bounced cheques, overdue debt and bank account verification",
+    "الدين الضريبي وفق المادة ۱۸۶ والشيكات المرتجعة والديون المتعثرة وصحة الحساب المصرفي"
+  ],
+  "وضعیت قضایی و گمرکی": [
+    "Judicial and customs status",
+    "الوضع القضائي والجمركي"
+  ],
+  "عدم سوءپیشینهٔ مؤثر و عدم بدهی گمرکی": [
+    "No disqualifying criminal record and no customs debt",
+    "عدم وجود سوابق مؤثرة أو ديون جمركية"
+  ],
+  "اسناد ملکی و حقوقی": [
+    "Property and legal documents",
+    "المستندات العقارية والقانونية"
+  ],
+  "اصالت سند مالکیت یا اجاره‌نامه، و شناسهٔ ملی و اساسنامهٔ اشخاص حقوقی": [
+    "Authenticity of the deed or lease, and the national ID and articles of legal entities",
+    "صحة سند الملكية أو عقد الإيجار، والرقم الوطني والنظام الأساسي للأشخاص الاعتباريين"
+  ],
+  "زمان صدور و مدت اعتبار": [
+    "Issue time and validity",
+    "مدة الإصدار والصلاحية"
+  ],
+  "زمان لازم برای صدور": [
+    "Time needed for issue",
+    "المدة اللازمة للإصدار"
+  ],
+  "روز کاری": [
+    "working days",
+    "أيام عمل"
+  ],
+  "اعتبار کارت": [
+    "Card validity",
+    "صلاحية البطاقة"
+  ],
+  "سال": [
+    "years",
+    "سنوات"
+  ],
+  "اعتبار ویژه": [
+    "Special validity",
+    "صلاحية خاصة"
+  ],
+  "تا ۵": [
+    "Up to 5",
+    "حتى ۵"
+  ],
+  "اعتبار تا ۵ سال برای واحدهای تولیدی دارای پروانهٔ بهره‌برداری و صادرکنندگان ممتاز و نمونهٔ ملی در نظر گرفته شده است.": [
+    "Validity of up to 5 years applies to manufacturing units with an operating licence and to distinguished and national model exporters.",
+    "تُمنح صلاحية تصل إلى ۵ سنوات للوحدات الإنتاجية الحاصلة على رخصة تشغيل وللمصدّرين المتميزين والنموذجيين على المستوى الوطني."
+  ],
+  "ثبت درخواست راهنمایی": [
+    "Request guidance",
+    "تسجيل طلب الإرشاد"
+  ],
+  "متقاضیانی که شرایط و مدارک یادشده را دارند و مایل به دریافت کارت بازرگانی هستند، می‌توانند در بخش نظرات صفحهٔ آکادمی صادرات واژهٔ «کارت» را درج کنند.": [
+    "Applicants who meet these conditions, have the documents and want a commercial card can write the word “کارت” in the comments on the Export Academy page.",
+    "يمكن للمتقدمين المستوفين للشروط والوثائق والراغبين في الحصول على البطاقة التجارية كتابة كلمة «کارت» في تعليقات صفحة أكاديمية التصدير."
+  ],
+  "درج واژهٔ «کارت» در بخش نظرات": [
+    "Write the word “کارت” in the comments",
+    "اكتب كلمة «کارت» في التعليقات"
+  ]
+}

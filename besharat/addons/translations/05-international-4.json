@@ -1,0 +1,290 @@
+{
+  "خروج و تحویل کالا": [
+    "Exit and delivery",
+    "خروج البضاعة وتسليمها"
+  ],
+  "مراحل": [
+    "Stages",
+    "المراحل"
+  ],
+  "این بخش مقدمات خرید خارجی، از دریافت پیش‌فاکتور تا پرداخت وجه به فروشنده را در بر می‌گیرد.": [
+    "This section covers the preliminaries of a foreign purchase, from receiving the pro forma to paying the seller.",
+    "يغطي هذا القسم مقدمات الشراء الخارجي، من استلام الفاتورة المبدئية إلى الدفع للبائع."
+  ],
+  "اخذ پروفرما از صاحب کالا": [
+    "Obtain a pro forma from the supplier",
+    "الحصول على الفاتورة المبدئية من صاحب البضاعة"
+  ],
+  "دریافت پیش‌فاکتور شامل مشخصات، قیمت و شرایط فروش کالا": [
+    "A pro forma with the goods' specifications, price and terms of sale",
+    "استلام فاتورة مبدئية تتضمن مواصفات البضاعة وسعرها وشروط بيعها"
+  ],
+  "ثبت سفارش در سامانهٔ NTSW": [
+    "Register the order in the NTSW system",
+    "تسجيل الطلب في منظومة NTSW"
+  ],
+  "ثبت درخواست واردات در سامانهٔ جامع تجارت": [
+    "Register the import request in the Comprehensive Trade System",
+    "تسجيل طلب الاستيراد في منظومة التجارة الشاملة"
+  ],
+  "تخصیص ارز از بانک مرکزی": [
+    "Currency allocation by the Central Bank",
+    "تخصيص العملة من البنك المركزي"
+  ],
+  "دریافت تخصیص ارز موردنیاز برای خرید کالا": [
+    "Receive the foreign currency allocation needed to buy the goods",
+    "الحصول على تخصيص العملة اللازمة لشراء البضاعة"
+  ],
+  "حوالهٔ خرید کالا": [
+    "Purchase remittance",
+    "حوالة شراء البضاعة"
+  ],
+  "انتقال وجه خرید به فروشنده": [
+    "Transfer the payment to the seller",
+    "تحويل ثمن الشراء إلى البائع"
+  ],
+  "در این بخش، کالا به ایران حمل و اسناد لازم برای شروع تشریفات گمرکی دریافت می‌شود.": [
+    "Here the goods are shipped to Iran and the documents needed to start customs formalities are received.",
+    "في هذا القسم تُشحن البضاعة إلى إيران وتُستلم المستندات اللازمة لبدء الإجراءات الجمركية."
+  ],
+  "فرایند بارنامه و حمل کالا به ایران": [
+    "Bill of lading and shipping to Iran",
+    "إجراءات بوليصة الشحن ونقل البضاعة إلى إيران"
+  ],
+  "صدور بارنامه و ارسال کالا به مقصد": [
+    "Issue the bill of lading and ship the goods",
+    "إصدار بوليصة الشحن وإرسال البضاعة إلى وجهتها"
+  ],
+  "دریافت ترخیصیه و قبض انبار": [
+    "Receive the delivery order and warehouse receipt",
+    "استلام إذن التسليم وإيصال المستودع"
+  ],
+  "اخذ ترخیصیه از شرکت حمل و دریافت قبض انبار کالا": [
+    "Get the delivery order from the carrier and the warehouse receipt",
+    "أخذ إذن التسليم من شركة الشحن وإيصال مستودع البضاعة"
+  ],
+  "کالا در این بخش به گمرک اظهار می‌شود و نحوهٔ بررسی آن مشخص می‌گردد.": [
+    "The goods are now declared to customs and the method of inspection is set.",
+    "يُصرَّح بالبضاعة للجمارك في هذا القسم وتُحدد طريقة فحصها."
+  ],
+  "اظهار در سامانهٔ EPL": [
+    "Declaration in the EPL system",
+    "التصريح في منظومة EPL"
+  ],
+  "ثبت اظهارنامهٔ کالا در سامانهٔ گمرک": [
+    "Register the goods declaration in the customs system",
+    "تسجيل البيان الجمركي في منظومة الجمارك"
+  ],
+  "دریافت کوتاژ": [
+    "Receive the declaration number",
+    "استلام رقم البيان"
+  ],
+  "اخذ شمارهٔ ثبت اظهارنامه": [
+    "Obtain the declaration registration number",
+    "الحصول على رقم تسجيل البيان الجمركي"
+  ],
+  "تعیین مسیر گمرکی": [
+    "Customs channel assignment",
+    "تحديد المسار الجمركي"
+  ],
+  "مشخص شدن مسیر رسیدگی به اظهارنامه": [
+    "The channel for processing the declaration is set",
+    "تحديد مسار معالجة البيان الجمركي"
+  ],
+  "ارزیابی کالا": [
+    "Goods inspection",
+    "معاينة البضاعة"
+  ],
+  "ویژهٔ کالاهایی که در مسیر قرمز قرار می‌گیرند": [
+    "For goods placed in the red channel",
+    "للبضائع المحالة إلى المسار الأحمر"
+  ],
+  "بررسی مجدد توسط کارشناس مجازی": [
+    "Re-check by a virtual expert",
+    "إعادة الفحص من قبل خبير افتراضي"
+  ],
+  "بازبینی تعرفه، ارزش و سایر مشخصات کالا": [
+    "Review of tariff, value and other specifications",
+    "مراجعة التعرفة والقيمة وسائر المواصفات"
+  ],
+  "پس از تأیید اظهار، پرداخت‌ها و مجوزها تکمیل و پروانهٔ گمرکی صادر می‌شود.": [
+    "Once the declaration is approved, payments and permits are completed and the customs licence is issued.",
+    "بعد اعتماد البيان تُستكمل المدفوعات والتراخيص وتصدر رخصة التخليص."
+  ],
+  "۱۲": [
+    "12",
+    "۱۲"
+  ],
+  "واریز حقوق و عوارض گمرکی": [
+    "Pay customs duties and charges",
+    "سداد الرسوم الجمركية والعوائد"
+  ],
+  "پرداخت وجوه تعیین‌شده برای کالا": [
+    "Pay the amounts assessed on the goods",
+    "دفع المبالغ المقررة على البضاعة"
+  ],
+  "۱۳": [
+    "13",
+    "۱۳"
+  ],
+  "واریز مالیات علی‌الحساب": [
+    "Pay advance tax",
+    "سداد الضريبة المقدمة"
+  ],
+  "پرداخت ۲٪ مالیات علی‌الحساب": [
+    "Pay 2% advance tax",
+    "دفع ۲٪ ضريبة مقدمة"
+  ],
+  "۱۴": [
+    "14",
+    "۱۴"
+  ],
+  "اخذ مجوزهای موردنیاز": [
+    "Obtain the required permits",
+    "استخراج التراخيص اللازمة"
+  ],
+  "دریافت مجوزهای لازم متناسب با نوع کالا": [
+    "Get the permits required for the type of goods",
+    "الحصول على التراخيص المطلوبة حسب نوع البضاعة"
+  ],
+  "۱۵": [
+    "15",
+    "۱۵"
+  ],
+  "دریافت کد رهگیری از بانک عامل": [
+    "Receive the tracking code from the agent bank",
+    "استلام رمز التتبع من البنك المعتمد"
+  ],
+  "اخذ کد ساتا": [
+    "Obtain the SATA code",
+    "الحصول على رمز ساتا"
+  ],
+  "۱۶": [
+    "16",
+    "۱۶"
+  ],
+  "صدور پروانهٔ الکترونیک": [
+    "Electronic licence issued",
+    "إصدار الرخصة الإلكترونية"
+  ],
+  "صدور پروانهٔ گمرکی به‌صورت الکترونیکی": [
+    "The customs licence is issued electronically",
+    "إصدار رخصة التخليص الجمركي إلكترونيًا"
+  ],
+  "در بخش پایانی، کالا از گمرک خارج و به انبار مقصد تحویل می‌شود.": [
+    "In the final section the goods leave customs and are delivered to the destination warehouse.",
+    "في القسم الأخير تخرج البضاعة من الجمارك وتُسلَّم إلى مستودع الوجهة."
+  ],
+  "۱۷": [
+    "17",
+    "۱۷"
+  ],
+  "محاسبهٔ عوارض انبارداری": [
+    "Calculate storage charges",
+    "احتساب رسوم التخزين"
+  ],
+  "تعیین هزینهٔ نگهداری کالا در انبار": [
+    "Determine the cost of keeping the goods in the warehouse",
+    "تحديد تكلفة حفظ البضاعة في المستودع"
+  ],
+  "۱۸": [
+    "18",
+    "۱۸"
+  ],
+  "ورود کامیون و بارگیری کالا": [
+    "Truck entry and loading",
+    "دخول الشاحنة وتحميل البضاعة"
+  ],
+  "ورود وسیلهٔ حمل و بارگیری محموله": [
+    "The vehicle enters and the shipment is loaded",
+    "دخول وسيلة النقل وتحميل الشحنة"
+  ],
+  "۱۹": [
+    "19",
+    "۱۹"
+  ],
+  "بررسی مجدد در درب خروج": [
+    "Final check at the exit gate",
+    "إعادة الفحص عند بوابة الخروج"
+  ],
+  "کنترل کالا از طرف دایرهٔ درب خروج گمرک ایران": [
+    "Goods checked by the exit gate office of Iran Customs",
+    "تدقيق البضاعة من قبل قسم بوابة الخروج في الجمارك الإيرانية"
+  ],
+  "۲۰": [
+    "20",
+    "۲۰"
+  ],
+  "تحویل کالا به انبار": [
+    "Deliver the goods to the warehouse",
+    "تسليم البضاعة إلى المستودع"
+  ],
+  "تحویل به انبار ذکرشده در سامانهٔ EPL": [
+    "Delivery to the warehouse named in the EPL system",
+    "التسليم إلى المستودع المذكور في منظومة EPL"
+  ],
+  "توضیح": [
+    "Explanation",
+    "توضيح"
+  ],
+  "پایان فرایند ترخیص کالا": [
+    "End of the clearance process",
+    "انتهاء عملية التخليص"
+  ],
+  "با تکمیل ۲۰ مرحله، تشریفات گمرکی به پایان می‌رسد و کالای وارداتی به انبار مقصد تحویل داده می‌شود.": [
+    "With all 20 steps done, customs formalities end and the imported goods are delivered to the destination warehouse.",
+    "بإتمام المراحل العشرين تنتهي الإجراءات الجمركية وتُسلَّم البضاعة المستوردة إلى مستودع الوجهة."
+  ],
+  "از پروفرما تا تحویل نهایی کالا": [
+    "From pro forma to final delivery",
+    "من الفاتورة المبدئية إلى التسليم النهائي"
+  ],
+  "راهنمای آموزش عالی در عمان": [
+    "Guide to higher education in Oman",
+    "دليل التعليم العالي في عُمان"
+  ],
+  "راهنمای تحصیل در دانشگاه‌ها و کالج‌های مسقط": [
+    "Guide to studying at universities and colleges in Muscat",
+    "دليل الدراسة في جامعات وكليات مسقط"
+  ],
+  "ویژهٔ متقاضیان غیرعمانی تحصیل در سلطنت عمان": [
+    "For non-Omani applicants to study in the Sultanate of Oman",
+    "للمتقدمين غير العُمانيين للدراسة في سلطنة عُمان"
+  ],
+  "مسقط، پایتخت عمان، مجموعه‌ای از دانشگاه‌های دولتی، دانشگاه‌های خصوصی و کالج‌های خصوصی را در خود جای داده است که دانشجوی غیرعمانی نیز می‌پذیرند. این راهنما مراکز آموزشی، شرایط پذیرش، هزینه‌ها و مقررات ویزا و کار را به‌اختصار معرفی می‌کند.": [
+    "Muscat, Oman's capital, is home to public universities, private universities and private colleges that also admit non-Omani students. This guide briefly covers the institutions, admission requirements, costs, and visa and work rules.",
+    "تضم مسقط، عاصمة عُمان، جامعات حكومية وجامعات خاصة وكليات خاصة تقبل الطلبة غير العُمانيين أيضًا. يعرّف هذا الدليل بإيجاز بالمؤسسات التعليمية وشروط القبول والتكاليف وأنظمة التأشيرة والعمل."
+  ],
+  "دانشگاه‌ها و کالج‌های پذیرندهٔ دانشجوی غیرعمانی": [
+    "Universities and colleges that admit non-Omani students",
+    "الجامعات والكليات التي تقبل الطلبة غير العُمانيين"
+  ],
+  "نام فارسی": [
+    "Persian name",
+    "الاسم بالفارسية"
+  ],
+  "نام انگلیسی": [
+    "English name",
+    "الاسم بالإنجليزية"
+  ],
+  "اختصار": [
+    "Abbreviation",
+    "الاختصار"
+  ],
+  "دانشگاه سلطان قابوس": [
+    "Sultan Qaboos University",
+    "جامعة السلطان قابوس"
+  ],
+  "دانشگاه مسقط": [
+    "University of Muscat",
+    "جامعة مسقط"
+  ],
+  "دانشگاه ملی علوم و فناوری": [
+    "National University of Science and Technology",
+    "الجامعة الوطنية للعلوم والتكنولوجيا"
+  ],
+  "دانشگاه عربی باز": [
+    "Arab Open University",
+    "الجامعة العربية المفتوحة"
+  ]
+}

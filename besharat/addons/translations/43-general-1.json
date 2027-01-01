@@ -1,0 +1,438 @@
+{
+  "جستجوی هوشمند": [
+    "Smart search",
+    "البحث الذكي"
+  ],
+  "جستجو در تمام بخش‌های وب‌سایت": [
+    "Search every section of the website",
+    "ابحث في جميع أقسام الموقع"
+  ],
+  "بستن": [
+    "Close",
+    "إغلاق"
+  ],
+  "دنبال چه چیزی می‌گردید؟": [
+    "What are you looking for?",
+    "عمّ تبحث؟"
+  ],
+  "پاک کردن": [
+    "Clear",
+    "مسح"
+  ],
+  "نتایج جستجو": [
+    "Search results",
+    "نتائج البحث"
+  ],
+  "نتیجه": [
+    "results",
+    "نتيجة"
+  ],
+  "عبارت دیگری را امتحان کنید": [
+    "Try another phrase",
+    "جرّب عبارة أخرى"
+  ],
+  "نام کاربری اجباریست": [
+    "Username is required",
+    "اسم المستخدم مطلوب"
+  ],
+  "رمز عبور اجباریست": [
+    "Password is required",
+    "كلمة المرور مطلوبة"
+  ],
+  "خوش آمدید": [
+    "Welcome",
+    "أهلًا وسهلًا"
+  ],
+  "خطایی رخ داد": [
+    "Something went wrong",
+    "حدث خطأ"
+  ],
+  "بازگشت": [
+    "Back",
+    "رجوع"
+  ],
+  "من را بخاطر بسپار": [
+    "Remember me",
+    "تذكرني"
+  ],
+  "ورود": [
+    "Log in",
+    "تسجيل الدخول"
+  ],
+  "حساب کاربری ندارید؟": [
+    "Don't have an account?",
+    "ليس لديك حساب؟"
+  ],
+  "یکی بسازید": [
+    "Create one",
+    "أنشئ حسابًا"
+  ],
+  "مبانی": [
+    "Fundamentals",
+    "المبادئ"
+  ],
+  "عملی ICDL": [
+    "ICDL practical",
+    "ICDL عملي"
+  ],
+  "کتبی فتوشاپ": [
+    "Photoshop written",
+    "فوتوشوب تحريري"
+  ],
+  "عملی فتوشاپ": [
+    "Photoshop practical",
+    "فوتوشوب عملي"
+  ],
+  "طراحی وب": [
+    "Web design",
+    "تصميم الويب"
+  ],
+  "طراحی وب تشریحی": [
+    "Web design (essay)",
+    "تصميم الويب (مقالي)"
+  ],
+  "کتبی حسابداری": [
+    "Accounting written",
+    "المحاسبة تحريري"
+  ],
+  "حسابداری و مالیاتی": [
+    "Accounting and tax",
+    "المحاسبة والضرائب"
+  ],
+  "حقوق و دستمزد": [
+    "Payroll",
+    "الرواتب والأجور"
+  ],
+  "کارور corel draw": [
+    "CorelDRAW operator",
+    "مشغّل CorelDRAW"
+  ],
+  "آزمونگری": [
+    "Testing",
+    "الاختبارات"
+  ],
+  "کتابخانه نمونه سوالات فنی و حرفه‌ای | آموزشگاه بشارت": [
+    "Technical and Vocational sample question library | Besharat Academy",
+    "مكتبة نماذج أسئلة التعليم الفني والمهني | معهد بشارت"
+  ],
+  "دانلود رایگان نمونه سوالات کتبی و عملی سازمان فنی و حرفه‌ای شامل ICDL، حسابداری، ارز دیجیتال، طراحی وب، فتوشاپ و MBA": [
+    "Free download of written and practical Technical and Vocational sample questions, including ICDL, accounting, cryptocurrency, web design, Photoshop and MBA",
+    "تنزيل مجاني لنماذج الأسئلة التحريرية والعملية للتعليم الفني والمهني، وتشمل ICDL والمحاسبة والعملات الرقمية وتصميم الويب وفوتوشوب وMBA"
+  ],
+  "نمونه سوال فنی و حرفه ای, سوالات ICDL, سوالات حسابداری, سوالات ارز دیجیتال, کتابخانه سوالات, دانلود سوال, بشارت": [
+    "Technical and Vocational sample questions, ICDL questions, accounting questions, cryptocurrency questions, question library, download, Besharat",
+    "نماذج أسئلة التعليم الفني والمهني, أسئلة ICDL, أسئلة المحاسبة, أسئلة العملات الرقمية, مكتبة الأسئلة, تنزيل الأسئلة, بشارت"
+  ],
+  "لطفاً تمام فیلدهای الزامی را پر کنید.": [
+    "Please fill in all required fields.",
+    "يرجى تعبئة جميع الحقول الإلزامية."
+  ],
+  "درخواست شما با موفقیت ارسال شد.": [
+    "Your request was sent successfully.",
+    "تم إرسال طلبك بنجاح."
+  ],
+  "خطا در ارسال درخواست.": [
+    "The request could not be sent.",
+    "حدث خطأ في إرسال الطلب."
+  ],
+  "ثبت درخواست وام خوداشتغالی | آموزشگاه بشارت": [
+    "Apply for a self-employment loan | Besharat Academy",
+    "طلب قرض العمل الحر | معهد بشارت"
+  ],
+  "ثبت درخواست وام خوداشتغالی سازمان فنی و حرفه‌ای با شرایط ویژه | مبلغ ۳۵۰ میلیون تومان با کارمزد ۴ درصد و بازپرداخت ۷ ساله": [
+    "Apply for a Technical and Vocational self-employment loan on special terms | 350 million Toman at 4 percent, repaid over 7 years",
+    "طلب قرض العمل الحر من منظمة التعليم الفني والمهني بشروط خاصة | ۳۵۰ مليون تومان بعمولة ۴٪ وسداد على ۷ سنوات"
+  ],
+  "وام خوداشتغالی, وام فنی و حرفه ای, تسهیلات خوداشتغالی, ثبت نام وام, کارمزد ۴ درصد, بشارت": [
+    "self-employment loan, vocational loan, self-employment facilities, loan registration, 4 percent fee, Besharat",
+    "قرض العمل الحر, قرض التعليم الفني والمهني, تسهيلات العمل الحر, التسجيل للقرض, عمولة ۴٪, بشارت"
+  ],
+  "ارسال اطلاعات": [
+    "Send information",
+    "إرسال المعلومات"
+  ],
+  "اطلاعات خود را به شکل کامل و اصولی وارد کنید": [
+    "Enter your information completely and correctly",
+    "أدخل معلوماتك كاملة وبشكل صحيح"
+  ],
+  "نام شما": [
+    "Your name",
+    "اسمك"
+  ],
+  "شماره منزل": [
+    "Home phone",
+    "هاتف المنزل"
+  ],
+  "شماره تلفن ثابت": [
+    "Landline number",
+    "رقم الهاتف الثابت"
+  ],
+  "کد ملی": [
+    "National ID number",
+    "الرقم الوطني"
+  ],
+  "کد ملی خود را وارد کنید": [
+    "Enter your national ID number",
+    "أدخل رقمك الوطني"
+  ],
+  "آدرس، کدپستی، تاریخ تولد": [
+    "Address, postcode, date of birth",
+    "العنوان والرمز البريدي وتاريخ الميلاد"
+  ],
+  "ثبت سفارش": [
+    "Place an order",
+    "تسجيل الطلب"
+  ],
+  "وب سایت یا وب اپلیکیشن مورد نظرتو توضیح بده": [
+    "Describe the website or web app you want",
+    "صف الموقع أو تطبيق الويب الذي تريده"
+  ],
+  "توضیحات پروژه": [
+    "Project description",
+    "وصف المشروع"
+  ],
+  "فرصت‌های شغلی | همکاری با آموزشگاه بشارت": [
+    "Job opportunities | Work with Besharat Academy",
+    "فرص العمل | التعاون مع معهد بشارت"
+  ],
+  "ثبت رزومه و همکاری با آموزشگاه بشارت به عنوان مدرس، مشاور یا کارشناس | فرصت‌های شغلی در حوزه فناوری اطلاعات، حسابداری و ارز دیجیتال": [
+    "Submit your CV to work with Besharat Academy as an instructor, adviser or specialist | Jobs in IT, accounting and cryptocurrency",
+    "أرسل سيرتك الذاتية للتعاون مع معهد بشارت مدرسًا أو مستشارًا أو خبيرًا | فرص عمل في تقنية المعلومات والمحاسبة والعملات الرقمية"
+  ],
+  "استخدام, فرصت شغلی, همکاری با بشارت, ثبت رزومه, استخدام مدرس, همکاری آموزشی": [
+    "employment, job opportunity, work with Besharat, submit CV, hiring instructors, teaching collaboration",
+    "توظيف, فرصة عمل, التعاون مع بشارت, تسجيل السيرة الذاتية, توظيف مدرسين, تعاون تعليمي"
+  ],
+  "ارسال رزومه": [
+    "Send CV",
+    "إرسال السيرة الذاتية"
+  ],
+  "رزومه خود را به شکل کامل و اصولی وارد کنید": [
+    "Enter your CV completely and correctly",
+    "أدخل سيرتك الذاتية كاملة وبشكل صحيح"
+  ],
+  "ثبت رزومه": [
+    "Submit CV",
+    "تسجيل السيرة الذاتية"
+  ],
+  "تصویر برداری": [
+    "Videography",
+    "التصوير"
+  ],
+  "امیر اسپرت": [
+    "Amir Sport",
+    "أمير سبورت"
+  ],
+  "همیار آموزگار میخک": [
+    "Mikhak teacher's assistant",
+    "مساعد المعلم ميخك"
+  ],
+  "نمونه کارهای کارآموزان | آموزشگاه بشارت": [
+    "Trainees' portfolio | Besharat Academy",
+    "أعمال المتدربين | معهد بشارت"
+  ],
+  "مشاهده نمونه پروژه‌های انجام شده توسط کارآموزان آموزشگاه بشارت در حوزه طراحی سایت، برنامه‌نویسی و گرافیک": [
+    "See projects by Besharat Academy trainees in web design, programming and graphics",
+    "شاهد مشاريع متدربي معهد بشارت في تصميم المواقع والبرمجة والجرافيك"
+  ],
+  "نمونه کار, پروژه کارآموزان, طراحی سایت, برنامه نویسی, گرافیک, بشارت, نمونه کارهای آموزشی": [
+    "portfolio, trainee projects, web design, programming, graphics, Besharat, training portfolio",
+    "نماذج أعمال, مشاريع المتدربين, تصميم المواقع, البرمجة, الجرافيك, بشارت, نماذج تعليمية"
+  ],
+  "نمونه کارهای کارآموزان": [
+    "Trainees' work",
+    "أعمال المتدربين"
+  ],
+  "ارزیابی استاد دوره": [
+    "Course instructor evaluation",
+    "تقييم مدرس الدورة"
+  ],
+  "لطفاً کیفیت تدریس و عملکرد استاد دوره را ارزیابی کنید.": [
+    "Please rate the instructor's teaching quality and performance.",
+    "يرجى تقييم جودة تدريس المدرس وأدائه."
+  ],
+  "تسلط استاد به موضوعات درسی": [
+    "Instructor's command of the subject",
+    "تمكن المدرس من المادة"
+  ],
+  "توانایی انتقال مفاهیم و ساده‌سازی مطالب": [
+    "Ability to explain and simplify",
+    "القدرة على إيصال المفاهيم وتبسيطها"
+  ],
+  "پاسخ‌گویی به سؤالات و رفع اشکالات": [
+    "Answering questions and solving problems",
+    "الإجابة عن الأسئلة وحل الإشكالات"
+  ],
+  "برخورد و تعامل استاد با کارآموزان": [
+    "Instructor's manner with trainees",
+    "تعامل المدرس مع المتدربين"
+  ],
+  "ارزیابی پرسنل آموزشگاه": [
+    "Academy staff evaluation",
+    "تقييم موظفي المعهد"
+  ],
+  "نحوه برخورد و عملکرد پرسنل آموزشگاه را بررسی کنید.": [
+    "Review the staff's conduct and performance.",
+    "قيّم تعامل موظفي المعهد وأداءهم."
+  ],
+  "برخورد مناسب و احترام پرسنل": [
+    "Courtesy and respect from staff",
+    "حسن تعامل الموظفين واحترامهم"
+  ],
+  "سرعت و کیفیت پاسخ‌گویی": [
+    "Speed and quality of response",
+    "سرعة الاستجابة وجودتها"
+  ],
+  "همکاری و پیگیری درخواست‌های کارآموزان": [
+    "Cooperation and follow-up of trainees' requests",
+    "التعاون ومتابعة طلبات المتدربين"
+  ],
+  "ارزیابی مدیریت آموزشگاه": [
+    "Academy management evaluation",
+    "تقييم إدارة المعهد"
+  ],
+  "لطفاً عملکرد مدیریت و نحوه اداره آموزشگاه را ارزیابی کنید.": [
+    "Please rate the management and how the academy is run.",
+    "يرجى تقييم أداء الإدارة وطريقة تسيير المعهد."
+  ],
+  "نظم و برنامه‌ریزی دوره‌های آموزشی": [
+    "Order and planning of courses",
+    "تنظيم الدورات وتخطيطها"
+  ],
+  "رسیدگی به مشکلات و درخواست‌ها": [
+    "Handling problems and requests",
+    "معالجة المشكلات والطلبات"
+  ],
+  "کیفیت مدیریت و نظارت بر امور آموزشگاه": [
+    "Quality of management and supervision",
+    "جودة الإدارة والإشراف على شؤون المعهد"
+  ],
+  "ارزیابی فضای آموزشگاه": [
+    "Academy environment evaluation",
+    "تقييم بيئة المعهد"
+  ],
+  "شرایط محیطی و امکانات آموزشی را ارزیابی کنید.": [
+    "Rate the environment and teaching facilities.",
+    "قيّم الظروف المحيطة والإمكانات التعليمية."
+  ],
+  "تمیزی و نظم فضای آموزشگاه": [
+    "Cleanliness and tidiness",
+    "نظافة المعهد وترتيبه"
+  ],
+  "تجهیزات و امکانات آموزشی": [
+    "Teaching equipment and facilities",
+    "التجهيزات والإمكانات التعليمية"
+  ],
+  "مناسب بودن محیط برای یادگیری و تمرکز": [
+    "Suitability for learning and concentration",
+    "ملاءمة المكان للتعلم والتركيز"
+  ],
+  "خیلی ضعیف": [
+    "Very poor",
+    "ضعيف جدًا"
+  ],
+  "ضعیف": [
+    "Poor",
+    "ضعيف"
+  ],
+  "متوسط": [
+    "Average",
+    "متوسط"
+  ],
+  "خوب": [
+    "Good",
+    "جيد"
+  ],
+  "عالی": [
+    "Excellent",
+    "ممتاز"
+  ],
+  "ارسال اطلاعات با مشکل مواجه شد.": [
+    "There was a problem sending the information.",
+    "حدثت مشكلة في إرسال المعلومات."
+  ],
+  "نظر شما با موفقیت ثبت شد. از همراهی شما سپاسگزاریم.": [
+    "Your feedback was recorded. Thank you.",
+    "تم تسجيل رأيك بنجاح. شكرًا لك."
+  ],
+  "در ثبت نظر شما مشکلی پیش آمد. لطفاً مجدداً تلاش کنید.": [
+    "There was a problem saving your feedback. Please try again.",
+    "حدثت مشكلة في تسجيل رأيك. يرجى المحاولة مرة أخرى."
+  ],
+  "نظرسنجی و ارزیابی": [
+    "Survey and evaluation",
+    "الاستبيان والتقييم"
+  ],
+  "دیدگاه شما، مسیر پیشرفت ماست": [
+    "Your view is our path to progress",
+    "رأيك طريق تقدمنا"
+  ],
+  "خوبی‌هایمان را با دیگران در میان بگذارید و کاستی‌هایمان را صادقانه به خودمان بگویید.": [
+    "Tell others what we do well, and tell us our shortcomings honestly.",
+    "حدّث الآخرين بمحاسننا، وأخبرنا بصدق عن نقائصنا."
+  ],
+  "اطلاعات کارآموز": [
+    "Trainee information",
+    "معلومات المتدرب"
+  ],
+  "لطفاً اطلاعات زیر را تکمیل کنید.": [
+    "Please complete the details below.",
+    "يرجى تعبئة المعلومات التالية."
+  ],
+  "شماره تلفن همراه": [
+    "Mobile number",
+    "رقم الهاتف المحمول"
+  ],
+  "شماره تلفن باید با 09 شروع شود و 11 رقم باشد.": [
+    "The number must start with 09 and have 11 digits.",
+    "يجب أن يبدأ الرقم بـ09 وأن يتكون من 11 رقمًا."
+  ],
+  "نام دوره آموزشی": [
+    "Course name",
+    "اسم الدورة"
+  ],
+  "نام دوره‌ای که شرکت کرده‌اید": [
+    "Name of the course you attended",
+    "اسم الدورة التي شاركت فيها"
+  ],
+  "نام استاد دوره": [
+    "Instructor's name",
+    "اسم مدرس الدورة"
+  ],
+  "نام استاد دوره را وارد کنید": [
+    "Enter the instructor's name",
+    "أدخل اسم مدرس الدورة"
+  ],
+  "موارد قابل ارزیابی:": [
+    "Items to rate:",
+    "البنود القابلة للتقييم:"
+  ],
+  "امتیاز کلی شما به این بخش": [
+    "Your overall rating of this section",
+    "تقييمك العام لهذا القسم"
+  ],
+  "امتیاز انتخاب‌شده:": [
+    "Selected rating:",
+    "التقييم المختار:"
+  ],
+  "توضیحات و پیشنهادهای شما": [
+    "Your comments and suggestions",
+    "ملاحظاتك ومقترحاتك"
+  ],
+  "(اختیاری)": [
+    "(Optional)",
+    "(اختياري)"
+  ],
+  "اگر پیشنهاد یا توضیحی درباره این بخش دارید، اینجا بنویسید...": [
+    "Write any suggestion or comment about this section here...",
+    "إن كان لديك اقتراح أو ملاحظة حول هذا القسم فاكتبها هنا..."
+  ],
+  "ثبت و ارسال ارزیابی": [
+    "Submit evaluation",
+    "تسجيل التقييم وإرساله"
+  ],
+  "اطلاعات و نظرات شما با هدف بهبود کیفیت خدمات آموزشگاه دریافت و بررسی خواهند شد.": [
+    "Your information and comments are collected and reviewed to improve the academy's services.",
+    "تُستلم معلوماتكم وآراؤكم وتُدرس بهدف تحسين جودة خدمات المعهد."
+  ]
+}

@@ -12,20 +12,20 @@ export default function ArticlePage() {
         courses: [
           {
             id: 1, 
-            image: "/assets/maghalat/maghale-icdl.webp",
-            title: "مهارت های هفتگانه",
+            image: "/assets/maghalat/itArticle.webp",
+            title: "فناوری اطلاعات",
             time: "00:06:00",
-            href: "/articlePage/icdl",
+            href: "/articlePage/itArticle",
             teacher: "ایلیا درخشان",
-            color: "bg-green-class"
+            color: "bg-pink-class"
           },
           {
             id: 2,  
-            image: "/assets/maghalat/maghale-windows.webp",
-            title: "ویندوز",
+            image: "/assets/maghalat/ai.webp",
+            title: "هوش مصنوعی",
             time: "00:07:00",
-            href: "/articlePage/windowsArticle",
-            teacher: "علیرضا رضایی سعید",
+            href: "/articlePage/ai",
+            teacher: "ساناز فراهانی",
             color: "bg-blue-class"
           },
           {
@@ -35,25 +35,34 @@ export default function ArticlePage() {
             time: "00:08:00",
             href: "/articlePage/digitalCurrency",
             teacher: "سیداحمد موسوی",
-            color: "bg-orange-class"
+            color: "bg-purple-class"
           },
           {
             id: 4,  
-            image: "/assets/maghalat/Entrepreneurship.webp",
-            title: "روز کارآفرینی",
+            image: "/assets/maghalat/architecture.webp",
+            title: "معماری",
             time: "00:08:00",
-            href: "/articlePage/Entrepreneurship",
+            href: "/articlePage/architecture",
             teacher: "ساناز فراهانی",
             color: "bg-red-class"
           },
           {
             id: 5,  
-            image: "/assets/maghalat/کامپیوتر_فناوری_که_جهان_را_متحول_کرد.webp",
-            title: "کامپیوتر جهان را متحول کرد",
+            image: "/assets/maghalat/businessDevelopment.webp",
+            title: "مدیریت ارشد کسب و کار (MBA) و توسعه فردی",
             time: "00:08:00",
-            href: "/articlePage/transformTheWorld",
+            href: "/articlePage/businessDevelopment",
             teacher: "ساناز فراهانی",
-            color: "bg-blue-class"
+            color: "bg-orange-class"
+          },
+          {
+            id: 6,  
+            image: "/assets/maghalat/accountingArticle.webp",
+            title: "حسابداری",
+            time: "00:08:00",
+            href: "/articlePage/accounting",
+            teacher: "ساناز فراهانی",
+            color: "bg-yellow-class"
           },
         ],
       },

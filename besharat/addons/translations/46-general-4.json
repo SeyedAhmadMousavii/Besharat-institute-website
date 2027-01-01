@@ -1,0 +1,442 @@
+{
+  "امکان بهره‌مندی از کسر خدمت": [
+    "Eligibility for service reduction",
+    "إمكانية الاستفادة من تخفيض مدة الخدمة"
+  ],
+  "مشمولان واجد شرایط می‌توانند مطابق ضوابط و امتیازات تعیین‌شده، برای بهره‌مندی از مشوق‌های کسر خدمت اقدام کنند.": [
+    "Eligible conscripts can apply for service-reduction incentives under the set rules and points.",
+    "يمكن للمكلفين المستوفين للشروط التقدم للاستفادة من حوافز تخفيض الخدمة وفق الضوابط والنقاط المحددة."
+  ],
+  "دریافت گواهینامه مهارتی": [
+    "A skills certificate",
+    "الحصول على شهادة مهارة"
+  ],
+  "با گذراندن دوره و طی مراحل ارزیابی، امکان دریافت گواهینامه مهارتی معتبر مطابق ضوابط مرجع صادرکننده فراهم می‌شود.": [
+    "Completing the course and assessment makes a recognised skills certificate possible under the issuer's rules.",
+    "باجتياز الدورة ومراحل التقييم يمكن الحصول على شهادة مهارة معتمدة وفق ضوابط الجهة المصدرة."
+  ],
+  "افزایش فرصت‌های شغلی": [
+    "More job opportunities",
+    "زيادة فرص العمل"
+  ],
+  "یادگیری مهارت‌های کاربردی کامپیوتر و فناوری اطلاعات، زمینه فعالیت در مشاغل اداری و تخصصی را گسترش می‌دهد.": [
+    "Practical computer and IT skills widen your options in office and specialist jobs.",
+    "تعلم مهارات الحاسوب وتقنية المعلومات التطبيقية يوسع مجالات العمل في الوظائف الإدارية والتخصصية."
+  ],
+  "آمادگی برای ورود به بازار کار": [
+    "Ready for the job market",
+    "الاستعداد لدخول سوق العمل"
+  ],
+  "با یادگیری مهارت‌های موردنیاز کسب‌وکارها، برای استخدام، فعالیت مستقل و راه‌اندازی کسب‌وکار آماده‌تر شوید.": [
+    "Learning the skills businesses need prepares you for employment, freelancing and starting a business.",
+    "بتعلم المهارات التي تحتاجها الأعمال تصبح أكثر استعدادًا للتوظيف والعمل المستقل وإطلاق مشروعك."
+  ],
+  "استفاده از فرصت پیش از اعزام": [
+    "Use the time before enlistment",
+    "استثمار الفترة قبل الالتحاق"
+  ],
+  "دوران پیش از خدمت را به فرصتی برای یادگیری، رشد فردی و سرمایه‌گذاری روی آینده حرفه‌ای خود تبدیل کنید.": [
+    "Turn the pre-service period into a chance to learn, grow and invest in your career.",
+    "حوّل فترة ما قبل الخدمة إلى فرصة للتعلم والنمو الشخصي والاستثمار في مستقبلك المهني."
+  ],
+  "مفاهیم پایه فناوری اطلاعات": [
+    "Basic IT concepts",
+    "المفاهيم الأساسية لتقنية المعلومات"
+  ],
+  "آشنایی با مفاهیم اولیه کامپیوتر و فناوری اطلاعات": [
+    "An introduction to computing and IT",
+    "التعرف على المفاهيم الأولية للحاسوب وتقنية المعلومات"
+  ],
+  "سیستم‌عامل Windows": [
+    "Windows operating system",
+    "نظام التشغيل Windows"
+  ],
+  "کار با ویندوز، مدیریت فایل‌ها و پوشه‌ها": [
+    "Using Windows and managing files and folders",
+    "العمل بويندوز وإدارة الملفات والمجلدات"
+  ],
+  "تایپ، ویرایش و تنظیم اسناد و مدارک اداری": [
+    "Typing, editing and formatting office documents",
+    "كتابة المستندات الإدارية وتحريرها وتنسيقها"
+  ],
+  "محاسبات، جدول‌بندی و تحلیل اطلاعات": [
+    "Calculations, tables and data analysis",
+    "الحسابات والجداول وتحليل المعلومات"
+  ],
+  "طراحی اسلاید و آماده‌سازی ارائه‌های حرفه‌ای": [
+    "Slide design and professional presentations",
+    "تصميم الشرائح وإعداد العروض الاحترافية"
+  ],
+  "اینترنت و ارتباطات آنلاین": [
+    "Internet and online communication",
+    "الإنترنت والاتصالات الإلكترونية"
+  ],
+  "جست‌وجوی اطلاعات و استفاده کاربردی از اینترنت": [
+    "Searching for information and using the internet",
+    "البحث عن المعلومات والاستخدام العملي للإنترنت"
+  ],
+  "داشتن شرایط قانونی لازم برای بهره‌مندی از طرح": [
+    "Meeting the legal conditions of the scheme",
+    "استيفاء الشروط القانونية للاستفادة من البرنامج"
+  ],
+  "شرکت در دوره آموزشی مورد تأیید": [
+    "Attending an approved course",
+    "المشاركة في دورة تدريبية معتمدة"
+  ],
+  "دریافت گواهینامه مهارتی معتبر و قابل استعلام": [
+    "Obtaining a recognised, verifiable skills certificate",
+    "الحصول على شهادة مهارة معتمدة وقابلة للتحقق"
+  ],
+  "ثبت اطلاعات و مدارک مهارتی در سامانه مربوط": [
+    "Registering skills records in the relevant system",
+    "تسجيل المعلومات والوثائق المهارية في المنظومة المعنية"
+  ],
+  "احراز شرایط و امتیازات لازم توسط مراجع ذی‌صلاح": [
+    "Verification of conditions and points by the competent authorities",
+    "إثبات الشروط والنقاط من الجهات المختصة"
+  ],
+  "رعایت زمان‌بندی و مراحل ثبت درخواست": [
+    "Following the application timetable and stages",
+    "مراعاة المواعيد ومراحل تقديم الطلب"
+  ],
+  "آیا شرکت در دوره سرباز ماهر باعث کسر خدمت می‌شود؟": [
+    "Does the Skilled Soldier course reduce military service?",
+    "هل تؤدي المشاركة في دورة الجندي الماهر إلى تخفيض الخدمة؟"
+  ],
+  "یکی از مشوق‌های پیش‌بینی‌شده برای مشمولان واجد شرایط، امکان دریافت حداکثر یک ماه کسر خدمت است. برخورداری از این امتیاز به نوع مهارت، اعتبار مدرک، ثبت اطلاعات و تأیید مراجع مسئول بستگی دارد.": [
+    "One incentive for eligible conscripts is up to one month's reduction. It depends on the skill type, certificate validity, registration and approval by the responsible authorities.",
+    "من الحوافز المقررة للمكلفين المستوفين للشروط إمكانية تخفيض الخدمة شهرًا واحدًا كحد أقصى. ويتوقف ذلك على نوع المهارة واعتبار الشهادة وتسجيل المعلومات وموافقة الجهات المسؤولة."
+  ],
+  "آیا دوره ICDL برای طرح سرباز ماهر مناسب است؟": [
+    "Is the ICDL course suitable for the Skilled Soldier scheme?",
+    "هل دورة ICDL مناسبة لبرنامج الجندي الماهر؟"
+  ],
+  "ICDL یکی از دوره‌های مهارتی معرفی‌شده در برنامه آموزشی بشارت است. این دوره مهارت‌های پایه و کاربردی فناوری اطلاعات را پوشش می‌دهد. امکان استفاده از مدرک آن برای مشوق‌های سربازی باید مطابق ضوابط جاری احراز شود.": [
+    "ICDL is one of the skills courses in Besharat's programme, covering basic and practical IT skills. Whether its certificate counts for service incentives must be confirmed under current rules.",
+    "ICDL إحدى الدورات المهارية في برنامج بشارت، وتغطي المهارات الأساسية والتطبيقية لتقنية المعلومات. أما إمكانية استخدام شهادتها لحوافز الخدمة فيجب التحقق منها وفق الضوابط السارية."
+  ],
+  "آیا افراد قبل از اعزام به سربازی می‌توانند در دوره شرکت کنند؟": [
+    "Can people take the course before enlisting?",
+    "هل يمكن المشاركة في الدورة قبل الالتحاق بالخدمة؟"
+  ],
+  "بله، مهارت‌آموزی پیش از خدمت یکی از مسیرهای اصلی طرح سرباز ماهر است. متقاضیان باید زمان‌بندی ثبت درخواست و شرایط اعلام‌شده در سامانه مربوط را بررسی کنند.": [
+    "Yes, pre-service training is one of the main routes of the scheme. Applicants should check the application timetable and conditions announced in the relevant system.",
+    "نعم، فالتدريب قبل الخدمة من المسارات الرئيسية للبرنامج. وعلى المتقدمين مراجعة مواعيد تقديم الطلبات والشروط المعلنة في المنظومة المعنية."
+  ],
+  "آیا پس از پایان دوره مدرک دریافت می‌کنیم؟": [
+    "Do we get a certificate after the course?",
+    "هل نحصل على شهادة بعد انتهاء الدورة؟"
+  ],
+  "صدور گواهینامه تابع نوع دوره، مراحل ارزیابی و ضوابط مرجع صادرکننده است. شرایط دریافت و قابلیت استعلام مدرک هنگام ثبت‌نام به متقاضی اعلام می‌شود.": [
+    "Certificates depend on the course type, assessment and the issuer's rules. Conditions and verifiability are explained at registration.",
+    "يخضع إصدار الشهادة لنوع الدورة ومراحل التقييم وضوابط الجهة المصدرة. وتُبلَّغ شروط الحصول عليها وإمكانية التحقق منها عند التسجيل."
+  ],
+  "چگونه برای دوره سرباز ماهر ثبت‌نام کنیم؟": [
+    "How do we register for the Skilled Soldier course?",
+    "كيف نسجل في دورة الجندي الماهر؟"
+  ],
+  "برای دریافت اطلاعات درباره دوره ICDL، شرایط شرکت در طرح سرباز مهارت، مدارک موردنیاز و مراحل ثبت‌نام می‌توانید با کارشناسان آموزشگاه بین‌المللی بشارت تماس بگیرید.": [
+    "For information on the ICDL course, scheme conditions, documents and registration, contact the experts at Besharat International Academy.",
+    "للحصول على معلومات عن دورة ICDL وشروط المشاركة في برنامج الجندي الماهر والوثائق المطلوبة ومراحل التسجيل تواصلوا مع خبراء معهد بشارت الدولي."
+  ],
+  "سربازی را به فرصتی برای": [
+    "Turn military service into a chance to",
+    "اجعل من الخدمة العسكرية فرصة"
+  ],
+  "ساختن آینده شغلی خود": [
+    "build your career",
+    "لبناء مستقبلك المهني"
+  ],
+  "تبدیل کنید": [
+    "and your future",
+    "الواعد"
+  ],
+  "دوران پیش از خدمت سربازی می‌تواند فرصتی ارزشمند برای یادگیری مهارت‌های تخصصی و آماده‌شدن برای ورود به بازار کار باشد. با شرکت در دوره‌های مهارت‌آموزی آموزشگاه بین‌المللی بشارت، برای آینده حرفه‌ای خود قدمی مؤثر بردارید.": [
+    "The time before military service can be a valuable chance to learn specialist skills and prepare for work. Take an effective step for your future with Besharat International Academy's skills courses.",
+    "يمكن أن تكون فترة ما قبل الخدمة العسكرية فرصة قيمة لتعلم المهارات التخصصية والاستعداد لسوق العمل. اخطُ خطوة فعالة لمستقبلك المهني بالمشاركة في دورات معهد بشارت الدولي المهارية."
+  ],
+  "مشاوره و ثبت‌نام": [
+    "Advice and registration",
+    "استشارة وتسجيل"
+  ],
+  "آشنایی با دوره ICDL": [
+    "About the ICDL course",
+    "التعرف على دورة ICDL"
+  ],
+  "مجوز اجرای طرح سرباز مهارت": [
+    "Licensed to run the Skilled Soldier scheme",
+    "ترخيص تنفيذ برنامج الجندي الماهر"
+  ],
+  "سابقه آموزشی از سال ۱۳۷۹": [
+    "Teaching since 1379 (2000)",
+    "خبرة تعليمية منذ عام ۱۳۷۹"
+  ],
+  "مهارت‌آموزی، سرمایه‌گذاری برای آینده": [
+    "Skills training, an investment in the future",
+    "التدريب المهاري استثمار للمستقبل"
+  ],
+  "سرباز ماهر": [
+    "Skilled Soldier",
+    "الجندي الماهر"
+  ],
+  "یادگیری امروز، فرصت‌های شغلی فردا": [
+    "Learn today, work tomorrow",
+    "تعلّم اليوم وفرص عمل الغد"
+  ],
+  "درباره طرح": [
+    "About the scheme",
+    "حول البرنامج"
+  ],
+  "طرح سرباز ماهر چیست؟": [
+    "What is the Skilled Soldier scheme?",
+    "ما هو برنامج الجندي الماهر؟"
+  ],
+  "مسیر پیوند میان آموزش، مهارت‌آموزی و اشتغال‌پذیری برای مشمولان خدمت وظیفه عمومی": [
+    "A link between education, skills and employability for national service conscripts",
+    "مسار يربط التعليم واكتساب المهارة وقابلية التوظيف للمكلفين بالخدمة العسكرية"
+  ],
+  "طرح سرباز ماهر یکی از برنامه‌های مهارت‌آموزی با هدف افزایش توان تخصصی و شغلی مشمولان خدمت وظیفه عمومی است. در این طرح، افراد می‌توانند با شرکت در دوره‌های آموزشی معتبر، مهارت‌های عمومی و تخصصی موردنیاز بازار کار را فرا بگیرند.": [
+    "The Skilled Soldier scheme is a skills programme to raise conscripts' specialist and job abilities. Through recognised courses they learn the general and specialist skills the job market needs.",
+    "برنامج الجندي الماهر أحد برامج التدريب المهاري الهادفة إلى رفع القدرات التخصصية والمهنية للمكلفين، إذ يتعلمون عبر دورات معتمدة المهارات العامة والتخصصية التي يحتاجها سوق العمل."
+  ],
+  "این برنامه با رویکرد پیوند میان آموزش، مهارت‌آموزی و اشتغال‌پذیری اجرا می‌شود تا مشمولان پس از پایان خدمت نیز از توانایی‌های کاربردی برای ورود به بازار کار، فعالیت مستقل و راه‌اندازی کسب‌وکار برخوردار باشند.": [
+    "It links education, skills and employability so that after service participants have practical abilities for work, freelancing and starting a business.",
+    "يُنفَّذ البرنامج بنهج يربط التعليم بالمهارة وقابلية التوظيف، ليمتلك المكلفون بعد الخدمة قدرات تطبيقية لدخول سوق العمل والعمل المستقل وإطلاق المشاريع."
+  ],
+  "آموزش مهارتی": [
+    "Skills training",
+    "التدريب المهاري"
+  ],
+  "یادگیری کاربردی": [
+    "Practical learning",
+    "تعلم تطبيقي"
+  ],
+  "اشتغال‌پذیری": [
+    "Employability",
+    "قابلية التوظيف"
+  ],
+  "آمادگی شغلی بیشتر": [
+    "Greater job readiness",
+    "استعداد مهني أكبر"
+  ],
+  "توانمندسازی": [
+    "Empowerment",
+    "التمكين"
+  ],
+  "توسعه توانایی‌ها": [
+    "Developing abilities",
+    "تنمية القدرات"
+  ],
+  "آینده حرفه‌ای": [
+    "Professional future",
+    "المستقبل المهني"
+  ],
+  "ساخت مسیر پیشرفت": [
+    "Building a path forward",
+    "بناء مسار التقدم"
+  ],
+  "مزایای مهارت‌آموزی": [
+    "Benefits of skills training",
+    "مزايا التدريب المهاري"
+  ],
+  "چرا در طرح سرباز ماهر شرکت کنیم؟": [
+    "Why join the Skilled Soldier scheme?",
+    "لماذا نشارك في برنامج الجندي الماهر؟"
+  ],
+  "مهارت‌آموزی پیش از خدمت، فرصتی برای توسعه توانایی‌های فردی و شغلی است.": [
+    "Pre-service training is a chance to develop personal and professional abilities.",
+    "التدريب قبل الخدمة فرصة لتنمية القدرات الشخصية والمهنية."
+  ],
+  "مزیت": [
+    "Benefit",
+    "ميزة"
+  ],
+  "مسیر پیشنهادی آموزش": [
+    "Suggested learning path",
+    "مسار التعلم المقترح"
+  ],
+  "دوره جامع ICDL": [
+    "Comprehensive ICDL course",
+    "دورة ICDL الشاملة"
+  ],
+  "مهارت‌های ضروری دنیای کار": [
+    "Essential skills for the workplace",
+    "المهارات الضرورية لعالم العمل"
+  ],
+  "ICDL مجموعه‌ای از توانایی‌های کاربردی در زمینه استفاده از کامپیوتر و نرم‌افزارهای اداری است که در بسیاری از محیط‌های کاری مورد استفاده قرار می‌گیرد. در این دوره، مهارت‌های پایه و موردنیاز برای فعالیت‌های اداری و حرفه‌ای آموزش داده می‌شود.": [
+    "ICDL is a set of practical skills in using computers and office software, used in many workplaces. This course teaches the basic skills needed for office and professional work.",
+    "ICDL مجموعة مهارات تطبيقية في استخدام الحاسوب والبرامج المكتبية، وتُستخدم في كثير من بيئات العمل. وتعلم هذه الدورة المهارات الأساسية اللازمة للأعمال الإدارية والمهنية."
+  ],
+  "یادگیری مهارت‌های کاربردی": [
+    "Learn practical skills",
+    "تعلم مهارات تطبيقية"
+  ],
+  "مناسب برای فعالیت‌های اداری و محیط‌های کاری": [
+    "Suited to office work and workplaces",
+    "مناسبة للأعمال الإدارية وبيئات العمل"
+  ],
+  "انتخاب مرکز آموزشی": [
+    "Choosing a training centre",
+    "اختيار مركز التدريب"
+  ],
+  "بیش از ۲۶ سال تجربه در مسیر آموزش تخصصی و توسعه مهارت‌های کاربردی": [
+    "Over 26 years of specialist teaching and practical skills development",
+    "أكثر من ۲۶ عامًا من الخبرة في التعليم التخصصي وتنمية المهارات التطبيقية"
+  ],
+  "آموزشگاه بین‌المللی بشارت با مدیریت مهندس ساناز فراهانی، از سال ۱۳۷۹ فعالیت خود را در حوزه آموزش‌های تخصصی و مهارتی آغاز کرده و با بیش از ۲۶ سال تجربه آموزشی، در مسیر توسعه شایستگی‌های حرفه‌ای و توانمندسازی نیروی انسانی فعالیت می‌کند.": [
+    "Managed by Engineer Sanaz Farahani, Besharat International Academy began specialist and skills training in 1379 (2000) and, with over 26 years' experience, works to develop professional competence and empower people.",
+    "بإدارة المهندسة ساناز فراهاني بدأ معهد بشارت الدولي نشاطه في التعليم التخصصي والمهاري عام ۱۳۷۹، وبخبرة تزيد على ۲۶ عامًا يعمل على تنمية الكفاءات المهنية وتمكين الكوادر البشرية."
+  ],
+  "رویکرد آموزشی بشارت بر این اصل استوار است که یادگیری زمانی ارزشمند خواهد بود که به مهارت واقعی و توانایی استفاده از دانش در محیط کار منجر شود.": [
+    "Besharat's approach is that learning is valuable only when it becomes real skill and the ability to use knowledge at work.",
+    "يقوم نهج بشارت التعليمي على أن التعلم لا يكون ذا قيمة إلا إذا أدى إلى مهارة حقيقية وقدرة على توظيف المعرفة في العمل."
+  ],
+  "دارنده مجوز اجرای طرح سرباز مهارت": [
+    "Holder of the Skilled Soldier scheme licence",
+    "حاصل على ترخيص تنفيذ برنامج الجندي الماهر"
+  ],
+  "دارای مجوز رسمی سازمان آموزش فنی و حرفه‌ای کشور": [
+    "Officially licensed by the national Technical and Vocational Training Organization",
+    "مرخص رسميًا من منظمة التعليم الفني والمهني"
+  ],
+  "سابقه فعالیت آموزشی مستمر": [
+    "A continuous teaching record",
+    "سجل تعليمي متواصل"
+  ],
+  "دوره‌های تخصصی فناوری اطلاعات": [
+    "Specialist IT courses",
+    "دورات تقنية المعلومات التخصصية"
+  ],
+  "مدرسان و متخصصان آموزشی": [
+    "Teachers and training specialists",
+    "مدرسون وخبراء تعليم"
+  ],
+  "تمرکز بر آموزش کاربردی و مهارت شغلی": [
+    "Focus on practical training and job skills",
+    "التركيز على التعليم التطبيقي والمهارة المهنية"
+  ],
+  "شرایط و ضوابط": [
+    "Terms and conditions",
+    "الشروط والضوابط"
+  ],
+  "شرایط بهره‌مندی از مشوق‌های سرباز ماهر": [
+    "Conditions for Skilled Soldier incentives",
+    "شروط الاستفادة من حوافز الجندي الماهر"
+  ],
+  "برای استفاده از مشوق‌های مهارت‌آموزی، صرف شرکت در یک دوره آموزشی کافی نیست.": [
+    "Merely attending a course is not enough to use the skills incentives.",
+    "للاستفادة من حوافز التدريب المهاري لا تكفي مجرد المشاركة في دورة تدريبية."
+  ],
+  "میزان و نوع مشوق‌ها، از جمله کسر خدمت، بر اساس ضوابط جاری و تأیید مراجع مسئول تعیین می‌شود. ثبت‌نام در دوره به‌تنهایی به معنای تضمین دریافت کسر خدمت نیست.": [
+    "The amount and type of incentives, including service reduction, depend on current rules and official approval. Registering alone does not guarantee a reduction.",
+    "يحدد مقدار الحوافز ونوعها، ومنها تخفيض الخدمة، وفق الضوابط السارية وموافقة الجهات المسؤولة. ولا يعني التسجيل في الدورة وحده ضمان تخفيض الخدمة."
+  ],
+  "پاسخ به پرسش‌های شما": [
+    "Your questions answered",
+    "إجابات عن أسئلتكم"
+  ],
+  "سؤالات متداول درباره دوره سرباز ماهر": [
+    "Frequently asked questions about the Skilled Soldier course",
+    "الأسئلة الشائعة حول دورة الجندي الماهر"
+  ],
+  "شروع یک مسیر تازه": [
+    "A new path begins",
+    "بداية مسار جديد"
+  ],
+  "آینده شغلی خود را به بعد از سربازی موکول نکنید": [
+    "Don't put off your career until after military service",
+    "لا تؤجل مستقبلك المهني إلى ما بعد الخدمة"
+  ],
+  "دوران پیش از خدمت می‌تواند نقطه شروعی برای یادگیری، رشد و ساختن آینده‌ای متفاوت باشد. با شرکت در دوره‌های مهارت‌آموزی آموزشگاه بین‌المللی بشارت، مهارت‌های کاربردی را فرا بگیرید و با آمادگی بیشتری برای ورود به بازار کار قدم بردارید.": [
+    "The pre-service period can be a starting point for learning, growth and a different future. Learn practical skills in Besharat International Academy's courses and step into the job market better prepared.",
+    "يمكن أن تكون فترة ما قبل الخدمة نقطة انطلاق للتعلم والنمو وبناء مستقبل مختلف. تعلم المهارات التطبيقية في دورات معهد بشارت الدولي وادخل سوق العمل باستعداد أكبر."
+  ],
+  "تماس با آموزشگاه": [
+    "Contact the academy",
+    "اتصل بالمعهد"
+  ],
+  "ارتباط با کارشناسان": [
+    "Talk to our experts",
+    "تواصل مع الخبراء"
+  ],
+  "آموزشگاه بین‌المللی بشارت؛ از مهارت‌آموزی تا اشتغال‌پذیری، همراه مسیر پیشرفت شما.": [
+    "Besharat International Academy: from skills to employability, with you on your path.",
+    "معهد بشارت الدولي: من اكتساب المهارة إلى قابلية التوظيف، رفيق مسيرة تقدمك."
+  ],
+  "مقالات آموزشی, وبلاگ بشارت, آموزش کامپیوتر, آموزش ارز دیجیتال, توسعه فردی, مدیریت, روانشناسی بازار": [
+    "educational articles, Besharat blog, computer training, cryptocurrency training, personal development, management, market psychology",
+    "مقالات تعليمية, مدونة بشارت, تعليم الحاسوب, تعليم العملات الرقمية, تطوير الذات, الإدارة, علم نفس السوق"
+  ],
+  "روزهای زوج": [
+    "Even days",
+    "الأيام الزوجية"
+  ],
+  "روزهای فرد": [
+    "Odd days",
+    "الأيام الفردية"
+  ],
+  "دوره های در حال برگزاری": [
+    "Courses in progress",
+    "الدورات الجارية"
+  ],
+  "اظهارنامه ات رو ثبت کن!!": [
+    "File your tax return!!",
+    "سجّل إقرارك الضريبي!!"
+  ],
+  "با مراجعه به لینک زیر اظهارنامه مالیاتی خود را ثبت کنید": [
+    "File your tax return through the link below",
+    "سجّل إقرارك الضريبي عبر الرابط التالي"
+  ],
+  "از طریق دکمه ریز با تماس با کارشناسان ما ضمن پیگیری و ثبت": [
+    "Or use the button below to contact our experts: along with following up and filing",
+    "أو عبر الزر أدناه تواصل مع خبرائنا، ومع متابعة وتسجيل"
+  ],
+  "اظهارنامه مالیاتی خود، کلیه امور حسابداری خود را به ما بسپارید.": [
+    "your tax return, leave all your accounting to us.",
+    "إقرارك الضريبي، اترك لنا جميع أعمالك المحاسبية."
+  ],
+  "بزن بــــــــریم!": [
+    "Let's gooo!",
+    "هيا بناااا!"
+  ],
+  "گوینده :": [
+    "Speaker:",
+    "المتحدث:"
+  ],
+  "گوش بدیم!": [
+    "Let's listen!",
+    "لنستمع!!"
+  ],
+  "برنامه نویسی چیست؟": [
+    "What is programming?",
+    "ما هي البرمجة؟"
+  ],
+  "سودبخش": [
+    "Soudbakhsh",
+    "سودبخش"
+  ],
+  "حسابداری پیست؟": [
+    "What is accounting?",
+    "ما هي المحاسبة؟"
+  ],
+  "ابراهیمی": [
+    "Ebrahimi",
+    "إبراهيمي"
+  ],
+  "طراحی گرافیک چیست؟": [
+    "What is graphic design?",
+    "ما هو التصميم الجرافيكي؟"
+  ],
+  "فریدی": [
+    "Faridi",
+    "فريدي"
+  ],
+  "پــــــادکست ها": [
+    "Podcasts",
+    "البــــــودكاست"
+  ],
+  "رضایت کارآموزان": [
+    "Trainee satisfaction",
+    "رضا المتدربين"
+  ]
+}

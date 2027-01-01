@@ -1,0 +1,174 @@
+{
+  "دوره هوش مصنوعی با پایتون": [
+    "Artificial Intelligence with Python Course",
+    "دورة الذكاء الاصطناعي باستخدام Python"
+  ],
+  "۴۰ ساعت": [
+    "40 hours",
+    "۴۰ ساعة"
+  ],
+  "۲۰ جلسه": [
+    "20 sessions",
+    "۲۰ جلسة"
+  ],
+  "هوش مصنوعی، فناوری‌ای است که صنایع مختلف را در دهه گذشته متحول کرده و امروز به یکی از پرتقاضاترین حوزه‌های تخصصی بازار کار تبدیل شده است. دوره هوش مصنوعی با پایتون در آموزشگاه بین‌المللی بشارت، برای افرادی طراحی شده که می‌خواهند از مبانی تا پیاده‌سازی پروژه‌های واقعی یادگیری ماشین را به‌صورت اصولی و کاربردی فرا بگیرند. در این دوره، پایتون به‌عنوان زبان اصلی حوزه هوش مصنوعی، از پایه آموزش داده می‌شود و در ادامه، مفاهیم و الگوریتم‌های کلیدی یادگیری ماشین و یادگیری عمیق در قالب پروژه‌های عملی تمرین می‌شوند.": [
+    "Artificial intelligence has transformed industries over the past decade and is now one of the most in-demand specialisms. The AI with Python course at Besharat International Academy is for those who want to learn properly and practically, from fundamentals to real machine learning projects. Python, the main language of AI, is taught from the ground up, then key machine learning and deep learning concepts and algorithms are practised in hands-on projects.",
+    "أحدث الذكاء الاصطناعي تحولًا في مختلف الصناعات خلال العقد الماضي، وأصبح من أكثر التخصصات طلبًا في سوق العمل. صُممت دورة الذكاء الاصطناعي باستخدام Python في معهد بشارت الدولي لمن يريد أن يتعلم بشكل أصولي وتطبيقي من الأساسيات حتى تنفيذ مشاريع حقيقية لتعلم الآلة. تُعلَّم Python، اللغة الأساسية للذكاء الاصطناعي، من الأساس، ثم تُطبَّق مفاهيم وخوارزميات تعلم الآلة والتعلم العميق في مشاريع عملية."
+  ],
+  "چرا یادگیری هوش مصنوعی با پایتون؟": [
+    "Why learn AI with Python?",
+    "لماذا نتعلم الذكاء الاصطناعي باستخدام Python؟"
+  ],
+  "پایتون، زبان برنامه‌نویسی پیشرو در حوزه هوش مصنوعی و علم داده است. سادگی در یادگیری، کتابخانه‌های قدرتمند و اکوسیستم گسترده آن باعث شده که شرکت‌های بزرگ فناوری و تیم‌های پژوهشی، پایتون را به‌عنوان ابزار اصلی توسعه مدل‌های هوش مصنوعی انتخاب کنند. آشنایی با این زبان در کنار مفاهیم یادگیری ماشین، فرصت‌های شغلی گسترده‌ای در حوزه‌هایی مانند تحلیل داده، بینایی ماشین، پردازش زبان طبیعی و توسعه سیستم‌های هوشمند فراهم می‌کند.": [
+    "Python is the leading language in AI and data science. Its ease of learning, powerful libraries and broad ecosystem have made it the main tool of large tech companies and research teams for building AI models. Knowing it along with machine learning opens many jobs in data analysis, computer vision, natural language processing and intelligent systems.",
+    "تعد Python اللغة الرائدة في الذكاء الاصطناعي وعلم البيانات. فسهولة تعلمها ومكتباتها القوية ومنظومتها الواسعة جعلتها الأداة الأساسية لشركات التقنية الكبرى وفرق البحث في تطوير النماذج. ومعرفتها مع مفاهيم تعلم الآلة تفتح فرصًا واسعة في تحليل البيانات والرؤية الحاسوبية ومعالجة اللغة الطبيعية وتطوير الأنظمة الذكية."
+  ],
+  "این دوره به‌گونه‌ای طراحی شده که برای افراد مبتدی با پیش‌زمینه برنامه‌نویسی و نیز افرادی که تجربه مقدماتی در حوزه داده دارند، قابل بهره‌برداری باشد. تمرکز دوره بر پیاده‌سازی عملی است؛ به این معنا که هر مفهوم پس از آموزش، در قالب تمرین و پروژه در محیط واقعی کدنویسی اجرا می‌شود.": [
+    "The course suits beginners with some programming background and those with initial data experience. It focuses on practice: each concept is applied in exercises and projects in a real coding environment.",
+    "صُممت الدورة لتناسب المبتدئين ذوي الخلفية البرمجية ومن لديهم خبرة أولية في البيانات. وتركز على التطبيق العملي، إذ يُنفَّذ كل مفهوم بعد تعليمه في تمارين ومشاريع داخل بيئة برمجة حقيقية."
+  ],
+  "سرفصل‌های دوره هوش مصنوعی با پایتون": [
+    "AI with Python syllabus",
+    "محاور دورة الذكاء الاصطناعي باستخدام Python"
+  ],
+  "۱. مقدمات و آماده‌سازی محیط توسعه": [
+    "1. Setting up the development environment",
+    "۱. المقدمات وتجهيز بيئة التطوير"
+  ],
+  "نصب و پیکربندی پایتون و ابزارهای توسعه، آشنایی با محیط‌های کاری مخصوص علم داده مانند Jupyter Notebook و Google Colab، مدیریت پکیج‌ها و آشنایی با ساختار پروژه‌های هوش مصنوعی.": [
+    "Installing and configuring Python and development tools, data science environments such as Jupyter Notebook and Google Colab, package management and AI project structure.",
+    "تثبيت Python وأدوات التطوير وإعدادها، والتعرف على بيئات علم البيانات مثل Jupyter Notebook وGoogle Colab، وإدارة الحزم وبنية مشاريع الذكاء الاصطناعي."
+  ],
+  "۲. مبانی زبان پایتون برای علم داده": [
+    "2. Python fundamentals for data science",
+    "۲. أساسيات Python لعلم البيانات"
+  ],
+  "مرور ساختارهای پایه پایتون با تمرکز بر کاربرد در علم داده: انواع داده، ساختارهای کنترلی، توابع، ماژول‌ها، کار با فایل و مدیریت خطا. در این بخش، مهارت‌های برنامه‌نویسی مورد نیاز برای تحلیل داده تثبیت می‌شود.": [
+    "Python's basic structures with a focus on data science: data types, control structures, functions, modules, files and error handling, establishing the programming skills needed for data analysis.",
+    "مراجعة البنى الأساسية في Python بالتركيز على علم البيانات: أنواع البيانات وبنى التحكم والدوال والوحدات والملفات وإدارة الأخطاء، لترسيخ مهارات البرمجة اللازمة لتحليل البيانات."
+  ],
+  "۳. کتابخانه‌های کلیدی علم داده": [
+    "3. Key data science libraries",
+    "۳. مكتبات علم البيانات الأساسية"
+  ],
+  "آشنایی تخصصی با NumPy برای محاسبات عددی و کار با آرایه‌ها، Pandas برای پردازش و تحلیل داده‌های جدولی، و Matplotlib و Seaborn برای مصورسازی داده‌ها. این کتابخانه‌ها ستون فقرات هر پروژه یادگیری ماشین هستند.": [
+    "In-depth NumPy for numerical computing and arrays, Pandas for tabular data, and Matplotlib and Seaborn for visualisation: the backbone of any machine learning project.",
+    "التعرف المتخصص على NumPy للحسابات العددية والمصفوفات، وPandas لمعالجة البيانات الجدولية وتحليلها، وMatplotlib وSeaborn لتصوير البيانات. وهي العمود الفقري لأي مشروع تعلم آلة."
+  ],
+  "۴. مبانی ریاضیات و آمار برای هوش مصنوعی": [
+    "4. Maths and statistics for AI",
+    "۴. أساسيات الرياضيات والإحصاء للذكاء الاصطناعي"
+  ],
+  "مرور مفاهیم ضروری جبر خطی، حساب دیفرانسیل و آمار توصیفی و استنباطی با تمرکز بر کاربرد در الگوریتم‌های یادگیری ماشین؛ به‌گونه‌ای که نیاز به پیش‌زمینه ریاضی سنگین نداشته باشید.": [
+    "The essential linear algebra, calculus and descriptive and inferential statistics, focused on their use in machine learning algorithms, so no heavy maths background is needed.",
+    "مراجعة المفاهيم الضرورية في الجبر الخطي والتفاضل والإحصاء الوصفي والاستدلالي بالتركيز على استخدامها في خوارزميات تعلم الآلة، دون الحاجة إلى خلفية رياضية ثقيلة."
+  ],
+  "۵. مقدمه‌ای بر یادگیری ماشین": [
+    "5. Introduction to machine learning",
+    "۵. مقدمة في تعلم الآلة"
+  ],
+  "آشنایی با مفهوم یادگیری ماشین، تفاوت یادگیری نظارت‌شده و نظارت‌نشده، تفکیک داده به مجموعه‌های آموزش و آزمون، معیارهای ارزیابی مدل و مفاهیم بیش‌برازش و کم‌برازش.": [
+    "What machine learning is, supervised versus unsupervised learning, training and test sets, evaluation metrics, overfitting and underfitting.",
+    "مفهوم تعلم الآلة، والفرق بين التعلم الخاضع للإشراف وغير الخاضع له، وتقسيم البيانات إلى تدريب واختبار، ومعايير تقييم النموذج، وفرط التخصيص ونقصه."
+  ],
+  "۶. الگوریتم‌های یادگیری نظارت‌شده": [
+    "6. Supervised learning algorithms",
+    "۶. خوارزميات التعلم الخاضع للإشراف"
+  ],
+  "پیاده‌سازی الگوریتم‌های طبقه‌بندی و رگرسیون با Scikit-learn؛ شامل رگرسیون خطی و لجستیک، درخت تصمیم، جنگل تصادفی، ماشین بردار پشتیبان و K-نزدیک‌ترین همسایه، همراه با ارزیابی عملکرد هر مدل.": [
+    "Classification and regression with Scikit-learn: linear and logistic regression, decision trees, random forests, support vector machines and K-nearest neighbours, with evaluation of each model.",
+    "تنفيذ خوارزميات التصنيف والانحدار باستخدام Scikit-learn: الانحدار الخطي واللوجستي، وشجرة القرار، والغابة العشوائية، وآلة المتجهات الداعمة، وأقرب الجيران K، مع تقييم أداء كل نموذج."
+  ],
+  "۷. الگوریتم‌های یادگیری نظارت‌نشده": [
+    "7. Unsupervised learning algorithms",
+    "۷. خوارزميات التعلم غير الخاضع للإشراف"
+  ],
+  "آشنایی با روش‌های خوشه‌بندی مانند K-Means و خوشه‌بندی سلسله‌مراتبی، و تکنیک‌های کاهش ابعاد مانند PCA برای تحلیل داده‌های بدون برچسب.": [
+    "Clustering methods such as K-Means and hierarchical clustering, and dimensionality reduction such as PCA for unlabelled data.",
+    "أساليب التجميع مثل K-Means والتجميع الهرمي، وتقنيات تقليل الأبعاد مثل PCA لتحليل البيانات غير المصنفة."
+  ],
+  "۸. مقدمه‌ای بر یادگیری عمیق و شبکه‌های عصبی": [
+    "8. Introduction to deep learning and neural networks",
+    "۸. مقدمة في التعلم العميق والشبكات العصبية"
+  ],
+  "آشنایی با ساختار شبکه‌های عصبی مصنوعی، توابع فعال‌سازی، الگوریتم پس‌انتشار خطا و معرفی کتابخانه‌های TensorFlow و PyTorch برای پیاده‌سازی مدل‌های یادگیری عمیق.": [
+    "Artificial neural network structure, activation functions, backpropagation and the TensorFlow and PyTorch libraries for deep learning models.",
+    "بنية الشبكات العصبية الاصطناعية ودوال التنشيط وخوارزمية الانتشار العكسي، والتعريف بمكتبتي TensorFlow وPyTorch لتنفيذ نماذج التعلم العميق."
+  ],
+  "۹. پردازش زبان طبیعی (NLP) و بینایی ماشین": [
+    "9. Natural language processing (NLP) and computer vision",
+    "۹. معالجة اللغة الطبيعية (NLP) والرؤية الحاسوبية"
+  ],
+  "مروری بر کاربردهای هوش مصنوعی در تحلیل متن و تصویر؛ شامل پیش‌پردازش متن، استخراج ویژگی و معرفی شبکه‌های عصبی پیچشی (CNN) و بازگشتی (RNN).": [
+    "An overview of AI in text and image analysis: text preprocessing, feature extraction and convolutional (CNN) and recurrent (RNN) neural networks.",
+    "نظرة على تطبيقات الذكاء الاصطناعي في تحليل النص والصورة: المعالجة المسبقة للنص واستخراج السمات والتعريف بالشبكات العصبية الالتفافية (CNN) والتكرارية (RNN)."
+  ],
+  "۱۰. پروژه پایانی و پیاده‌سازی عملی": [
+    "10. Final project and practical implementation",
+    "۱۰. المشروع النهائي والتنفيذ العملي"
+  ],
+  "طراحی و پیاده‌سازی یک پروژه کامل هوش مصنوعی از ابتدا تا انتها؛ شامل تعریف مسئله، آماده‌سازی داده، انتخاب و آموزش مدل، ارزیابی و ارائه نتایج. این پروژه به‌عنوان نمونه‌کار حرفه‌ای هنرجو در بازار کار قابل استفاده است.": [
+    "Designing and building a complete AI project end to end: problem definition, data preparation, model choice and training, evaluation and presenting results. It serves as a professional portfolio piece.",
+    "تصميم وتنفيذ مشروع ذكاء اصطناعي كامل من البداية إلى النهاية: تعريف المسألة وإعداد البيانات واختيار النموذج وتدريبه وتقييمه وعرض النتائج. ويصلح نموذج عمل احترافيًا في سوق العمل."
+  ],
+  "آشنایی مقدماتی با کامپیوتر و منطق برنامه‌نویسی، و همچنین مهارت‌های پایه ICDL برای شرکت در این دوره کافی است. تمام مفاهیم برنامه‌نویسی پایتون و مباحث تخصصی هوش مصنوعی از پایه در دوره آموزش داده می‌شود.": [
+    "Basic familiarity with computers and programming logic, plus basic ICDL skills, is enough. All Python programming and specialist AI topics are taught from the ground up.",
+    "تكفي المعرفة الأولية بالحاسوب ومنطق البرمجة ومهارات ICDL الأساسية للمشاركة. وتُعلَّم جميع مفاهيم برمجة Python ومباحث الذكاء الاصطناعي المتخصصة من الأساس."
+  ],
+  "دانشجویان و فارغ‌التحصیلان رشته‌های کامپیوتر، مهندسی و علوم داده": [
+    "Students and graduates of computing, engineering and data science",
+    "طلاب وخريجو الحاسوب والهندسة وعلوم البيانات"
+  ],
+  "برنامه‌نویسانی که قصد ورود به حوزه هوش مصنوعی و یادگیری ماشین دارند": [
+    "Programmers who plan to move into AI and machine learning",
+    "المبرمجون الراغبون في دخول مجال الذكاء الاصطناعي وتعلم الآلة"
+  ],
+  "تحلیلگران داده که می‌خواهند مهارت‌های خود را به سطح مدل‌سازی ارتقا دهند": [
+    "Data analysts who want to advance to modelling",
+    "محللو البيانات الراغبون في الارتقاء بمهاراتهم إلى النمذجة"
+  ],
+  "متخصصان سایر حوزه‌ها که به‌دنبال کاربرد هوش مصنوعی در صنعت خود هستند": [
+    "Specialists from other fields who want to apply AI in their industry",
+    "المتخصصون من مجالات أخرى الباحثون عن تطبيق الذكاء الاصطناعي في صناعتهم"
+  ],
+  "علاقه‌مندان به ورود به بازار کار تخصصی هوش مصنوعی": [
+    "Those interested in entering the specialist AI job market",
+    "المهتمون بدخول سوق العمل المتخصص في الذكاء الاصطناعي"
+  ],
+  "تسلط بر زبان برنامه‌نویسی پایتون در سطح کاربردی و تخصصی": [
+    "Mastery of Python at a practical, specialist level",
+    "إتقان لغة Python على المستوى التطبيقي والتخصصي"
+  ],
+  "توانایی کار حرفه‌ای با کتابخانه‌های NumPy، Pandas و Scikit-learn": [
+    "Professional use of the NumPy, Pandas and Scikit-learn libraries",
+    "القدرة على العمل باحتراف بمكتبات NumPy وPandas وScikit-learn"
+  ],
+  "پیاده‌سازی الگوریتم‌های یادگیری ماشین بر روی داده‌های واقعی": [
+    "Applying machine learning algorithms to real data",
+    "تنفيذ خوارزميات تعلم الآلة على بيانات حقيقية"
+  ],
+  "آشنایی عملی با شبکه‌های عصبی و مبانی یادگیری عمیق": [
+    "Practical knowledge of neural networks and deep learning basics",
+    "معرفة عملية بالشبكات العصبية وأساسيات التعلم العميق"
+  ],
+  "توانایی طراحی و اجرای یک پروژه کامل هوش مصنوعی": [
+    "The ability to design and run a complete AI project",
+    "القدرة على تصميم وتنفيذ مشروع ذكاء اصطناعي كامل"
+  ],
+  "آمادگی برای ورود به فرصت‌های شغلی حوزه هوش مصنوعی و علم داده": [
+    "Readiness for job opportunities in AI and data science",
+    "الاستعداد لفرص العمل في الذكاء الاصطناعي وعلم البيانات"
+  ],
+  "این دوره در قالب ۲۰ جلسه و مجموعاً ۴۰ ساعت آموزشی برگزار می‌شود. هر جلسه شامل بخش تئوری و بخش عملی کدنویسی است تا هنرجو مفاهیم را به‌صورت هم‌زمان در محیط کدنویسی تمرین کند. پس از پایان دوره، هنرجویان موفق گواهی پایان دوره معتبر از آموزشگاه بین‌المللی بشارت دریافت می‌کنند.": [
+    "The course has 20 sessions, 40 teaching hours in total. Each session has theory and hands-on coding, so learners apply concepts straight away. Successful learners receive a recognised certificate from Besharat International Academy.",
+    "تقام الدورة في ۲۰ جلسة بمجموع ۴۰ ساعة تعليمية. وتشمل كل جلسة قسمًا نظريًا وقسمًا عمليًا في البرمجة ليتدرب المتعلم على المفاهيم مباشرة. ويحصل الناجحون على شهادة معتمدة من معهد بشارت الدولي."
+  ],
+  "آموزشگاه بین‌المللی بشارت با بیش از ۲۶ سال سابقه فعالیت آموزشی و بهره‌مندی از مجوزهای رسمی سازمان فنی و حرفه‌ای، وزارت آموزش‌وپرورش و وزارت تعاون، کار و رفاه اجتماعی، دوره‌های تخصصی هوش مصنوعی را با تمرکز بر مهارت‌های کاربردی و نیاز واقعی بازار کار برگزار می‌کند. اساتید دوره از متخصصان فعال در پروژه‌های صنعتی هستند و محتوای آموزشی مطابق آخرین استانداردهای جهانی به‌روزرسانی می‌شود.": [
+    "With over 26 years of teaching and official licences from the Technical and Vocational Training Organization, the Ministry of Education and the Ministry of Cooperatives, Labour and Social Welfare, Besharat International Academy runs specialist AI courses focused on practical skills and market needs. Instructors are specialists active in industry projects, and content is updated to the latest world standards.",
+    "بخبرة تزيد على ۲۶ عامًا وتراخيص رسمية من منظمة التعليم الفني والمهني ووزارة التربية والتعليم ووزارة التعاون والعمل والرفاه الاجتماعي، يقيم معهد بشارت الدولي دورات تخصصية في الذكاء الاصطناعي تركز على المهارات التطبيقية وحاجة سوق العمل. ويدرّسها متخصصون ناشطون في مشاريع صناعية، ويُحدَّث المحتوى وفق أحدث المعايير العالمية."
+  ],
+  "برای مشاوره و ثبت‌نام در دوره هوش مصنوعی با پایتون، با کارشناسان آموزشگاه بین‌المللی بشارت در تماس باشید.": [
+    "For advice and registration for the AI with Python course, contact the experts at Besharat International Academy.",
+    "للاستشارة والتسجيل في دورة الذكاء الاصطناعي باستخدام Python تواصلوا مع خبراء معهد بشارت الدولي."
+  ]
+}

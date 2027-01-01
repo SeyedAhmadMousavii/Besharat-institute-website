@@ -1,0 +1,82 @@
+{
+  "آموزش تخصصی نرم‌افزار Revit": [
+    "Specialist Revit Training",
+    "التدريب التخصصي على برنامج Revit"
+  ],
+  "۹۴ ساعت": [
+    "94 hours",
+    "۹۴ ساعة"
+  ],
+  "مدت دوره": [
+    "Course length",
+    "مدة الدورة"
+  ],
+  "آموزش تخصصی": [
+    "Specialist training",
+    "تدريب تخصصي"
+  ],
+  "مدل‌سازی BIM": [
+    "BIM modelling",
+    "نمذجة BIM"
+  ],
+  "فنی و حرفه‌ای": [
+    "Technical and Vocational",
+    "التعليم الفني والمهني"
+  ],
+  "مطابق استاندارد": [
+    "To standard",
+    "وفق المعايير"
+  ],
+  "دوره آموزشی Revit یک دوره ۹۴ ساعته است که مدت آن مطابق استاندارد سازمان آموزش فنی و حرفه‌ای کشور تعیین شده است. این دوره با هدف آموزش تخصصی مدل‌سازی اطلاعات ساختمان (BIM) با استفاده از نرم‌افزار قدرتمند Revit Architecture طراحی شده و برای افرادی مناسب است که می‌خواهند مهارت‌های خود را در زمینه طراحی، مدل‌سازی و تهیه نقشه‌های ساختمانی ارتقا دهند. Revit یکی از نرم‌افزارهای پرکاربرد صنعت ساختمان است و در حوزه‌هایی مانند معماری، سازه، تأسیسات و مدیریت پروژه‌های عمرانی کاربرد دارد.": [
+    "The Revit course lasts 94 hours, as set by the standard of the national Technical and Vocational Training Organization. It teaches Building Information Modelling (BIM) with Revit Architecture and suits those who want to improve their design, modelling and building drawing skills. Revit is widely used in construction, in architecture, structure, building services and project management.",
+    "دورة Revit مدتها ۹۴ ساعة وفق معيار منظمة التعليم الفني والمهني. تهدف إلى تعليم نمذجة معلومات البناء (BIM) باستخدام Revit Architecture، وتناسب من يريد تطوير مهاراته في التصميم والنمذجة وإعداد مخططات المباني. ويعد Revit من البرامج الشائعة في صناعة البناء، ويستخدم في العمارة والإنشاء والخدمات وإدارة المشاريع العمرانية."
+  ],
+  "در بخش اول این دوره، دانشجویان با مفاهیم پایه BIM، محیط نرم‌افزار و اصول مدل‌سازی در Revit آشنا می‌شوند. آن‌ها یاد می‌گیرند چگونه یک پروژه را از ابتدا راه‌اندازی کنند، ترازها و محورها را تعریف کنند و اجزای اصلی ساختمان مانند دیوار، کف، سقف، ستون، در، پنجره، پله و نرده را مدل‌سازی کنند. همچنین با نحوه ایجاد پلان، نما، برش و نماهای سه‌بعدی آشنا می‌شوند و می‌آموزند که تغییرات مدل چگونه به‌صورت هماهنگ در نقشه‌ها اعمال می‌شود.": [
+    "In the first part, students learn BIM basics, the software environment and Revit modelling: setting up a project, defining levels and grids, and modelling walls, floors, roofs, columns, doors, windows, stairs and railings. They create plans, elevations, sections and 3D views and see how model changes update the drawings.",
+    "في القسم الأول يتعرف الطلاب على مفاهيم BIM وبيئة البرنامج وأصول النمذجة في Revit: إعداد المشروع وتعريف المناسيب والمحاور ونمذجة الجدران والأرضيات والأسقف والأعمدة والأبواب والنوافذ والسلالم والدرابزين. كما يتعلمون إنشاء المساقط والواجهات والمقاطع والمناظير وكيف تنعكس تعديلات النموذج على المخططات."
+  ],
+  "بخش دوم دوره به آموزش مباحث پیشرفته‌تر Revit اختصاص دارد. در این بخش، دانشجویان با ساخت و ویرایش فمیلی‌های پارامتریک، طراحی احجام مفهومی (Massing)، مدل‌سازی سایت و توپوگرافی و تعریف متریال‌ها آشنا می‌شوند. مباحثی مانند تهیه جداول متره (Schedules)، اندازه‌گذاری و حاشیه‌نویسی، شیت‌بندی و خروجی گرفتن از نقشه‌ها و مدیریت فازهای پروژه نیز آموزش داده می‌شود. همچنین، کار گروهی با قابلیت Worksharing و تبادل اطلاعات با نرم‌افزارهایی مانند AutoCAD و Navisworks در برنامه آموزشی قرار دارد.": [
+    "The second part covers parametric families, conceptual massing, site and topography modelling and materials, plus schedules, dimensioning and annotation, sheets and exports, and project phasing. Teamwork with Worksharing and data exchange with AutoCAD and Navisworks are included.",
+    "يختص القسم الثاني بإنشاء العائلات البارامترية وتعديلها، وتصميم الكتل المفاهيمية (Massing)، ونمذجة الموقع والطبوغرافيا، وتعريف المواد، وإعداد جداول الكميات (Schedules)، والأبعاد والتعليقات، وتنسيق اللوحات وإخراجها، وإدارة مراحل المشروع. ويشمل العمل الجماعي بميزة Worksharing وتبادل البيانات مع AutoCAD وNavisworks."
+  ],
+  "در ادامه، دانشجویان در پروژه‌های عملی و کاربردی شرکت می‌کنند تا آموخته‌های خود را در شرایط نزدیک به محیط واقعی کار به کار بگیرند. این پروژه‌ها شامل مدل‌سازی کامل یک ساختمان، تهیه نقشه‌های اجرایی، تنظیم جداول متره و ارائه نهایی پروژه همراه با رندر و شیت‌های حرفه‌ای است.": [
+    "Students then apply their learning in practical projects close to real work: modelling a complete building, producing construction drawings and quantity schedules, and presenting the project with renders and professional sheets.",
+    "بعد ذلك يطبق الطلاب ما تعلموه في مشاريع عملية قريبة من بيئة العمل: نمذجة مبنى كامل، وإعداد المخططات التنفيذية وجداول الكميات، والعرض النهائي مع صور الإظهار ولوحات احترافية."
+  ],
+  "دوره آموزشی Revit به دانشجویان کمک می‌کند تا با ابزارها و فرآیندهای BIM آشنا شوند و توانایی اجرای پروژه‌های مدل‌سازی و تهیه مستندات ساختمانی را کسب کنند. این مهارت‌ها می‌توانند زمینه فعالیت در دفاتر معماری، شرکت‌های مهندسی و پروژه‌های ساختمانی را فراهم کنند و گامی مؤثر در مسیر ورود به بازار کار حرفه‌ای باشند.": [
+    "The Revit course helps students learn BIM tools and processes and gain the ability to run modelling projects and prepare building documents. These skills open work in architecture offices, engineering firms and construction projects.",
+    "تساعد دورة Revit الطلاب على التعرف على أدوات BIM وعملياته، واكتساب القدرة على تنفيذ مشاريع النمذجة وإعداد وثائق البناء. وتفتح هذه المهارات مجال العمل في المكاتب المعمارية والشركات الهندسية ومشاريع البناء."
+  ],
+  "آموزش تخصصی SketchUp و V-Ray": [
+    "Specialist SketchUp and V-Ray Training",
+    "التدريب التخصصي على SketchUp وV-Ray"
+  ],
+  "۱۰۰ ساعت": [
+    "100 hours",
+    "۱۰۰ ساعة"
+  ],
+  "مدل‌سازی و رندرینگ": [
+    "Modelling and rendering",
+    "النمذجة والإظهار"
+  ],
+  "دوره آموزشی SketchUp یک دوره ۱۰۰ ساعته است که مدت آن مطابق استاندارد سازمان آموزش فنی و حرفه‌ای کشور تعیین شده است. این دوره با هدف آموزش تخصصی مدل‌سازی سه‌بعدی و رندرینگ با نرم‌افزار SketchUp و موتور رندر V-Ray طراحی شده و برای افرادی مناسب است که می‌خواهند ایده‌های خود را به مدل‌های دقیق و تصاویر واقع‌گرایانه تبدیل کنند. SketchUp به دلیل محیط ساده و سرعت بالا در مدل‌سازی، در معماری، طراحی داخلی، طراحی منظر و طراحی مبلمان کاربرد گسترده‌ای دارد.": [
+    "The SketchUp course lasts 100 hours, as set by the standard of the national Technical and Vocational Training Organization. It teaches 3D modelling and rendering with SketchUp and V-Ray, for those who want to turn ideas into accurate models and realistic images. Its simple, fast modelling makes SketchUp popular in architecture, interior, landscape and furniture design.",
+    "دورة SketchUp مدتها ۱۰۰ ساعة وفق معيار منظمة التعليم الفني والمهني. تهدف إلى تعليم النمذجة ثلاثية الأبعاد والإظهار ببرنامج SketchUp ومحرك V-Ray، وتناسب من يريد تحويل أفكاره إلى نماذج دقيقة وصور واقعية. وبفضل سهولته وسرعته يستخدم SketchUp على نطاق واسع في العمارة والتصميم الداخلي وتنسيق المواقع وتصميم الأثاث."
+  ],
+  "در بخش اول این دوره، دانشجویان با محیط نرم‌افزار، تنظیم واحدها و اصول ترسیم دقیق آشنا می‌شوند. آن‌ها می‌آموزند که چگونه با ابزارهایی مانند Push/Pull، Follow Me، Move، Rotate و Offset، ترسیم‌های دوبعدی را به احجام سه‌بعدی تبدیل کنند. همچنین، روش سازمان‌دهی مدل با Group، Component و Tag، وارد کردن نقشه‌های AutoCAD و مدل‌سازی اجزای ساختمان مانند دیوار، بازشو، پله و سقف در این بخش آموزش داده می‌شود.": [
+    "In the first part, students learn the environment, units and precise drawing, turning 2D drawings into 3D forms with tools such as Push/Pull, Follow Me, Move, Rotate and Offset. Organising models with Group, Component and Tag, importing AutoCAD drawings and modelling walls, openings, stairs and roofs are also taught.",
+    "في القسم الأول يتعرف الطلاب على بيئة البرنامج وضبط الوحدات وأصول الرسم الدقيق، ويتعلمون تحويل الرسوم ثنائية الأبعاد إلى مجسمات بأدوات مثل Push/Pull وFollow Me وMove وRotate وOffset. كما يُعلَّم تنظيم النموذج بـGroup وComponent وTag، واستيراد مخططات AutoCAD، ونمذجة الجدران والفتحات والسلالم والأسقف."
+  ],
+  "بخش دوم دوره به مباحث پیشرفته‌تر اختصاص دارد. در این بخش، دانشجویان با مدل‌سازی سطوح و توپوگرافی به کمک Sandbox، ویرایش احجام با Solid Tools، ساخت کامپوننت‌های پویا (Dynamic Components) و استفاده از افزونه‌های کاربردی آشنا می‌شوند. ایجاد برش با Section Plane، تنظیم صحنه‌ها (Scenes) و تهیه شیت‌های ارائه در LayOut نیز از دیگر مباحث این بخش است. در ادامه، متریال‌دهی، نورپردازی طبیعی و مصنوعی، استفاده از HDRI، تنظیم دوربین و گرفتن خروجی باکیفیت با V-Ray آموزش داده می‌شود.": [
+    "The second part covers surfaces and terrain with Sandbox, Solid Tools, Dynamic Components and useful extensions, Section Plane cuts, Scenes and presentation sheets in LayOut, then materials, natural and artificial lighting, HDRI, camera settings and high-quality output with V-Ray.",
+    "يختص القسم الثاني بنمذجة الأسطح والطبوغرافيا بأداة Sandbox، وتعديل المجسمات بـSolid Tools، وصنع المكونات الديناميكية (Dynamic Components)، واستخدام الإضافات، وإنشاء المقاطع بـSection Plane، وضبط المشاهد (Scenes)، وإعداد لوحات العرض في LayOut، ثم الخامات والإضاءة الطبيعية والصناعية واستخدام HDRI وضبط الكاميرا والإخراج عالي الجودة بـV-Ray."
+  ],
+  "در نهایت، دانشجویان آموخته‌های خود را در پروژه‌های عملی به کار می‌گیرند. این پروژه‌ها شامل مدل‌سازی و رندر یک فضای داخلی، طراحی نما و محوطه یک ساختمان و آماده‌سازی شیت‌های نهایی برای ارائه به کارفرما است. این تمرین‌ها به دانشجویان کمک می‌کنند تا فرآیند اجرای یک پروژه را از مدل‌سازی اولیه تا ارائه نهایی تجربه کنند.": [
+    "Finally, students apply their learning in projects: modelling and rendering an interior, designing a building's facade and grounds and preparing final client sheets, experiencing a project from first model to final presentation.",
+    "وأخيرًا يطبق الطلاب ما تعلموه في مشاريع عملية: نمذجة وإظهار فضاء داخلي، وتصميم واجهة مبنى ومحيطه، وإعداد اللوحات النهائية لتقديمها للعميل، ليعيشوا تنفيذ المشروع من النمذجة الأولى حتى العرض النهائي."
+  ],
+  "دانشجویان با گذراندن دوره آموزشی SketchUp و V-Ray، مهارت لازم برای مدل‌سازی سه‌بعدی، طراحی فضاهای معماری و تهیه رندرهای واقع‌گرایانه را کسب می‌کنند. این مهارت‌ها می‌توانند زمینه فعالیت در دفاتر معماری، شرکت‌های طراحی داخلی و پروژه‌های آزاد را فراهم کنند و به آن‌ها در ارائه حرفه‌ای ایده‌های طراحی کمک کنند.": [
+    "By completing the SketchUp and V-Ray course, students gain the skills to model in 3D, design architectural spaces and produce realistic renders, opening work in architecture offices, interior design firms and freelance projects.",
+    "باجتياز دورة SketchUp وV-Ray يكتسب الطلاب مهارة النمذجة ثلاثية الأبعاد وتصميم الفضاءات المعمارية وإعداد صور واقعية، مما يفتح لهم العمل في المكاتب المعمارية وشركات التصميم الداخلي والمشاريع الحرة."
+  ]
+}

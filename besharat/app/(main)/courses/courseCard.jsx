@@ -21,9 +21,9 @@ import Image from "next/image";
         width={300}
         height={200}
         unoptimized
-        className="w-full h-48 object-cover overflow-hidden -mt-16 mb-4 shadow-xl rounded-3xl"
+        className="w-full h-48 overflow-hidden -mt-16 mb-4 shadow-xl rounded-3xl"
       />
-        <h1 className="font-bold mb-4 text-xl flex justify-center text-[#000080]">{title}</h1>
+        <h1 className="font-bold mb-4 text-lg flex justify-center text-[#000080]">{title}</h1>
         <div className="flex justify-between align-middle p-2">
           <div>
             <p className="mb-2 font-fa font-bold text-[#1A1A2E]">مدرس :</p>

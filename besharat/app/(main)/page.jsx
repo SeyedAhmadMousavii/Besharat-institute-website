@@ -19,6 +19,11 @@ import BookPromo from "./components/bookPromo/page";
 import TTCBanner from "./components/TTCCourse/page";
 import PriceListLink from "./components/prices/page";
 import BesharatRankCard from "./components/BesharatRankCard/page";
+import TMGMCard from "./components/TMGMCard/page";
+import SarbazMaherBanner from "./components/sarbazMahercard/page";
+import CourseFeedbackBanner from "./components/CourseFeedbackBanner/page";
+import MBABookPromo from "./components/MBABookPromo/page";
+import OfficialTranslation from "./components/officialTranslation/page";
 
 
 export default function Home() {
@@ -35,19 +40,23 @@ export default function Home() {
           <Speciality />
           <StudyAbroadCard/>
           <BesharatRankCard />
+          <TMGMCard />
           <BookPromo />
+          <MBABookPromo />
+          <SarbazMaherBanner />
           <PriceListLink />
           <TTCBanner />
        
-          <ProductSection  />
+          {/* <ProductSection  /> */}
           <TajershooCard />
           <ExamGrid/>
-          <InstagramGallery />
-           <DiplomaPromoCard />
           <Library />
-    
           <Score/>
           <Employment />
+          <OfficialTranslation />
+          <CourseFeedbackBanner />
+          <DiplomaPromoCard />
+          <InstagramGallery />
           <Loan />
          
           <ArticlePage />
